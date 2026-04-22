@@ -1,6 +1,5 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
-import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 
 interface EmailGateProps {
@@ -15,7 +14,7 @@ export default function EmailGate({ onComplete }: EmailGateProps) {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!firstName.trim() || !email.trim()) {
-      setError("Please complete all fields.");
+      setError("Both fields are required.");
       return;
     }
     if (!/\S+@\S+\.\S+/.test(email)) {
@@ -33,85 +32,81 @@ export default function EmailGate({ onComplete }: EmailGateProps) {
       transition={{ duration: 0.6 }}
       className="min-h-screen flex items-center justify-center px-6 py-24 bg-card"
     >
-      <div className="w-full max-w-2xl">
-        <div className="text-center mb-16">
-          <motion.h1 
-            initial={{ y: 20, opacity: 0 }}
-            animate={{ y: 0, opacity: 1 }}
-            transition={{ delay: 0.2 }}
-            className="text-4xl md:text-5xl lg:text-6xl font-serif text-secondary mb-6"
-          >
-            We've Diagnosed<br/>Your System.
-          </motion.h1>
-          <motion.p 
-            initial={{ y: 20, opacity: 0 }}
-            animate={{ y: 0, opacity: 1 }}
-            transition={{ delay: 0.3 }}
-            className="text-lg md:text-xl font-light text-foreground/80 leading-relaxed max-w-xl mx-auto"
-          >
-            Your results reveal where things are breaking, what's outdated, and what's actually holding you back — not at the surface level, but at the system level.
-          </motion.p>
-        </div>
-
-        <motion.div 
-          initial={{ y: 20, opacity: 0 }}
+      <div className="w-full max-w-xl">
+        <motion.div
+          initial={{ y: 16, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
-          transition={{ delay: 0.4 }}
-          className="bg-background border border-border p-8 md:p-12"
+          transition={{ delay: 0.15 }}
+          className="text-center mb-14"
         >
-          <ul className="space-y-6 mb-12">
-            {[
-              "Identity vs. structure mismatch — where who you've become conflicts with how you're operating",
-              "Hidden leaks — the patterns draining momentum you can't see from inside them",
-              "Scaling friction points — what's creating drag every time you try to move to the next level"
-            ].map((bullet, i) => (
-              <li key={i} className="flex gap-4 items-start">
-                <span className="text-primary mt-1 text-xl">/</span>
-                <span className="text-base font-light text-foreground/90">{bullet}</span>
-              </li>
-            ))}
-          </ul>
+          <p className="text-xs uppercase tracking-[0.25em] text-secondary/40 mb-6 font-sans">Diagnostic Complete</p>
+          <h1 className="text-4xl md:text-5xl font-serif text-secondary mb-6 leading-tight">
+            Your system has been read.
+          </h1>
+          <p className="text-base font-light text-foreground/60 leading-relaxed max-w-md mx-auto">
+            The results identify the specific inner–outer system misalignment that is generating your current scaling constraint — with precision, not approximation.
+          </p>
+        </motion.div>
 
-          <form onSubmit={handleSubmit} className="space-y-6">
+        <motion.div
+          initial={{ y: 16, opacity: 0 }}
+          animate={{ y: 0, opacity: 1 }}
+          transition={{ delay: 0.3 }}
+          className="border border-border bg-background p-8 md:p-10"
+        >
+          <div className="space-y-4 mb-10">
+            {[
+              "The exact system layer — inner or outer — where the constraint lives",
+              "The named pattern operating underneath what you've been calling a strategy problem",
+              "A clear read on what is generating the gap between your capacity and your current results"
+            ].map((line, i) => (
+              <div key={i} className="flex gap-4 items-start">
+                <span className="text-secondary/30 font-serif text-base mt-0.5 flex-shrink-0">/</span>
+                <span className="text-sm font-light text-foreground/70 leading-relaxed">{line}</span>
+              </div>
+            ))}
+          </div>
+
+          <form onSubmit={handleSubmit} className="space-y-5">
             {error && (
-              <div className="text-destructive text-sm bg-destructive/10 p-3" data-testid="error-message">
+              <div className="text-xs text-destructive bg-destructive/5 border border-destructive/20 px-4 py-3 font-sans" data-testid="error-message">
                 {error}
               </div>
             )}
             <div className="space-y-2">
-              <label htmlFor="firstName" className="text-sm font-medium text-secondary uppercase tracking-widest">First Name</label>
+              <label htmlFor="firstName" className="text-xs font-sans font-medium text-secondary/50 uppercase tracking-[0.2em]">First Name</label>
               <Input
                 id="firstName"
                 type="text"
                 value={firstName}
                 onChange={(e) => setFirstName(e.target.value)}
-                className="rounded-none border-border focus-visible:ring-primary h-12 bg-card"
+                className="rounded-none border-border h-12 bg-card font-light text-foreground/80 focus-visible:ring-0 focus-visible:border-secondary"
                 data-testid="input-firstname"
               />
             </div>
             <div className="space-y-2">
-              <label htmlFor="email" className="text-sm font-medium text-secondary uppercase tracking-widest">Email</label>
+              <label htmlFor="email" className="text-xs font-sans font-medium text-secondary/50 uppercase tracking-[0.2em]">Email</label>
               <Input
                 id="email"
                 type="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                className="rounded-none border-border focus-visible:ring-primary h-12 bg-card"
+                className="rounded-none border-border h-12 bg-card font-light text-foreground/80 focus-visible:ring-0 focus-visible:border-secondary"
                 data-testid="input-email"
               />
             </div>
-            
-            <div className="pt-4">
-              <button 
-                type="submit" 
+
+            <div className="pt-3">
+              <button
+                type="submit"
                 style={{ backgroundColor: '#931414', color: '#fff' }}
-                className="w-full rounded-none py-4 text-sm uppercase tracking-[0.2em] font-medium hover:opacity-90 transition-opacity duration-300"
+                className="w-full rounded-none py-4 text-xs uppercase tracking-[0.25em] font-medium hover:opacity-90 transition-opacity duration-300 font-sans"
                 data-testid="button-unlock-results"
               >
-                Unlock My Results
+                Reveal My Diagnostic
               </button>
-              <p className="text-center text-sm text-foreground/50 mt-4 uppercase tracking-widest font-serif italic">
-                Private results. No noise.
+              <p className="text-center text-xs text-foreground/30 mt-4 uppercase tracking-[0.2em] font-sans">
+                Private results · No marketing noise
               </p>
             </div>
           </form>

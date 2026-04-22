@@ -10,6 +10,23 @@ interface LandingPageProps {
   onStart: () => void;
 }
 
+const callouts = [
+  "Your clients are arriving — but not the ones you're actually building toward",
+  "You relaunched something that worked before. It barely moved this time.",
+  "Visibility is up. The quality of what's coming in has quietly dropped.",
+  "You know exactly what to do. Something runs underneath that knowledge and stops the move.",
+  "The version of you that built this has already left. The structure hasn't caught up.",
+  "Growth is happening — but it costs more than it should. Every time."
+];
+
+const reveals = [
+  "Which system — inner or outer — is generating the primary constraint",
+  "The specific pattern that is creating the scaling break at your current threshold",
+  "What is outdated in your architecture and is actively producing drag",
+  "The exact misalignment between who you are now and how your business is structured",
+  "What to rebuild, what to remove, and what to amplify to move to the next level"
+];
+
 export default function LandingPage({ onStart }: LandingPageProps) {
   return (
     <motion.div
@@ -19,142 +36,153 @@ export default function LandingPage({ onStart }: LandingPageProps) {
       transition={{ duration: 0.6 }}
       className="pb-24"
     >
-      {/* Hero Section */}
-      <section className="relative min-h-[90vh] flex flex-col items-center justify-center px-6 pt-12 pb-24 overflow-hidden">
-        <div className="absolute top-8 left-1/2 -translate-x-1/2 w-full max-w-7xl px-6 flex justify-center z-20">
+      {/* Hero */}
+      <section className="relative min-h-[92vh] flex flex-col items-center justify-center px-6 pt-16 pb-24 overflow-hidden">
+        <div className="absolute top-8 left-1/2 -translate-x-1/2 z-20">
           <img src={logoPath} alt="She Who Scales" className="h-12 w-auto object-contain" />
         </div>
 
-        <div className="relative z-10 max-w-4xl mx-auto text-center mt-16 md:mt-24">
-          <motion.h1 
-            initial={{ y: 20, opacity: 0 }}
-            animate={{ y: 0, opacity: 1 }}
-            transition={{ delay: 0.2, duration: 0.8 }}
-            className="text-5xl md:text-7xl lg:text-8xl font-serif text-secondary mb-6 leading-[1.1]"
+        {/* Background photos */}
+        <div className="absolute inset-0 pointer-events-none z-0">
+          <img src={photo1} className="absolute left-0 bottom-0 w-[28%] h-full object-cover object-top opacity-25 mix-blend-multiply" alt="" />
+          <img src={photo3} className="absolute right-0 bottom-0 w-[28%] h-full object-cover object-top opacity-25 mix-blend-multiply" alt="" />
+        </div>
+
+        <div className="relative z-10 max-w-3xl mx-auto text-center mt-12">
+          <motion.p
+            initial={{ opacity: 0, y: 8 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.1, duration: 0.6 }}
+            className="text-xs uppercase tracking-[0.25em] text-secondary/50 mb-8 font-sans"
           >
-            You're Not Stuck.<br/>Your System Is Outdated.
+            Inner + Outer Systems for Scale
+          </motion.p>
+          <motion.h1
+            initial={{ y: 24, opacity: 0 }}
+            animate={{ y: 0, opacity: 1 }}
+            transition={{ delay: 0.2, duration: 0.9 }}
+            className="text-5xl md:text-7xl lg:text-8xl font-serif text-secondary mb-8 leading-[1.05]"
+          >
+            You haven't outgrown your ambition.<br />You've outgrown your architecture.
           </motion.h1>
-          <motion.p 
-            initial={{ y: 20, opacity: 0 }}
+          <motion.p
+            initial={{ y: 16, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ delay: 0.4, duration: 0.8 }}
-            className="text-lg md:text-xl text-foreground/80 max-w-2xl mx-auto mb-10 font-light leading-relaxed"
+            className="text-base md:text-lg text-foreground/60 max-w-xl mx-auto mb-12 font-light leading-relaxed"
           >
-            Your business is working. Something still feels off. That's not a mindset problem — that's a system problem.
+            When the inner system and outer system fall out of alignment, scale breaks — regardless of how good the strategy is.
           </motion.p>
           <motion.div
-            initial={{ y: 20, opacity: 0 }}
+            initial={{ y: 16, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ delay: 0.6, duration: 0.8 }}
           >
-            <button 
+            <button
               onClick={onStart}
               style={{ backgroundColor: '#931414', color: '#fff' }}
-              className="rounded-none px-10 py-5 text-sm md:text-base uppercase tracking-[0.2em] transition-colors duration-300 font-medium w-full sm:w-auto hover:opacity-90"
+              className="rounded-none px-10 py-4 text-xs uppercase tracking-[0.25em] font-medium w-full sm:w-auto hover:opacity-90 transition-opacity duration-300 font-sans"
               data-testid="button-take-diagnostic-hero"
             >
-              Take the Diagnostic
+              Begin the Diagnostic
             </button>
           </motion.div>
         </div>
-
-        {/* Decorative images for hero */}
-        <div className="absolute inset-0 pointer-events-none opacity-20 md:opacity-40 z-0">
-          <img src={photo1} className="absolute -left-20 top-20 w-72 h-auto object-cover opacity-50 mix-blend-multiply" alt="" />
-          <img src={photo3} className="absolute -right-20 top-40 w-80 h-auto object-cover opacity-50 mix-blend-multiply" alt="" />
-        </div>
       </section>
 
-      {/* Section 2 — Micro-Specific Callouts */}
-      <section className="py-24 bg-card px-6">
-        <div className="max-w-3xl mx-auto">
-          <h2 className="text-3xl md:text-4xl mb-12 text-center">If any of this is familiar...</h2>
-          <ul className="space-y-6">
-            {[
-              "Your clients are coming in, but they're not fully aligned with where you're headed",
-              "You launched something that worked before — now it barely converts",
-              "Visibility is up, but the quality of attention has dropped",
-              "You keep starting things you don't finish because none of it feels right anymore",
-              "You know what to do, but something internal stops you right before you execute",
-              "The version of you that built this is no longer the version running it"
-            ].map((bullet, i) => (
-              <li key={i} className="flex gap-4 items-start">
-                <span className="text-primary mt-1 text-xl">/</span>
-                <span className="text-lg md:text-xl font-light text-foreground/90">{bullet}</span>
+      {/* Callouts */}
+      <section className="py-24 bg-card px-6 border-t border-border">
+        <div className="max-w-2xl mx-auto">
+          <p className="text-xs uppercase tracking-[0.25em] text-secondary/40 mb-12 font-sans text-center">If any of this is present</p>
+          <ul className="space-y-7">
+            {callouts.map((bullet, i) => (
+              <li key={i} className="flex gap-5 items-start">
+                <span className="text-secondary/25 font-serif text-lg mt-0.5 flex-shrink-0">—</span>
+                <span className="text-base md:text-lg font-light text-foreground/80 leading-relaxed">{bullet}</span>
               </li>
             ))}
           </ul>
+          <p className="text-sm font-serif italic text-secondary/60 mt-12 text-center leading-relaxed">
+            This is not a strategy problem. It is a systems problem — and it is diagnosable.
+          </p>
         </div>
       </section>
 
-      {/* Section 3 — Reframe */}
-      <section className="py-32 px-6 relative">
-        <div className="max-w-4xl mx-auto flex flex-col md:flex-row gap-12 items-center">
-          <div className="flex-1">
-            <h2 className="text-4xl md:text-5xl mb-6">This Isn't a Strategy Problem.</h2>
-            <p className="text-lg text-foreground/80 leading-relaxed font-light">
-              It's an <strong className="text-secondary font-medium">INNER vs. OUTER SYSTEM</strong> misalignment. Your identity, nervous system capacity, and behavioral patterns (inner) are operating on an old version. Your messaging, offers, and structure (outer) are built for a version of you that no longer exists.
-            </p>
-            <p className="text-lg text-foreground/80 leading-relaxed font-light mt-4">
-              When these two systems are out of sync — scale breaks.
-            </p>
-          </div>
-          <div className="flex-1 w-full">
+      {/* Reframe */}
+      <section className="py-28 px-6">
+        <div className="max-w-4xl mx-auto flex flex-col md:flex-row gap-16 items-center">
+          <div className="flex-1 w-full md:w-auto">
             <img src={photo2} alt="Systems architecture" className="w-full h-auto shadow-xl" />
           </div>
+          <div className="flex-1">
+            <p className="text-xs uppercase tracking-[0.25em] text-secondary/40 mb-8 font-sans">The core diagnosis</p>
+            <h2 className="text-3xl md:text-4xl mb-8">Scale breaks when the inner system and outer system are misaligned.</h2>
+            <div className="space-y-5 text-base font-light text-foreground/70 leading-relaxed">
+              <p>
+                <strong className="text-secondary font-medium text-sm uppercase tracking-wider">Inner System</strong><br />
+                Identity, nervous system capacity, subconscious patterning, self-concept, authority embodiment. The infrastructure that leads.
+              </p>
+              <p>
+                <strong className="text-secondary font-medium text-sm uppercase tracking-wider">Outer System</strong><br />
+                Positioning, message architecture, offer structure, visibility systems, monetization pathways. The infrastructure that holds.
+              </p>
+              <p className="text-secondary/80 font-medium mt-6 text-base md:text-lg">
+                When these two systems are operating at different levels — one expanded, one not — scale generates friction instead of momentum.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 
-      {/* Section 4 — What The Quiz Reveals */}
-      <section className="py-24 bg-secondary text-secondary-foreground px-6">
-        <div className="max-w-3xl mx-auto">
-          <h2 className="text-3xl md:text-4xl mb-12 text-center text-white">The Diagnostic Reveals:</h2>
-          <div className="space-y-8">
-            {[
-              "Where in your system the scale break is happening",
-              "Which patterns are outdated and actively creating drag",
-              "The hidden bottlenecks that look like strategy problems",
-              "The exact misalignment points between your inner and outer system",
-              "What needs to be rebuilt vs. what needs to be removed"
-            ].map((item, i) => (
-              <div key={i} className="border-b border-white/20 pb-6 last:border-0 flex gap-6 items-center">
-                <span className="font-serif text-3xl opacity-50">0{i+1}</span>
-                <span className="text-lg md:text-xl font-light">{item}</span>
+      {/* What the diagnostic reveals */}
+      <section className="py-24 bg-secondary text-white px-6">
+        <div className="max-w-2xl mx-auto">
+          <p className="text-xs uppercase tracking-[0.25em] text-white/40 mb-10 font-sans text-center">The diagnostic identifies</p>
+          <div className="space-y-0">
+            {reveals.map((item, i) => (
+              <div key={i} className="border-b border-white/10 py-7 flex gap-8 items-start last:border-0">
+                <span className="font-serif text-2xl text-white/20 flex-shrink-0 w-8">0{i + 1}</span>
+                <span className="text-base md:text-lg font-light text-white/80 leading-relaxed">{item}</span>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Section 5 — Authority */}
-      <section className="py-32 px-6">
-        <div className="max-w-4xl mx-auto flex flex-col-reverse md:flex-row gap-12 items-center">
-          <div className="flex-1 w-full relative">
-            <img src={photo4} alt="Authority" className="w-full h-auto shadow-xl" />
-          </div>
+      {/* Authority */}
+      <section className="py-28 px-6">
+        <div className="max-w-4xl mx-auto flex flex-col-reverse md:flex-row gap-16 items-center">
           <div className="flex-1">
-            <h2 className="text-4xl md:text-5xl mb-6">Built by a Systems Architect.</h2>
-            <p className="text-lg text-foreground/80 leading-relaxed font-light">
-              This diagnostic was built from years of mapping the inner and outer systems of women operating at the edge of their next level. 
+            <p className="text-xs uppercase tracking-[0.25em] text-secondary/40 mb-8 font-sans">The Architect of Power</p>
+            <h2 className="text-3xl md:text-4xl mb-6">Built from years of mapping what others treat as separate.</h2>
+            <p className="text-base font-light text-foreground/70 leading-relaxed mb-6">
+              She Who Scales was built on a single premise: that the inner system and outer system must be designed together. Not sequenced. Not treated as separate disciplines. Designed as one integrated architecture.
             </p>
-            <p className="text-xl text-secondary mt-6 font-serif italic">
-              Not coaching. Not strategy. Architecture.
+            <p className="text-base font-serif italic text-secondary leading-relaxed">
+              Not coaching. Not strategy. Not mindset work.<br />Architecture.
             </p>
+          </div>
+          <div className="flex-1 w-full md:w-auto">
+            <img src={photo4} alt="Authority" className="w-full h-auto shadow-xl" />
           </div>
         </div>
       </section>
 
-      {/* Section 6 — Final CTA */}
+      {/* Final CTA */}
       <section className="py-24 bg-card px-6 text-center border-t border-border">
-        <div className="max-w-2xl mx-auto">
-          <h2 className="text-3xl md:text-4xl mb-10">If this isn't diagnosed, scaling keeps breaking.</h2>
-          <button 
+        <div className="max-w-xl mx-auto">
+          <p className="text-xs uppercase tracking-[0.25em] text-secondary/40 mb-8 font-sans">The cost of leaving it undiagnosed</p>
+          <h2 className="text-3xl md:text-4xl mb-6">Every cycle that repeats without a system read compounds the gap.</h2>
+          <p className="text-base font-light text-foreground/60 leading-relaxed mb-12">
+            The diagnostic takes six questions. What it reveals changes the architecture of everything that comes after.
+          </p>
+          <button
             onClick={onStart}
             style={{ backgroundColor: '#931414', color: '#fff' }}
-            className="rounded-none px-12 py-5 text-sm md:text-base uppercase tracking-[0.2em] font-medium w-full sm:w-auto hover:opacity-90 transition-opacity duration-300"
+            className="rounded-none px-12 py-4 text-xs uppercase tracking-[0.25em] font-medium w-full sm:w-auto hover:opacity-90 transition-opacity duration-300 font-sans"
             data-testid="button-take-diagnostic-footer"
           >
-            Take the Diagnostic
+            Begin the Diagnostic
           </button>
         </div>
       </section>
