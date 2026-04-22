@@ -1,0 +1,364 @@
+You are a senior direct-response funnel builder, UX designer, and conversion copywriter.
+
+Your task:
+Build a complete QUIZ FUNNEL with:
+1. Landing page
+2. 6-question quiz (optimized for cold traffic)
+3. Email gate (before results)
+4. Results page
+5. Exclusive upsell to a $333 LIVE diagnostic audit
+
+---
+
+REFERENCE DESIGN (VISUAL ONLY):
+https://www.richqueen.com/the-soft-girl-millions-show
+
+STRICT RULES:
+- Use reference ONLY for layout, spacing, typography, premium aesthetic
+- DO NOT copy messaging, tone, or structure
+- This brand is NOT soft or manifestation-based
+- Tone is sharp, structured, precise, high-level
+
+---
+
+BRAND CONTEXT:
+
+Brand: She Who Scales
+
+Category:
+Inner + Outer Systems for Scale
+
+Core Mechanism:
+Scale breaks when INNER SYSTEM (identity, nervous system, patterns) and OUTER SYSTEM (messaging, offers, structure) are misaligned.
+
+Audience:
+Women in a scaling threshold.
+
+DO NOT mention income.
+
+Reflect micro-experiences:
+- business is working, but feels off
+- clients come in, but not fully aligned
+- visibility increases, then drops
+- what used to work stops working
+- internal resistance appears at the next level
+
+---
+
+🎨 BRAND DESIGN SYSTEM (MANDATORY)
+
+Colors:
+- Off White: #d9d9d9 (main background)
+- Warm Cream: #f8f8f7 (section contrast / cards)
+- Crimson Red: #931414 (CTA buttons only)
+- Rich Burgundy: #550b14 (hover states, accents, emphasis)
+
+Rules:
+- 80% neutral (off white / cream)
+- 15% burgundy accents
+- 5% crimson (ONLY for actions)
+- No gradients
+- No bright SaaS colors
+
+Typography:
+- Large editorial headlines
+- Clean sans-serif body
+- Strong spacing hierarchy
+
+---
+
+FUNNEL OBJECTIVE:
+
+Cold traffic → Quiz → Email capture → Results → $333 audit purchase
+
+---
+
+LANDING PAGE STRUCTURE:
+
+SECTION 1: HERO
+
+Write 5 headline variations:
+“You’re Not Stuck. Your [System] Is Outdated.”
+
+Subheadline:
+Call out a SPECIFIC internal contradiction.
+
+CTA:
+“Take the Diagnostic”
+
+---
+
+SECTION 2: MICRO-SPECIFIC CALLOUTS
+
+Write 6 bullets.
+
+Each must feel highly specific and slightly uncomfortable.
+
+---
+
+SECTION 3: REFRAME
+
+Clarify:
+This is NOT strategy.
+
+This is:
+INNER vs OUTER SYSTEM MISALIGNMENT
+
+---
+
+SECTION 4: WHAT QUIZ REVEALS
+
+Write 5 outcomes:
+- where scale breaks
+- what’s outdated
+- hidden bottlenecks
+- misalignment points
+- what needs rebuilding
+
+---
+
+SECTION 5: AUTHORITY
+
+Position brand as:
+Architect of inner + outer systems
+
+No generic credibility.
+
+---
+
+SECTION 6: CTA
+
+“If this isn’t diagnosed, scaling keeps breaking.”
+
+---
+
+QUIZ BUILD (COLD TRAFFIC OPTIMIZED):
+
+TOTAL QUESTIONS: 6 ONLY
+
+GOAL:
+- fast completion
+- high accuracy
+- no fatigue
+
+---
+
+QUESTION STRUCTURE:
+
+Q1–Q2:
+Easy recognition
+
+Q3–Q4:
+Pattern exposure
+
+Q5–Q6:
+Deeper diagnosis
+
+---
+
+FORMAT:
+
+Each question:
+- 1 clear scenario
+- 4 answers
+- each answer maps to a system issue
+
+---
+
+DIAGNOSIS AREAS:
+
+- identity vs behavior mismatch
+- nervous system capacity
+- messaging misalignment
+- offer/system gaps
+- authority leakage
+
+---
+
+RESULT TYPES:
+
+1. Expanded Identity, Weak Structure
+2. Strong Strategy, Self-Sabotaging System
+3. Visible Brand, Low Capacity
+4. Misaligned Messaging, Diluted Authority
+
+Each answer contributes to scoring.
+
+---
+
+EMAIL GATE (BEFORE RESULTS):
+
+INTERSTITIAL PAGE
+
+Headline:
+“We’ve Diagnosed Your System…”
+
+Subheadline:
+Explain results reveal:
+- where things are breaking
+- what’s outdated
+- what’s actually holding them back
+
+Bullets:
+- identity vs structure mismatch
+- hidden leaks
+- scaling friction points
+
+CTA:
+“Unlock My Results”
+
+Form:
+- First Name
+- Email
+
+Microcopy:
+“Private results. No noise.”
+
+---
+
+RESULT PAGE:
+
+1. HEADLINE:
+“You’re Not Blocked. You’re Operating From [Problem]”
+
+2. VALIDATION
+
+3. PRECISION
+
+Call out exact mismatch (internal + external)
+
+4. CONSEQUENCE
+
+What happens if unchanged
+
+5. MICRO-SHIFT
+
+Give insight (valuable but incomplete)
+
+---
+
+TRANSITION:
+
+“This Is Where Most Diagnostics Stop”
+
+Explain:
+Most people stay at surface awareness.
+This goes deeper.
+
+---
+
+OFFER:
+
+Name:
+“The Scale Diagnostic: Live Audit”
+
+POSITIONING:
+
+- ONLY available after completing the quiz
+- NOT publicly accessible
+
+“This is not a general offer.
+It’s only shown based on your diagnostic.”
+
+---
+
+PRICE:
+
+“This audit is typically reserved for private clients.
+
+For those who completed the diagnostic, it is available at $333.”
+
+(No discount language)
+
+---
+
+WHAT HAPPENS DURING AUDIT:
+
+- live mapping of INNER system:
+identity, patterns, capacity
+
+- live mapping of OUTER system:
+messaging, offers, structure
+
+- identify:
+exact misalignment
+growth leaks
+scaling constraints
+
+- define:
+what to rebuild
+what to remove
+what actually supports next level
+
+---
+
+EXPERIENCE:
+
+“This is a live, high-precision audit.
+
+Not coaching.
+Not surface advice.
+
+You will see exactly what is happening.”
+
+---
+
+QUALIFICATION:
+
+FOR:
+- those who feel the gap
+- those ready for precision
+
+NOT FOR:
+- beginners
+- surface-level seekers
+
+---
+
+CTA BUTTON:
+
+“Access The Live Audit”
+
+Subtext:
+“Available only after completing the diagnostic”
+
+Button leads to checkout page.
+
+---
+
+UX:
+
+- Results and offer on same page
+- seamless transition
+- no aggressive sales feel
+
+---
+
+TECH:
+
+- Tailwind CSS
+- mobile-first
+- progress bar (1–6)
+- smooth transitions
+
+---
+
+OUTPUT:
+
+1. Landing page copy
+2. 6 quiz questions + mapping
+3. Scoring logic
+4. Email gate copy
+5. Result pages (4 types)
+6. Offer section
+7. HTML + Tailwind structure
+
+---
+
+FINAL FILTER:
+
+- Remove fluff
+- Remove generic language
+- Increase specificity
+
+This must feel like it speaks to someone already operating at a high level.
