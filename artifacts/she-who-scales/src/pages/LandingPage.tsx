@@ -11,16 +11,16 @@ interface LandingPageProps {
 }
 
 const callouts = [
-  "Your clients are arriving — but not the ones you're actually building toward",
+  "Your clients are arriving, but not the ones you are actually building toward.",
   "You relaunched something that worked before. It barely moved this time.",
-  "Visibility is up. The quality of what's coming in has quietly dropped.",
+  "Visibility is up. The quality of what is coming in has quietly dropped.",
   "You know exactly what to do. Something runs underneath that knowledge and stops the move.",
-  "The version of you that built this has already left. The structure hasn't caught up.",
-  "Growth is happening — but it costs more than it should. Every time."
+  "The version of you that built this has already left. The structure has not caught up.",
+  "Growth is happening, but it costs more than it should. Every time."
 ];
 
 const reveals = [
-  "Which system — inner or outer — is generating the primary constraint",
+  "Which system, inner or outer, is generating the primary constraint",
   "The specific pattern that is creating the scaling break at your current threshold",
   "What is outdated in your architecture and is actively producing drag",
   "The exact misalignment between who you are now and how your business is structured",
@@ -71,13 +71,17 @@ export default function LandingPage({ onStart }: LandingPageProps) {
             transition={{ delay: 0.4, duration: 0.8 }}
             className="text-base md:text-lg text-foreground/60 max-w-xl mx-auto mb-12 font-light leading-relaxed"
           >
-            When the inner system and outer system fall out of alignment, scale breaks — regardless of how good the strategy is.
+            When the inner system and outer system fall out of alignment, scale breaks regardless of how good the strategy is.
           </motion.p>
           <motion.div
             initial={{ y: 16, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ delay: 0.6, duration: 0.8 }}
           >
+            {/* CHANGE 1 — clarity line above button */}
+            <p className="text-sm font-light text-foreground/60 mb-5 leading-relaxed">
+              This shows where your business is actually breaking.
+            </p>
             <button
               onClick={onStart}
               style={{ backgroundColor: '#931414', color: '#fff' }}
@@ -86,6 +90,14 @@ export default function LandingPage({ onStart }: LandingPageProps) {
             >
               Begin the Diagnostic
             </button>
+            {/* CHANGE 4 — trust line */}
+            <p className="text-xs text-foreground/35 mt-4 uppercase tracking-[0.2em] font-sans">
+              6 questions. Clear answer.
+            </p>
+            {/* CHANGE 5 — depth signal */}
+            <p className="text-sm font-light text-foreground/40 mt-3 leading-relaxed">
+              Most people do not see this clearly until it is shown.
+            </p>
           </motion.div>
         </div>
       </section>
@@ -97,13 +109,21 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           <ul className="space-y-7">
             {callouts.map((bullet, i) => (
               <li key={i} className="flex gap-5 items-start">
-                <span className="text-secondary/25 font-serif text-lg mt-0.5 flex-shrink-0">—</span>
+                <span className="text-secondary/25 font-sans text-xs mt-2 flex-shrink-0">·</span>
                 <span className="text-base md:text-lg font-light text-foreground/80 leading-relaxed">{bullet}</span>
               </li>
             ))}
           </ul>
+          {/* CHANGE 2 — urgency line after final symptom */}
           <p className="text-sm font-serif italic text-secondary/60 mt-12 text-center leading-relaxed">
-            This is not a strategy problem. It is a systems problem — and it is diagnosable.
+            This is not a strategy problem. It is a systems problem and it is diagnosable.
+          </p>
+          <p className="text-sm font-serif italic text-secondary/60 mt-4 text-center leading-relaxed">
+            This is why your growth is not holding.
+          </p>
+          {/* CHANGE 3 — authority signal */}
+          <p className="text-xs uppercase tracking-[0.2em] text-secondary/35 mt-8 text-center font-sans">
+            Used across businesses that are already scaling.
           </p>
         </div>
       </section>
@@ -127,7 +147,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
                 Positioning, message architecture, offer structure, visibility systems, monetization pathways. The infrastructure that holds.
               </p>
               <p className="text-secondary/80 font-medium mt-6 text-base md:text-lg">
-                When these two systems are operating at different levels — one expanded, one not — scale generates friction instead of momentum.
+                When these two systems are operating at different levels, one expanded and one not, scale generates friction instead of momentum.
               </p>
             </div>
           </div>

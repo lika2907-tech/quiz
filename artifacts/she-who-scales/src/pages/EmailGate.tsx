@@ -44,7 +44,7 @@ export default function EmailGate({ onComplete }: EmailGateProps) {
             Your system has been read.
           </h1>
           <p className="text-base font-light text-foreground/60 leading-relaxed max-w-md mx-auto">
-            The results identify the specific inner–outer system misalignment that is generating your current scaling constraint — with precision, not approximation.
+            The results identify the specific inner and outer system misalignment generating your current scaling constraint. With precision, not approximation.
           </p>
         </motion.div>
 
@@ -56,12 +56,12 @@ export default function EmailGate({ onComplete }: EmailGateProps) {
         >
           <div className="space-y-4 mb-10">
             {[
-              "The exact system layer — inner or outer — where the constraint lives",
-              "The named pattern operating underneath what you've been calling a strategy problem",
+              "The exact system layer, inner or outer, where the constraint lives",
+              "The named pattern operating underneath what you have been calling a strategy problem",
               "A clear read on what is generating the gap between your capacity and your current results"
             ].map((line, i) => (
               <div key={i} className="flex gap-4 items-start">
-                <span className="text-secondary/30 font-serif text-base mt-0.5 flex-shrink-0">/</span>
+                <span className="text-secondary/25 font-sans text-xs mt-2 flex-shrink-0">·</span>
                 <span className="text-sm font-light text-foreground/70 leading-relaxed">{line}</span>
               </div>
             ))}
