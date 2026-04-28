@@ -1,0 +1,173 @@
+CRITICAL RULES:
+
+Do NOT modify anything above the offer section
+Do NOT change results logic or how results are generated
+Do NOT break or restructure existing result components
+You MAY redesign and improve the layout of the offer section only
+Preserve tone exactly (elevated, precise, authoritative, slightly confrontational)
+
+OBJECTIVE:
+
+Improve the offer section so it:
+
+feels like the natural continuation of the diagnosis
+increases urgency and self-recognition
+makes the offer feel necessary, not optional
+improves clarity and conversion
+uses subtle emphasis to guide reading and decision-making
+
+TOP OF OFFER SECTION — TRANSITION:
+
+Most diagnostics end here. The pattern doesn’t.
+
+You can see it now.
+
+Which means you can see where you’ve been stopping.
+
+Not because you don’t know what to do.
+
+But because the level required to execute it consistently is not yet your default.
+
+This is where most people stay.
+
+Aware.
+Clear.
+Still operating inside the same ceiling.
+
+NEXT BLOCK:
+
+This is not a strategy problem.
+
+You already know what to do.
+
+The gap is the level you are able to hold when it matters.
+
+You see the move.
+You plan the move.
+Then at execution, something softens, delays, or recalibrates you back down.
+
+Not consciously.
+
+Systemically.
+
+NEXT BLOCK (SHIFT):
+
+What changes when this is recalibrated:
+
+Execution becomes consistent.
+
+Decisions become faster and cleaner.
+
+You stop adjusting yourself to match your current level,
+and start operating from the level you actually want to hold.
+
+This is where things start to move.
+
+OFFER SECTION:
+
+TITLE:
+The Path to Power
+
+SUBLINE:
+A self-paced recalibration course for women operating below their actual capacity
+
+POSITIONING:
+
+This is a structured recalibration of the internal standard required to hold higher levels of income, visibility, and leadership.
+
+It is designed for immediate integration.
+
+This is not beginner content.
+
+This is for women who already have results but are not fully operating at their next level.
+
+OUTCOMES:
+
+You will:
+
+understand exactly what is limiting your current level
+identify the gap between your current identity and the level you are attempting to operate at
+begin operating from a higher internal standard that supports more income, visibility, and responsibility
+
+MODULES:
+
+Aligned & Paid
+Recalibrating how you make money so it reflects your actual standard
+
+The Audacity Code
+The decision-making standard required to stop underplaying your capacity
+
+The Path to Power
+Expanding your ability to hold visibility, responsibility, and income
+
+Unapologetic & Seen
+Removing hesitation around being fully expressed at your level
+
+WHAT’S INCLUDED:
+
+4 video modules (~30 minutes each)
+Workbook for implementation
+PDF materials
+Additional resources
+
+PRICING:
+
+$44
+
+A low-entry access point into high-level recalibration
+
+PRE-CTA FILTER:
+
+If you’re still trying to solve this with more strategy,
+this is not for you.
+
+If you can see the gap,
+and you’re ready to close it at the level it actually exists,
+
+this is your next move.
+
+CTA BUTTON:
+
+Enter The Path to Power
+
+Micro-text below:
+Immediate access. Self-paced. Start now.
+
+TEXT EMPHASIS (CRITICAL FOR CONVERSION):
+
+Apply subtle emphasis using existing styles only (bold, font-weight, or slight color contrast).
+
+Do NOT overuse. Keep it minimal and editorial.
+
+Highlight ONLY these phrases:
+
+“you can see where you’ve been stopping”
+“Still operating inside the same ceiling”
+“This is not a strategy problem”
+“Not consciously. Systemically.”
+“Execution becomes consistent”
+“This is where things start to move”
+“this is your next move”
+
+EMPHASIS LAYOUT RULES:
+
+Do not highlight more than 1 phrase per paragraph
+Never highlight full sentences unless very short
+Avoid stacking multiple highlights close together
+Let whitespace do most of the work
+Emphasis should guide the eye downward toward the CTA
+
+VISUAL HIERARCHY IMPROVEMENTS:
+
+Slightly increase spacing between transition blocks
+Keep bridge section visually lighter than offer section
+Make CTA area feel like a clear decision point
+Ensure mobile readability is strong (short lines, clean spacing)
+
+FINAL CHECK:
+
+Do NOT modify anything above this section
+Ensure results logic remains untouched
+Ensure the offer feels like the inevitable next step
+Ensure emphasis is subtle, not loud
+Maintain premium, minimal aesthetic
