@@ -1,0 +1,156 @@
+Do NOT change the tone of voice. The current tone is correct (elevated, editorial, premium, feminine authority). Preserve it exactly.
+
+Your role is to:
+
+Increase clarity
+Remove vagueness
+Improve conversion
+Maintain the same brand feel and cadence
+
+Do NOT make the copy casual, basic, or overly simplified.
+
+GLOBAL CHANGES:
+
+REMOVE ALL EM DASHES
+Remove all “—” across the entire site
+Replace with commas, periods, or restructure sentences cleanly
+CLARITY IMPROVEMENT (CRITICAL)
+Do NOT rewrite tone
+Do NOT add fluff
+Do NOT make copy longer unnecessarily
+
+Instead:
+
+Make every sentence immediately understandable to a cold audience
+Remove abstract or vague phrasing
+Ensure each section clearly communicates:
+what this is
+who it is for
+what it does
+what result it creates
+
+Think: same voice, sharper precision
+
+DESIGN FIXES:
+
+RESULTS PAGE:
+
+If background is red, ALL text must be white
+Fix any red text on red background (especially headers)
+Ensure strong contrast and readability across all sections
+
+OFFER UPDATE (RESULTS PAGE):
+
+TITLE:
+The Path to Power
+
+SUBLINE (directly under title):
+A self-paced recalibration course for women operating below their actual capacity
+
+POSITIONING:
+
+This is a self-paced course designed to recalibrate the internal standard required to hold higher levels of income, visibility, and leadership.
+
+It is structured, intentional, and built for immediate integration.
+
+This is NOT beginner content.
+This is for women who already have results but feel capped despite strategy.
+
+CORE OUTCOME (MAKE CLEAR):
+
+After completing this course, the user will:
+
+understand what is limiting their current level
+identify the gap between their current identity and the level they want to operate at
+begin operating at a higher internal standard that supports more income, visibility, and responsibility
+
+Keep this concise, not explanatory.
+
+COURSE STRUCTURE:
+
+Display clearly:
+
+4 modules
+Approximately 30 minutes each
+
+MODULE DISPLAY (IMPORTANT FOR CONVERSION):
+
+The modules are:
+
+Aligned & Paid
+Recalibrating how you make money so it reflects your actual standard
+The Audacity Code
+The decision-making standard required to stop underplaying your capacity
+The Path to Power
+Expanding your ability to hold visibility, responsibility, and income
+Unapologetic & Seen
+Removing hesitation around being fully expressed at your level
+
+IMPORTANT:
+
+Do NOT display module titles alone
+Each module must include its clarification line
+Keep tone elevated and aligned with the rest of the page
+Do NOT make descriptions longer
+
+WHAT’S INCLUDED:
+
+4 video modules (~30 minutes each)
+Workbook for implementation
+PDF materials
+Additional resources
+
+Do NOT present these as “bonuses”
+Keep it clean and valuable
+
+PRICING DISPLAY:
+
+Clearly show: $44
+
+Add this line under pricing:
+A low-entry access point into high-level recalibration
+
+VALUE FRAMING:
+
+Position this course as:
+
+precise
+high-level
+immediately applicable
+
+Do NOT position this as passive learning.
+Do NOT frame this as “watch and learn.”
+
+This course changes how the user:
+
+makes decisions
+holds responsibility
+operates at a higher standard
+
+SECTION-SPECIFIC IMPROVEMENTS:
+
+“The Audacity Code” SECTION
+Keep the concept and tone
+Make the meaning clearer and more concrete
+Anchor it in behavior, decisions, and standards
+“You’re not stuck” SECTION
+
+Current idea:
+“You’re not stuck. It’s the version of you who can hold it all hasn’t been activated yet.”
+
+Refine for clarity while keeping tone:
+
+Make “holding it all” more concrete (visibility, responsibility, income, leadership)
+Keep it concise and sharp
+Do NOT over-explain
+
+FINAL QUALITY CHECK:
+
+Before completing:
+
+Ensure ZERO em dashes remain
+Ensure all messaging is clear to a cold audience
+Ensure tone has NOT changed
+Ensure offer is fully updated and clearly positioned as a self-paced course
+Ensure module clarity is included
+Ensure all red backgrounds use white text
