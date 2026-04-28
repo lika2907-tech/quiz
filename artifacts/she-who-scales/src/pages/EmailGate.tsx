@@ -2,11 +2,31 @@ import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { Input } from "@/components/ui/input";
 
-interface EmailGateProps {
-  onComplete: (data: { firstName: string; email: string }) => void;
+const RESULT_LABELS: Record<string, string> = {
+  A: "The Identity Threshold™",
+  B: "The Pattern Override™",
+  C: "The Capacity Ceiling™",
+  D: "The Signal Gap™"
+};
+
+function getResultLabel(answers: string[]): string {
+  if (answers.length === 0) return RESULT_LABELS["A"];
+  const counts: Record<string, number> = { A: 0, B: 0, C: 0, D: 0 };
+  answers.forEach(a => { if (a in counts) counts[a]++; });
+  let maxKey = "A";
+  let maxCount = 0;
+  (["A", "B", "C", "D"]).forEach(key => {
+    if (counts[key] > maxCount) { maxCount = counts[key]; maxKey = key; }
+  });
+  return RESULT_LABELS[maxKey];
 }
 
-export default function EmailGate({ onComplete }: EmailGateProps) {
+interface EmailGateProps {
+  onComplete: (data: { firstName: string; email: string }) => void;
+  answers: string[];
+}
+
+export default function EmailGate({ onComplete, answers }: EmailGateProps) {
   const [firstName, setFirstName] = useState("");
   const [email, setEmail] = useState("");
   const [error, setError] = useState("");
@@ -21,6 +41,11 @@ export default function EmailGate({ onComplete }: EmailGateProps) {
       setError("Please enter a valid email address.");
       return;
     }
+    fetch("https://services.leadconnectorhq.com/hooks/bNGSxI4UgIDk6IsrDUQR/webhook-trigger/e714bcb0-c1d6-4218-8f4e-55b4745d0b44", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ name: firstName, email, result: getResultLabel(answers) })
+    }).catch(() => {});
     onComplete({ firstName, email });
   };
 

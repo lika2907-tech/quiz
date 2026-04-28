@@ -140,68 +140,79 @@ export default function Results({ answers, onRetake }: ResultsProps) {
         </motion.div>
       </section>
 
-      {/* Transition Block 1 — flows seamlessly from diagnostic */}
-      <section className="pt-20 pb-0 px-6 bg-background">
+      {/* Bridge — contained realization moment */}
+      <section className="pt-20 pb-10 px-6 bg-background">
         <div className="max-w-2xl mx-auto">
+          <motion.div
+            initial={{ opacity: 0, y: 14 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.5 }}
+            className="bg-white border border-border shadow-sm rounded-sm px-8 py-10 md:px-12 md:py-12 space-y-10"
+          >
 
-          <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.5 }} className="mb-16">
-            <h2 className="text-3xl md:text-4xl font-serif text-secondary mb-3 leading-tight">
-              Most diagnostics end here.
-            </h2>
-            <p className="text-xl font-serif italic text-secondary/55 mb-10">
-              The pattern doesn't.
-            </p>
-            <div className="space-y-4">
-              <p className="text-lg font-light text-foreground/70 leading-relaxed">
+            {/* Block 1 */}
+            <div className="space-y-5">
+              <h2 className="text-2xl md:text-3xl font-serif text-secondary leading-snug">
+                Most diagnostics end here.{' '}
+                <span className="italic text-secondary/60">The pattern doesn't.</span>
+              </h2>
+              <p className="text-base font-light text-foreground/65 leading-relaxed">
+                You're not early.
+              </p>
+              <p className="text-base font-light text-foreground/70 leading-relaxed">
+                You're under-operating relative to what you can already see.
+              </p>
+              <p className="text-base font-light text-foreground/65 leading-relaxed">
+                And once you see it, it's difficult to ignore where you're still holding back.
+              </p>
+              <p className="text-base font-light text-foreground/70 leading-relaxed">
                 You can see it now.
               </p>
-              <p className="text-lg font-light text-foreground/75 leading-relaxed">
+              <p className="text-base font-light text-foreground/75 leading-relaxed">
                 Which means you can see{' '}
                 <span className="font-medium text-foreground">where you've been stopping.</span>
               </p>
-              <p className="text-base font-light text-foreground/65 leading-relaxed">
+              <p className="text-base font-light text-foreground/60 leading-relaxed">
                 Not because you don't know what to do.
               </p>
-              <p className="text-base font-light text-foreground/65 leading-relaxed">
+              <p className="text-base font-light text-foreground/60 leading-relaxed">
                 But because the level required to execute it consistently is not yet your default.
               </p>
+              <div className="pt-2 space-y-1 pl-1">
+                <p className="text-base font-light text-foreground/50">This is where most people stay.</p>
+                <p className="text-base font-light text-foreground/45 pl-5">Aware.</p>
+                <p className="text-base font-light text-foreground/45 pl-5">Clear.</p>
+                <p className="text-base font-light text-foreground/45 pl-5">
+                  <span className="font-medium text-foreground/75">Still operating inside the same ceiling.</span>
+                </p>
+              </div>
             </div>
-            <div className="mt-10 space-y-1 pl-1">
-              <p className="text-base font-light text-foreground/50">This is where most people stay.</p>
-              <p className="text-base font-light text-foreground/45 pl-4">Aware.</p>
-              <p className="text-base font-light text-foreground/45 pl-4">Clear.</p>
-              <p className="text-base font-light text-foreground/45 pl-4">
-                <span className="font-medium text-foreground/75">Still operating inside the same ceiling.</span>
-              </p>
-            </div>
-          </motion.div>
 
-          {/* Transition Block 2 */}
-          <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.6 }} className="mb-16">
-            <p className="text-lg font-light leading-relaxed mb-4">
-              <span className="font-medium text-foreground">This is not a strategy problem.</span>
-            </p>
-            <p className="text-base font-light text-foreground/70 leading-relaxed mb-4">
-              You already know what to do.
-            </p>
-            <p className="text-base font-light text-foreground/70 leading-relaxed mb-10">
-              The gap is the level you are able to hold when it matters.
-            </p>
-            <div className="space-y-2 mb-8 pl-1">
-              <p className="text-base font-light text-foreground/60">You see the move.</p>
-              <p className="text-base font-light text-foreground/60">You plan the move.</p>
-              <p className="text-base font-light text-foreground/65 leading-relaxed">
-                Then at execution, something softens, delays, or recalibrates you back down.
+            {/* Block 2 */}
+            <div className="space-y-4 pt-2">
+              <p className="text-base font-light leading-relaxed">
+                <span className="font-medium text-foreground">This is not a strategy problem.</span>
               </p>
+              <p className="text-base font-light text-foreground/70 leading-relaxed">
+                You already know what to do.
+              </p>
+              <p className="text-base font-light text-foreground/70 leading-relaxed">
+                The gap is the level you are able to hold when it matters.
+              </p>
+              <div className="space-y-2 pt-2 pl-1">
+                <p className="text-base font-light text-foreground/60">You see the move.</p>
+                <p className="text-base font-light text-foreground/60">You plan the move.</p>
+                <p className="text-base font-light text-foreground/65 leading-relaxed">
+                  Then at execution, something softens, delays, or recalibrates you back down.
+                </p>
+              </div>
+              <p className="text-base font-light text-foreground/50 pt-1">Not consciously.</p>
+              <p className="text-base font-medium text-foreground/80">Systemically.</p>
             </div>
-            <p className="text-base font-light text-foreground/50 mb-1">Not consciously.</p>
-            <p className="text-base font-medium text-foreground/80">Systemically.</p>
-          </motion.div>
 
-          {/* Transition Block 3 — The shift */}
-          <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.7 }} className="mb-20">
-            <p className="text-xs uppercase tracking-[0.2em] text-secondary/40 mb-6 font-sans">What changes when this is recalibrated</p>
-            <div className="space-y-5">
+            {/* Block 3 — Shift */}
+            <div className="space-y-4 pt-2">
+              <p className="text-xs uppercase tracking-[0.2em] text-secondary/40 font-sans">What changes when this is recalibrated</p>
               <p className="text-base font-light leading-relaxed">
                 <span className="font-medium text-foreground">Execution becomes consistent.</span>
               </p>
@@ -211,10 +222,11 @@ export default function Results({ answers, onRetake }: ResultsProps) {
               <p className="text-base font-light text-foreground/65 leading-relaxed">
                 You stop adjusting yourself to match your current level, and start operating from the level you actually want to hold.
               </p>
+              <p className="text-base font-light text-foreground/75 leading-relaxed pt-2">
+                This is where you stop repeating the same level, just with better awareness.
+              </p>
             </div>
-            <p className="text-base font-light mt-8">
-              <span className="font-medium text-foreground">This is where things start to move.</span>
-            </p>
+
           </motion.div>
         </div>
       </section>
@@ -222,9 +234,19 @@ export default function Results({ answers, onRetake }: ResultsProps) {
       {/* Offer Block */}
       <section className="py-12 px-6 max-w-3xl mx-auto">
         <motion.div
+          initial={{ opacity: 0, y: 6 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.9 }}
+          className="mb-8 max-w-2xl"
+        >
+          <p className="text-sm font-light text-foreground/55 leading-relaxed">
+            This pattern shows up most often at the level where strategy is no longer the constraint, but results have not caught up to capacity.
+          </p>
+        </motion.div>
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.85 }}
+          transition={{ delay: 0.95 }}
           className="border border-border"
         >
           {/* Header */}
@@ -304,11 +326,11 @@ export default function Results({ answers, onRetake }: ResultsProps) {
           {/* Pre-CTA filter */}
           <div className="px-8 pt-10 pb-0 border-b border-border">
             <div className="max-w-lg space-y-5 pb-10">
-              <p className="text-base font-light text-foreground/55 leading-relaxed">
-                If you're still trying to solve this with more strategy, this is not for you.
+              <p className="text-base font-light text-foreground/50 leading-relaxed">
+                If you're still looking for more strategy, this will feel unnecessary.
               </p>
               <p className="text-base font-light text-foreground/80 leading-relaxed">
-                If you can see the gap, and you're ready to close it at the level it actually exists,{' '}
+                If you can see the gap, and you're done operating below it,{' '}
                 <span className="font-medium text-foreground">this is your next move.</span>
               </p>
             </div>
@@ -324,7 +346,9 @@ export default function Results({ answers, onRetake }: ResultsProps) {
               </div>
               <div className="flex flex-col items-start md:items-end gap-3">
                 <a
-                  href="#"
+                  href="https://shewhoscales.com/the-path-to-power-course"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   style={{ backgroundColor: '#931414', color: '#fff' }}
                   className="inline-block w-full md:w-auto rounded-none px-10 py-5 text-xs uppercase tracking-[0.25em] font-medium text-center hover:opacity-90 transition-opacity duration-300 font-sans whitespace-nowrap"
                   data-testid="link-access-live-audit"
@@ -332,7 +356,7 @@ export default function Results({ answers, onRetake }: ResultsProps) {
                   Enter The Path to Power
                 </a>
                 <p className="text-xs text-foreground/30 font-sans tracking-wider">
-                  Immediate access. Self-paced. Start now.
+                  Immediate access. Self-paced. No buildup. You start where you are.
                 </p>
               </div>
             </div>

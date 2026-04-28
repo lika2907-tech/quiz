@@ -1,0 +1,158 @@
+CRITICAL RULES:
+
+Do NOT modify or break the results logic
+Do NOT change how results are calculated or displayed
+Do NOT edit or restructure any code above the offer section
+You MAY redesign and improve the offer section only
+Preserve tone (elevated, precise, authoritative)
+
+PART 1 — BRIDGE + OFFER SECTION
+
+Keep all existing offer section copy the same EXCEPT where explicitly updated below.
+
+BRIDGE CONTENT (REPLACE EXISTING TRANSITION TEXT ONLY):
+
+Most diagnostics end here. The pattern doesn’t.
+
+You’re not early.
+
+You’re under-operating relative to what you can already see.
+
+And once you see it, it’s difficult to ignore where you’re still holding back.
+
+You can see it now.
+
+Which means you can see where you’ve been stopping.
+
+Not because you don’t know what to do.
+
+But because the level required to execute it consistently is not yet your default.
+
+This is where most people stay.
+
+Aware.
+Clear.
+Still operating inside the same ceiling.
+
+UPDATE THIS LINE IN SHIFT SECTION:
+
+Replace:
+“This is where things start to move.”
+
+With:
+
+This is where you stop repeating the same level, just with better awareness.
+
+ADD THIS LINE ABOVE OFFER TITLE:
+
+This pattern shows up most often at the level where strategy is no longer the constraint, but results have not caught up to capacity.
+
+UPDATE PRE-CTA TEXT:
+
+If you’re still looking for more strategy, this will feel unnecessary.
+
+If you can see the gap, and you’re done operating below it,
+
+this is your next move.
+
+UPDATE CTA:
+
+Button text: Enter The Path to Power
+Button link: https://shewhoscales.com/the-path-to-power-course
+
+UPDATE CTA MICROTEXT:
+
+Immediate access. Self-paced. No buildup. You start where you are.
+
+DO NOT REWRITE OR DUPLICATE:
+
+Modules section
+Outcomes section
+“What’s included”
+Pricing structure
+
+Leave those exactly as they are.
+
+PART 2 — BRIDGE DESIGN (HIGH PRIORITY)
+
+The bridge section must be visually separated using a soft container.
+
+CONTAINER STYLE:
+
+Background: white (or slightly lighter than page background)
+Add subtle border OR soft shadow (minimal, premium look)
+Border radius: small to medium (not overly rounded)
+Padding: generous spacing on all sides
+Max width: slightly narrower than main content
+
+LAYOUT:
+
+Center the container
+Add significant spacing above and below
+No heavy dividers or thick lines
+
+TYPOGRAPHY:
+
+Left-aligned text
+Slightly increased line height
+Allow lines to stand alone (no dense paragraphs)
+
+EMPHASIS:
+
+Use subtle emphasis (bold or slight contrast) ONLY for:
+
+“you can see where you’ve been stopping”
+“Still operating inside the same ceiling”
+“This is not a strategy problem”
+“Not consciously. Systemically.”
+“this is your next move”
+
+Do NOT overuse emphasis.
+
+INTENT:
+
+This section should feel like a contained realization moment that leads into the offer.
+
+PART 3 — WEBHOOK INTEGRATION
+
+When a user submits their name and email, send data to:
+
+https://services.leadconnectorhq.com/hooks/bNGSxI4UgIDk6IsrDUQR/webhook-trigger/e714bcb0-c1d6-4218-8f4e-55b4745d0b44
+
+SEND THIS JSON:
+
+{
+"name": "USER_NAME",
+"email": "USER_EMAIL",
+"result": "RESULT_TITLE"
+}
+
+REQUIREMENTS:
+
+RESULT_TITLE = dynamically pull the main result heading (e.g. “The Identity Threshold™”)
+Use fetch() POST request
+Content-Type: application/json
+Trigger on form submission
+Do NOT block user experience if request fails
+
+EXAMPLE:
+
+fetch("https://services.leadconnectorhq.com/hooks/bNGSxI4UgIDk6IsrDUQR/webhook-trigger/e714bcb0-c1d6-4218-8f4e-55b4745d0b44", {
+method: "POST",
+headers: {
+"Content-Type": "application/json"
+},
+body: JSON.stringify({
+name: nameValue,
+email: emailValue,
+result: resultTitle
+})
+});
+
+FINAL CHECK:
+
+Results logic remains untouched
+Offer section is visually improved and structured
+Bridge section stands out clearly
+CTA links correctly
+Webhook sends correct data

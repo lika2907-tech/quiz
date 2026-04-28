@@ -47,7 +47,7 @@ function App() {
               <Quiz key="quiz" onComplete={handleCompleteQuiz} />
             )}
             {currentScreen === "email" && (
-              <EmailGate key="email" onComplete={handleCompleteEmail} />
+              <EmailGate key="email" onComplete={handleCompleteEmail} answers={answers} />
             )}
             {currentScreen === "results" && (
               <Results key="results" answers={answers} onRetake={handleRetake} />
