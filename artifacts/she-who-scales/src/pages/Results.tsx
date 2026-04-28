@@ -140,92 +140,162 @@ export default function Results({ answers, onRetake }: ResultsProps) {
         </motion.div>
       </section>
 
-      {/* Transition */}
-      <section className="py-20 px-6 bg-card border-t border-border">
-        <div className="max-w-2xl mx-auto text-center">
-          <p className="text-xs uppercase tracking-[0.2em] text-secondary/40 mb-8 font-sans">What comes next</p>
-          <h2 className="text-3xl md:text-4xl font-serif text-secondary mb-6">Most diagnostics stop here.</h2>
-          <p className="text-lg font-light text-foreground/70 leading-relaxed">
-            A name for the pattern. A description of what is happening. And then nothing changes. Because awareness without a clear path to recalibration is just clarity about a problem you still do not know how to solve.
-          </p>
-          <p className="text-lg font-light text-foreground/70 leading-relaxed mt-4">
-            The Path to Power is what comes next.
-          </p>
+      {/* Transition — flows from diagnostic, no divider */}
+      <section className="pt-20 pb-16 px-6 bg-background">
+        <div className="max-w-3xl mx-auto">
+
+          {/* Opening statement */}
+          <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.5 }}>
+            <h2 className="text-3xl md:text-4xl font-serif text-secondary mb-5 leading-tight">
+              Most diagnostics end here.
+            </h2>
+            <p className="text-xl font-serif italic text-secondary/60 mb-12">
+              The pattern doesn't.
+            </p>
+          </motion.div>
+
+          {/* The argument */}
+          <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.6 }} className="space-y-5 mb-14">
+            <p className="text-lg font-light text-foreground/75 leading-relaxed">
+              A name for the pattern does not change it.
+            </p>
+            <p className="text-lg font-light text-foreground/75 leading-relaxed">
+              Clarity without recalibration keeps you aware of the problem, while still operating inside it.
+            </p>
+            <p className="text-base font-light text-foreground/50 leading-relaxed">
+              This is where most people stay.
+            </p>
+          </motion.div>
+
+          {/* The real gap */}
+          <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.7 }} className="mb-14">
+            <p className="text-xs uppercase tracking-[0.2em] text-secondary/40 mb-5 font-sans">The actual gap</p>
+            <p className="text-base font-light text-foreground/75 leading-relaxed mb-3">
+              This is not a strategy problem.
+            </p>
+            <p className="text-base font-light text-foreground/75 leading-relaxed mb-3">
+              You already understand what to do.
+            </p>
+            <p className="text-lg font-light text-foreground/80 leading-relaxed">
+              The gap is not knowledge. It is the level you are able to consistently operate from.
+            </p>
+          </motion.div>
+
+          {/* Two columns: without vs with recalibration */}
+          <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.8 }} className="grid md:grid-cols-2 gap-0 border border-border mb-2">
+            <div className="p-7 border-b md:border-b-0 md:border-r border-border">
+              <p className="text-xs uppercase tracking-[0.2em] text-secondary/40 mb-5 font-sans">Without recalibration</p>
+              <div className="space-y-3">
+                {[
+                  "You see the move.",
+                  "You plan the move.",
+                  "You hesitate, delay, or dilute it at execution."
+                ].map((line, i) => (
+                  <div key={i} className="flex gap-3 items-start">
+                    <span className="text-secondary/20 font-sans text-xs mt-2 flex-shrink-0">·</span>
+                    <p className="text-sm font-light text-foreground/65 leading-relaxed">{line}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+            <div className="p-7 bg-card">
+              <p className="text-xs uppercase tracking-[0.2em] text-secondary/40 mb-5 font-sans">What changes</p>
+              <div className="space-y-3">
+                {[
+                  "Execution stabilizes.",
+                  "Decisions become faster and cleaner.",
+                  "You stop negotiating with levels you have already outgrown."
+                ].map((line, i) => (
+                  <div key={i} className="flex gap-3 items-start">
+                    <span className="text-secondary/30 font-sans text-xs mt-2 flex-shrink-0">·</span>
+                    <p className="text-sm font-light text-foreground/80 leading-relaxed">{line}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </motion.div>
+
+          <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.9 }}>
+            <p className="text-xs uppercase tracking-[0.2em] text-secondary/35 font-sans text-right pt-4 pr-1">
+              This is the shift.
+            </p>
+          </motion.div>
         </div>
       </section>
 
-      {/* Offer Block: The Path to Power */}
+      {/* Offer Block */}
       <section className="py-12 px-6 max-w-3xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.5 }}
+          transition={{ delay: 1.0 }}
           className="border border-border"
         >
-          {/* Offer Header — dark bg, all white text */}
-          <div className="bg-secondary px-8 py-10 text-white text-center">
-            <p className="text-xs uppercase tracking-[0.25em] text-white/50 mb-5 font-sans">She Who Scales™ · Self-Paced Course</p>
-            <h2 className="text-3xl md:text-4xl font-serif text-white mb-3">The Path to Power</h2>
-            <p className="text-sm text-white/70 font-light tracking-wide leading-relaxed max-w-md mx-auto">
+          {/* Header */}
+          <div className="bg-secondary px-8 py-12 text-white">
+            <p className="text-xs uppercase tracking-[0.25em] text-white/40 mb-6 font-sans">She Who Scales™ · Self-Paced Course</p>
+            <h2 className="text-4xl md:text-5xl font-serif text-white mb-4 leading-tight">The Path to Power</h2>
+            <p className="text-base text-white/65 font-light leading-relaxed max-w-lg">
               A self-paced recalibration course for women operating below their actual capacity.
             </p>
           </div>
 
-          {/* Positioning */}
+          {/* What this is */}
           <div className="px-8 py-10 border-b border-border bg-background">
-            <p className="text-xs uppercase tracking-[0.2em] text-secondary/50 mb-6 font-sans">What this is</p>
-            <p className="text-base font-light text-foreground/80 leading-relaxed mb-4">
-              This is a self-paced course designed to recalibrate the internal standard required to hold higher levels of income, visibility, and leadership.
-            </p>
-            <p className="text-base font-light text-foreground/80 leading-relaxed mb-4">
-              It is structured, intentional, and built for immediate integration.
-            </p>
-            <p className="text-sm font-medium text-secondary uppercase tracking-wider mt-6">This is not beginner content.</p>
-            <p className="text-base font-light text-foreground/70 leading-relaxed mt-2">
-              This is for women who already have results but feel capped despite strategy.
-            </p>
+            <div className="space-y-4 max-w-xl">
+              <p className="text-base font-light text-foreground/80 leading-relaxed">
+                This is a structured recalibration of the internal standard required to hold higher levels of income, visibility, and leadership.
+              </p>
+              <p className="text-base font-light text-foreground/80 leading-relaxed">
+                It is designed for immediate integration.
+              </p>
+              <p className="text-sm text-secondary font-medium uppercase tracking-wider pt-2">This is not beginner content.</p>
+              <p className="text-base font-light text-foreground/65 leading-relaxed">
+                This is for women who already have results but are not fully operating at their next level.
+              </p>
+            </div>
           </div>
 
-          {/* Core Outcome */}
+          {/* Outcomes */}
           <div className="px-8 py-10 border-b border-border">
-            <p className="text-xs uppercase tracking-[0.2em] text-secondary/50 mb-6 font-sans">After completing this course</p>
-            <div className="space-y-4">
+            <p className="text-xs uppercase tracking-[0.2em] text-secondary/50 mb-7 font-sans">What you will leave with</p>
+            <div className="space-y-5">
               {[
-                "You understand what is limiting your current level, specifically.",
-                "You can identify the gap between your current identity and the level you want to operate at.",
-                "You begin operating at a higher internal standard that supports more income, visibility, and responsibility."
+                "You understand exactly what is limiting your current level.",
+                "You identify the gap between your current identity and the level you are attempting to operate at.",
+                "You begin operating from a higher internal standard that supports more income, visibility, and responsibility."
               ].map((line, i) => (
-                <div key={i} className="flex gap-4 items-start">
-                  <span className="text-secondary/25 font-sans text-xs mt-2 flex-shrink-0">·</span>
+                <div key={i} className="flex gap-5 items-start">
+                  <span className="font-serif text-lg text-secondary/20 flex-shrink-0 w-5 mt-0.5">0{i + 1}</span>
                   <p className="text-base font-light text-foreground/80 leading-relaxed">{line}</p>
                 </div>
               ))}
             </div>
           </div>
 
-          {/* Course Structure */}
+          {/* Modules */}
           <div className="px-8 py-10 border-b border-border bg-card">
-            <div className="flex items-baseline justify-between mb-8">
-              <p className="text-xs uppercase tracking-[0.2em] text-secondary/50 font-sans">Course structure</p>
-              <p className="text-xs uppercase tracking-[0.2em] text-secondary/40 font-sans">4 modules · ~30 minutes each</p>
+            <div className="flex items-baseline justify-between mb-8 flex-wrap gap-2">
+              <p className="text-xs uppercase tracking-[0.2em] text-secondary/50 font-sans">The modules</p>
+              <p className="text-xs uppercase tracking-[0.2em] text-secondary/35 font-sans">4 modules · approx. 30 minutes each</p>
             </div>
             <div className="space-y-0">
               {modules.map((mod, i) => (
-                <div key={i} className="border-b border-border py-6 last:border-0 flex gap-6 items-start">
-                  <span className="font-serif text-xl text-secondary/20 flex-shrink-0 w-6 mt-0.5">0{i + 1}</span>
+                <div key={i} className="border-b border-border py-6 last:border-0 grid grid-cols-[2rem_1fr] gap-4 items-start">
+                  <span className="font-serif text-base text-secondary/25 mt-0.5">0{i + 1}</span>
                   <div>
-                    <p className="text-sm font-medium text-secondary mb-1 tracking-wide">{mod.name}</p>
-                    <p className="text-sm font-light text-foreground/65 leading-relaxed">{mod.desc}</p>
+                    <p className="text-sm font-medium text-secondary mb-1.5 tracking-wide">{mod.name}</p>
+                    <p className="text-sm font-light text-foreground/60 leading-relaxed">{mod.desc}</p>
                   </div>
                 </div>
               ))}
             </div>
           </div>
 
-          {/* What's Included */}
+          {/* What's included */}
           <div className="px-8 py-8 border-b border-border">
             <p className="text-xs uppercase tracking-[0.2em] text-secondary/50 mb-5 font-sans">What's included</p>
-            <div className="grid sm:grid-cols-2 gap-3">
+            <div className="grid sm:grid-cols-2 gap-y-3 gap-x-8">
               {included.map((item, i) => (
                 <div key={i} className="flex gap-3 items-start">
                   <span className="text-secondary/25 font-sans text-xs mt-2 flex-shrink-0">·</span>
@@ -236,22 +306,27 @@ export default function Results({ answers, onRetake }: ResultsProps) {
           </div>
 
           {/* Price + CTA */}
-          <div className="px-8 py-10 text-center bg-background">
-            <p className="text-xs uppercase tracking-[0.2em] text-secondary/40 mb-4 font-sans">Investment</p>
-            <p className="text-5xl font-serif text-secondary mb-3">$44</p>
-            <p className="text-sm font-light text-foreground/50 mb-10">A low-entry access point into high-level recalibration.</p>
-
-            <a
-              href="#"
-              style={{ backgroundColor: '#931414', color: '#fff' }}
-              className="inline-block w-full md:w-auto rounded-none px-12 py-5 text-xs uppercase tracking-[0.25em] font-medium text-center hover:opacity-90 transition-opacity duration-300 font-sans"
-              data-testid="link-access-live-audit"
-            >
-              Enroll in The Path to Power
-            </a>
-            <p className="text-xs text-foreground/35 mt-5 uppercase tracking-widest font-sans">
-              Immediate access · Self-paced
-            </p>
+          <div className="px-8 py-12 bg-background">
+            <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-8">
+              <div>
+                <p className="text-xs uppercase tracking-[0.2em] text-secondary/40 mb-2 font-sans">Investment</p>
+                <p className="text-5xl font-serif text-secondary mb-1">$44</p>
+                <p className="text-sm font-light text-foreground/45 leading-relaxed">A low-entry access point into high-level recalibration.</p>
+              </div>
+              <div className="flex flex-col items-start md:items-end gap-3">
+                <a
+                  href="#"
+                  style={{ backgroundColor: '#931414', color: '#fff' }}
+                  className="inline-block w-full md:w-auto rounded-none px-10 py-5 text-xs uppercase tracking-[0.25em] font-medium text-center hover:opacity-90 transition-opacity duration-300 font-sans whitespace-nowrap"
+                  data-testid="link-access-live-audit"
+                >
+                  Enter The Path to Power
+                </a>
+                <p className="text-xs text-foreground/30 uppercase tracking-widest font-sans">
+                  Immediate access · Self-paced
+                </p>
+              </div>
+            </div>
           </div>
         </motion.div>
 
