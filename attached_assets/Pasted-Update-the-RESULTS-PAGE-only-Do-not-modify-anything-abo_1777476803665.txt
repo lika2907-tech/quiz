@@ -1,0 +1,177 @@
+Update the RESULTS PAGE only.
+
+Do not modify anything above line 143.
+
+Everything below line 143 (transition + offer section) must be fully replaced.
+
+---
+
+STRUCTURE:
+
+1. Bridge
+2. Offer Header
+3. Positioning
+4. Outcomes
+5. Modules
+6. CTA
+
+---
+
+BRIDGE (REPLACE COPY):
+
+Most diagnostics end here. **The pattern doesn’t.**
+
+You’re not early.
+
+**You’re operating below a level you can already see.**
+
+You can see what needs to happen.
+
+You’re just **not consistently holding the level required to execute it.**
+
+---
+
+You’re not lacking direction.
+
+**You’re not lacking strategy.**
+
+You’re not lacking awareness.
+
+The gap is in how you hold the level when it actually matters.
+
+---
+
+So you repeat the same level.
+
+With better awareness.
+
+**You stay just below the level you’re capable of holding.**
+
+---
+
+The work here is not adding anything.
+
+It’s **recalibrating the level you operate from when it matters.**
+
+---
+
+This is where most people stay.
+
+Aware.
+Clear.
+**Still operating inside the same ceiling.**
+
+---
+
+BRIDGE RULES:
+
+* No indentation
+* No gray text
+* One line per sentence
+* Only the bolded phrases are emphasized
+
+---
+
+OFFER HEADER:
+
+Keep red section.
+
+Title:
+The Path to Power
+
+Keep existing subline.
+
+Increase padding and spacing.
+
+---
+
+POSITIONING (REPLACE):
+
+This is where you recalibrate the level you operate from.
+
+Not what you know.
+Not what you plan.
+
+The standard you hold when it’s time to execute.
+
+This is for women who are no longer building capacity,
+but are still operating below it.
+
+---
+
+OUTCOMES:
+
+* where you are still operating below your actual level
+* what is keeping your execution inconsistent at higher levels
+* how to shift into a standard that holds more visibility, responsibility, and income
+
+---
+
+MODULES (FIX ORDER):
+
+01 Aligned & Paid
+02 The Audacity Code
+03 Unapologetic & Seen
+04 The Path to Power
+
+Add spacing between items and subtle dividers.
+
+---
+
+CTA (REBUILD):
+
+Stack vertically. Center everything.
+
+Pre-CTA:
+
+Right now, you’re not lacking strategy.
+
+You’re repeating a lower operating level with better awareness.
+
+You can stay here, refining and adjusting…
+
+or you can shift the level you operate from.
+
+---
+
+Price:
+
+$44
+Low-entry access to recalibration
+
+---
+
+Button:
+
+Step into your next operating level
+
+Link:
+https://shewhoscales.com/the-path-to-power-course
+
+---
+
+Microtext:
+
+You don’t need more information.
+You need a different standard.
+
+---
+
+BUTTON STYLE:
+
+* Larger size
+* More padding
+* Subtle pulse animation (scale 1 → 1.02 → 1)
+* Smooth hover scale (1.03)
+
+---
+
+FINAL CHECK:
+
+* Nothing above line 143 changed
+* No indentation issues
+* No gray text
+* CTA centered and prominent
+* Layout clearly different
+
+Execute exactly.
