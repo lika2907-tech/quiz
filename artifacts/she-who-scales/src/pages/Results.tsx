@@ -188,45 +188,6 @@ export default function Results({ answers, onRetake }: ResultsProps) {
               </div>
             </div>
 
-            {/* Block 2 */}
-            <div className="space-y-5 mb-16">
-              <p className="text-base font-light leading-loose">
-                <span className="font-medium text-foreground">This is not a strategy problem.</span>
-              </p>
-              <p className="text-base font-light text-foreground/70 leading-loose">
-                You already know what to do.
-              </p>
-              <p className="text-base font-light text-foreground/70 leading-loose">
-                The gap is the level you are able to hold when it matters.
-              </p>
-              <div className="space-y-2 pt-2 pl-1">
-                <p className="text-base font-light text-foreground/55 leading-loose">You see the move.</p>
-                <p className="text-base font-light text-foreground/55 leading-loose">You plan the move.</p>
-                <p className="text-base font-light text-foreground/60 leading-loose">
-                  Then at execution, something softens, delays, or recalibrates you back down.
-                </p>
-              </div>
-              <p className="text-base font-light text-foreground/45 pt-2">Not consciously.</p>
-              <p className="text-base font-medium text-foreground/80">Systemically.</p>
-            </div>
-
-            {/* Block 3 — Shift */}
-            <div className="space-y-5">
-              <p className="text-xs uppercase tracking-[0.2em] text-secondary/40 font-sans">What changes when this is recalibrated</p>
-              <p className="text-base font-light leading-loose">
-                <span className="font-medium text-foreground">Execution becomes consistent.</span>
-              </p>
-              <p className="text-base font-light text-foreground/70 leading-loose">
-                Decisions become faster and cleaner.
-              </p>
-              <p className="text-base font-light text-foreground/65 leading-loose">
-                You stop adjusting yourself to match your current level, and start operating from the level you actually want to hold.
-              </p>
-              <p className="text-base font-light text-foreground/75 leading-loose pt-2">
-                This is where you stop repeating the same level, just with better awareness.
-              </p>
-            </div>
-
           </motion.div>
         </div>
       </section>

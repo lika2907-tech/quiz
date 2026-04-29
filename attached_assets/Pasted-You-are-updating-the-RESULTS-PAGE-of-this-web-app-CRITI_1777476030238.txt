@@ -1,0 +1,258 @@
+You are updating the RESULTS PAGE of this web app.
+
+---
+
+CRITICAL CONTEXT:
+
+This task applies ONLY to the RESULTS PAGE (the page shown after a user completes the diagnostic and sees their result).
+
+---
+
+NON-NEGOTIABLE RULE:
+
+DO NOT modify anything above line 143 on the RESULTS PAGE.
+
+* Do NOT touch results logic
+* Do NOT change how results are calculated
+* Do NOT change any dynamic rendering
+* Do NOT edit any content above line 143
+
+Everything above line 143 must remain EXACTLY as-is.
+
+---
+
+WHAT EXISTS ABOVE LINE 143:
+
+* Result title (e.g. “The Identity Threshold™”)
+* Diagnostic explanation
+* Dynamic logic and rendering
+
+This section is OFF LIMITS.
+
+---
+
+WHAT YOU ARE ALLOWED TO MODIFY:
+
+ONLY the content BELOW line 143 on the RESULTS PAGE.
+
+This includes:
+
+* Transition (bridge) section
+* Offer section (“The Path to Power”)
+* Modules
+* CTA
+
+---
+
+TASK (MANDATORY):
+
+Within the RESULTS PAGE, BELOW line 143:
+
+1. DELETE the entire existing transition section
+2. DELETE the entire existing offer section
+3. REBUILD both sections completely
+
+Do NOT reuse the old layout.
+
+---
+
+IMPORTANT:
+
+You are NOT editing text inside the current layout.
+
+You are REPLACING the entire layout structure below line 143.
+
+---
+
+DEBUG STEP (MANDATORY):
+
+Before rebuilding:
+
+Add this temporary text at the TOP of the section below line 143:
+
+NEW OFFER SECTION ACTIVE
+
+If this text does NOT appear on the RESULTS PAGE:
+→ You are editing the wrong file or component
+→ STOP and locate the correct section
+
+Only proceed once this text is visible.
+
+---
+
+NEW STRUCTURE (REQUIRED ORDER):
+
+1. Bridge (transition)
+2. Offer header (red block)
+3. Positioning
+4. Outcomes
+5. Modules
+6. CTA section
+
+---
+
+SECTION 1 — BRIDGE
+
+ADD this EXACT content:
+
+Most diagnostics end here. The pattern doesn’t.
+
+You’re not early.
+
+You’re under-operating relative to what you can already see.
+
+And once you see it, it’s difficult to ignore where you’re still holding back.
+
+You can see it now.
+
+Which means you can see where you’ve been stopping.
+
+Not because you don’t know what to do.
+
+But because the level required to execute it consistently is not yet your default.
+
+This is where most people stay.
+
+Aware.
+Clear.
+Still operating inside the same ceiling.
+
+---
+
+BRIDGE DESIGN RULES:
+
+* Do NOT use a heavy box or thick border
+* Use a narrower content width
+* Add LARGE spacing above and below
+* First line slightly larger than the rest
+* Each sentence on its own line
+* No dense paragraphs
+
+---
+
+SECTION 2 — OFFER HEADER
+
+Create a red background section.
+
+Inside:
+
+Title: The Path to Power
+Subline: keep existing text
+
+DESIGN:
+
+* Increase padding significantly
+* Add spacing above section
+* Make visually distinct
+
+---
+
+SECTION 3 — POSITIONING (REPLACE TEXT)
+
+This is where you recalibrate the level you operate from.
+
+Not what you know.
+Not what you plan.
+
+The standard you hold when it’s time to execute.
+
+This is for women who are no longer building capacity,
+but are still operating below it.
+
+---
+
+SECTION 4 — OUTCOMES
+
+Bullet list:
+
+* where you are still operating below your actual level
+* what is keeping your execution inconsistent at higher levels
+* how to shift into a standard that holds more visibility, responsibility, and income
+
+---
+
+SECTION 5 — MODULES
+
+Keep modules but enforce this order:
+
+01 Aligned & Paid
+02 The Audacity Code
+03 Unapologetic & Seen
+04 The Path to Power
+
+DESIGN:
+
+* Add spacing between modules
+* Add subtle divider lines
+* Slightly bold titles
+
+---
+
+SECTION 6 — CTA (FULL REBUILD)
+
+PRE-CTA:
+
+Right now, you’re not lacking strategy.
+
+You’re repeating a lower operating level with better awareness.
+
+You can stay here,
+refining, adjusting, trying to execute cleaner,
+
+or you can shift the level you operate from.
+
+---
+
+PRICING:
+
+$44
+
+Low-entry access to recalibration
+
+---
+
+CTA BUTTON:
+
+Step into your next operating level
+
+Link:
+https://shewhoscales.com/the-path-to-power-course
+
+---
+
+MICROTEXT:
+
+You don’t need more information.
+You need a different standard.
+
+---
+
+CTA DESIGN RULES:
+
+* Add LARGE spacing above CTA section
+* Clearly separate it from modules
+* Make button larger with more padding
+* Ensure strong contrast
+* Desktop: price left, button right
+* Mobile: stack vertically with spacing
+
+---
+
+FINAL STEP:
+
+Remove the debug text:
+NEW OFFER SECTION ACTIVE
+
+---
+
+FINAL CHECK:
+
+* NOTHING above line 143 on the RESULTS PAGE was modified
+* The entire section below line 143 is rebuilt
+* Layout looks clearly different (not just text changes)
+* Spacing is improved
+* CTA stands out strongly
+
+---
+
+Execute EXACTLY as written.
