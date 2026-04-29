@@ -140,46 +140,44 @@ export default function Results({ answers, onRetake }: ResultsProps) {
         </motion.div>
       </section>
 
-      {/* Bridge — airy, no card */}
-      <section className="pt-24 pb-20 px-6 bg-background">
-        <div className="max-w-xl mx-auto">
+      {/* ─── BRIDGE ─── */}
+      <section className="pt-28 pb-24 px-6 bg-background">
+        <div className="max-w-lg mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5 }}
           >
+            <h2 className="text-3xl md:text-4xl font-serif text-secondary leading-snug mb-10">
+              Most diagnostics end here.
+              <br />
+              <span className="italic text-secondary/55">The pattern doesn't.</span>
+            </h2>
 
             {/* Block 1 */}
             <div className="space-y-6 mb-16">
-              <h2 className="text-3xl md:text-4xl font-serif text-secondary leading-snug">
-                Most diagnostics end here.
-                <br />
-                <span className="italic text-secondary/55">The pattern doesn't.</span>
-              </h2>
-              <div className="space-y-5 pt-2">
-                <p className="text-base font-light text-foreground/65 leading-loose">
-                  You're not early.
-                </p>
-                <p className="text-base font-light text-foreground/70 leading-loose">
-                  You're under-operating relative to what you can already see.
-                </p>
-                <p className="text-base font-light text-foreground/65 leading-loose">
-                  And once you see it, it's difficult to ignore where you're still holding back.
-                </p>
-                <p className="text-base font-light text-foreground/70 leading-loose">
-                  You can see it now.
-                </p>
-                <p className="text-base font-light text-foreground/75 leading-loose">
-                  Which means you can see{' '}
-                  <span className="font-medium text-foreground">where you've been stopping.</span>
-                </p>
-                <p className="text-base font-light text-foreground/60 leading-loose">
-                  Not because you don't know what to do.
-                </p>
-                <p className="text-base font-light text-foreground/60 leading-loose">
-                  But because the level required to execute it consistently is not yet your default.
-                </p>
-              </div>
+              <p className="text-base font-light text-foreground/65 leading-loose">
+                You're not early.
+              </p>
+              <p className="text-base font-light text-foreground/70 leading-loose">
+                You're under-operating relative to what you can already see.
+              </p>
+              <p className="text-base font-light text-foreground/65 leading-loose">
+                And once you see it, it's difficult to ignore where you're still holding back.
+              </p>
+              <p className="text-base font-light text-foreground/70 leading-loose">
+                You can see it now.
+              </p>
+              <p className="text-base font-light text-foreground/75 leading-loose">
+                Which means you can see{' '}
+                <span className="font-medium text-foreground">where you've been stopping.</span>
+              </p>
+              <p className="text-base font-light text-foreground/60 leading-loose">
+                Not because you don't know what to do.
+              </p>
+              <p className="text-base font-light text-foreground/60 leading-loose">
+                But because the level required to execute it consistently is not yet your default.
+              </p>
               <div className="pt-4 space-y-2">
                 <p className="text-base font-light text-foreground/50">This is where most people stay.</p>
                 <p className="text-base font-light text-foreground/40 pl-6">Aware.</p>
@@ -233,22 +231,12 @@ export default function Results({ answers, onRetake }: ResultsProps) {
         </div>
       </section>
 
-      {/* Offer Block */}
-      <section className="pb-16 px-6 max-w-3xl mx-auto">
+      {/* ─── OFFER ─── */}
+      <section className="pb-20 px-6 max-w-3xl mx-auto">
         <motion.div
-          initial={{ opacity: 0, y: 6 }}
+          initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.9 }}
-          className="mb-10 max-w-xl"
-        >
-          <p className="text-sm font-light text-foreground/50 leading-relaxed">
-            This pattern shows up most often at the level where strategy is no longer the constraint, but results have not caught up to capacity.
-          </p>
-        </motion.div>
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.95 }}
+          transition={{ delay: 0.85 }}
           className="border border-border"
         >
           {/* Header */}
@@ -311,16 +299,6 @@ export default function Results({ answers, onRetake }: ResultsProps) {
                     <p className="text-sm font-light text-foreground/55 leading-relaxed">{mod.desc}</p>
                   </div>
                 </div>
-              ))}
-            </div>
-          </div>
-
-          {/* What's included — de-emphasised */}
-          <div className="px-10 py-6 border-b border-border">
-            <p className="text-xs uppercase tracking-[0.2em] text-secondary/25 mb-4 font-sans">Included</p>
-            <div className="flex flex-wrap gap-x-8 gap-y-2">
-              {included.map((item, i) => (
-                <p key={i} className="text-xs font-light text-foreground/40 leading-relaxed">{item}</p>
               ))}
             </div>
           </div>

@@ -1,0 +1,219 @@
+You are updating the Results Page.
+
+You already identified the correct boundary:
+
+Everything above line 143 (results logic, header, diagnostic content) must remain completely untouched.
+
+---
+
+STRICT RULES:
+
+* DO NOT modify anything above line 143
+* DO NOT change results logic or how results are rendered
+* ONLY work on the sections BELOW line 143
+* You MUST replace the entire transition + offer section layout within this boundary
+* Do NOT partially edit — fully rebuild the layout inside this section
+
+---
+
+TASK:
+
+Within the section below line 143:
+
+1. DELETE the existing transition section
+2. DELETE the existing offer section
+3. REBUILD both sections completely using the structure below
+
+---
+
+NEW STRUCTURE (MANDATORY ORDER):
+
+1. Bridge (transition)
+2. Offer Header (red block)
+3. Positioning
+4. Outcomes
+5. Modules
+6. CTA Section
+
+---
+
+SECTION 1 — BRIDGE
+
+Add this EXACT content:
+
+Most diagnostics end here. The pattern doesn’t.
+
+You’re not early.
+
+You’re under-operating relative to what you can already see.
+
+And once you see it, it’s difficult to ignore where you’re still holding back.
+
+You can see it now.
+
+Which means you can see where you’ve been stopping.
+
+Not because you don’t know what to do.
+
+But because the level required to execute it consistently is not yet your default.
+
+This is where most people stay.
+
+Aware.
+Clear.
+Still operating inside the same ceiling.
+
+---
+
+BRIDGE DESIGN RULES:
+
+* Do NOT use a heavy card or thick border
+* Use a narrower container than the main content
+* Add LARGE spacing above and below
+* First line must be slightly larger
+* Each sentence on its own line
+* No dense paragraph blocks
+
+---
+
+SECTION 2 — OFFER HEADER
+
+Create a red background section.
+
+Inside it:
+
+Title: The Path to Power
+Subline: keep existing text
+
+DESIGN RULES:
+
+* Increase padding significantly
+* Add spacing above this section
+* Make it visually distinct
+
+---
+
+SECTION 3 — POSITIONING
+
+Replace existing text with:
+
+This is where you recalibrate the level you operate from.
+
+Not what you know.
+Not what you plan.
+
+The standard you hold when it’s time to execute.
+
+This is for women who are no longer building capacity,
+but are still operating below it.
+
+---
+
+SECTION 4 — OUTCOMES
+
+Add bullet list:
+
+* where you are still operating below your actual level
+* what is keeping your execution inconsistent at higher levels
+* how to shift into a standard that holds more visibility, responsibility, and income
+
+---
+
+SECTION 5 — MODULES
+
+Keep modules but enforce:
+
+Correct order:
+01 Aligned & Paid
+02 The Audacity Code
+03 Unapologetic & Seen
+04 The Path to Power
+
+Design:
+
+* Add spacing between modules
+* Add subtle divider lines
+* Slightly bold module titles
+
+---
+
+SECTION 6 — CTA (FULL REBUILD)
+
+Create a clearly separated section.
+
+---
+
+PRE-CTA TEXT:
+
+Right now, you’re not lacking strategy.
+
+You’re repeating a lower operating level with better awareness.
+
+You can stay here,
+refining, adjusting, trying to execute cleaner,
+
+or you can shift the level you operate from.
+
+---
+
+PRICING:
+
+$44
+
+Add small line:
+Low-entry access to recalibration
+
+---
+
+CTA BUTTON:
+
+Text:
+Step into your next operating level
+
+Link:
+https://shewhoscales.com/the-path-to-power-course
+
+---
+
+MICROTEXT:
+
+You don’t need more information.
+You need a different standard.
+
+---
+
+CTA DESIGN RULES:
+
+* Add LARGE spacing above CTA section
+* Visually separate it from modules
+* Make button larger with more padding
+* Ensure strong contrast
+* Desktop: price left, button right
+* Mobile: stack vertically with spacing
+
+---
+
+GLOBAL SPACING RULES:
+
+* Increase vertical spacing across all sections
+* Do NOT compress content
+* Avoid stacking elements tightly
+
+---
+
+WEBHOOK:
+
+Do NOT modify webhook logic
+
+---
+
+FINAL CHECK:
+
+* Everything above line 143 remains untouched
+* Transition + offer sections are fully rebuilt
+* Layout must look clearly different and improved
+* CTA must stand out strongly
+
+---
+
+Execute exactly as written.
