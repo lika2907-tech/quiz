@@ -141,7 +141,7 @@ export default function Results({ answers, onRetake }: ResultsProps) {
       </section>
 
       {/* ─── BRIDGE ─── */}
-      <section className="pt-28 pb-24 px-6 bg-background">
+      <section className="pt-28 pb-20 px-6 bg-background">
         <div className="max-w-lg mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 14 }}
@@ -149,48 +149,48 @@ export default function Results({ answers, onRetake }: ResultsProps) {
             transition={{ delay: 0.5 }}
             className="space-y-10 font-light text-base text-foreground leading-loose"
           >
-            {/* Group 1 */}
+            {/* Section 1 */}
+            <p className="text-2xl md:text-3xl font-serif text-secondary leading-snug">
+              Most diagnostics end here. <span className="font-semibold">The pattern doesn't.</span>
+            </p>
+
             <div className="space-y-3">
-              <p className="text-2xl md:text-3xl font-serif text-secondary leading-snug">
-                Most diagnostics end here. <span className="font-semibold">The pattern doesn't.</span>
-              </p>
+              <p>At your level, you already know what to do.</p>
+              <p>You've seen the moves.</p>
+              <p>You've thought through the strategy.</p>
+              <p>You've mapped what needs to happen next.</p>
             </div>
 
-            {/* Group 2 */}
             <div className="space-y-3">
-              <p>You're not early.</p>
-              <p><span className="font-semibold">You're operating below a level you can already see.</span></p>
-              <p>You can see what needs to happen.</p>
-              <p>You're just <span className="font-semibold">not consistently holding the level required to execute it.</span></p>
+              <p>But when it comes time to execute at that level, something shifts.</p>
+              <p>You hesitate.</p>
+              <p>You delay.</p>
+              <p>You adjust it down.</p>
             </div>
 
-            {/* Group 3 */}
-            <div className="space-y-3">
-              <p>You're not lacking direction.</p>
-              <p><span className="font-semibold">You're not lacking strategy.</span></p>
-              <p>You're not lacking awareness.</p>
-              <p>The gap is in how you hold the level when it actually matters.</p>
-            </div>
+            <p>Because you're <span className="font-semibold">not consistently holding the level required to execute it.</span></p>
 
-            {/* Group 4 */}
+            {/* Section 2 */}
             <div className="space-y-3">
-              <p>So you repeat the same level.</p>
-              <p>With better awareness.</p>
+              <p>So your business doesn't stall.</p>
+              <p>It just grows slower than it should.</p>
               <p><span className="font-semibold">You stay just below the level you're capable of holding.</span></p>
             </div>
 
-            {/* Group 5 */}
             <div className="space-y-3">
-              <p>The work here is not adding anything.</p>
-              <p>It's <span className="font-semibold">recalibrating the level you operate from when it matters.</span></p>
+              <p>This is not a knowledge problem.</p>
+              <p><span className="font-semibold">It's a standard problem.</span></p>
             </div>
 
-            {/* Group 6 */}
             <div className="space-y-3">
-              <p>This is where most people stay.</p>
-              <p>Aware.</p>
-              <p>Clear.</p>
-              <p><span className="font-semibold">Still operating inside the same ceiling.</span></p>
+              <p>And standard is not something you think your way into.</p>
+              <p>It's something you recalibrate.</p>
+            </div>
+
+            {/* Section 3 */}
+            <div className="space-y-2 pt-4">
+              <p><span className="font-semibold">The Path to Power is how you stop repeating it.</span></p>
+              <p className="italic">A self-paced online course that recalibrates how you operate.</p>
             </div>
           </motion.div>
         </div>
@@ -204,40 +204,42 @@ export default function Results({ answers, onRetake }: ResultsProps) {
           transition={{ delay: 0.85 }}
           className="border border-border"
         >
-          {/* Header */}
-          <div className="bg-secondary px-12 py-20 text-white">
-            <p className="text-xs uppercase tracking-[0.25em] text-white/35 mb-10 font-sans">She Who Scales™ · Self-Paced Course</p>
-            <h2 className="text-4xl md:text-5xl font-serif text-white mb-6 leading-tight">The Path to Power</h2>
-            <p className="text-base text-white/55 font-light leading-relaxed max-w-lg">
-              A self-paced recalibration course for women operating below their actual capacity.
-            </p>
-          </div>
-
-          {/* Positioning */}
+          {/* Section 4 — Positioning */}
           <div className="px-10 py-12 border-b border-border bg-background">
-            <div className="space-y-5 max-w-xl">
-              <p className="text-base font-light text-foreground leading-loose">
-                This is where you recalibrate the level you operate from.
-              </p>
-              <p className="text-base font-light text-foreground leading-loose">Not what you know.</p>
-              <p className="text-base font-light text-foreground leading-loose">Not what you plan.</p>
-              <p className="text-base font-light text-foreground leading-loose">
-                The standard you hold when it's time to execute.
-              </p>
-              <p className="text-base font-light text-foreground leading-loose">
-                This is for women who are no longer building capacity, but are still operating below it.
-              </p>
+            <div className="space-y-4 max-w-xl font-light text-base text-foreground leading-loose">
+              <p>This is where you recalibrate the level you operate from.</p>
+              <p>Not what you know.</p>
+              <p>Not what you plan.</p>
+              <p><span className="font-semibold">The standard you hold when it's time to execute.</span></p>
             </div>
           </div>
 
-          {/* Outcomes */}
+          {/* For women who */}
           <div className="px-10 py-12 border-b border-border">
-            <p className="text-xs uppercase tracking-[0.2em] text-secondary/50 mb-8 font-sans">Inside this, you will see clearly</p>
+            <p className="text-xs uppercase tracking-[0.2em] text-secondary/50 mb-8 font-sans">This is for women who</p>
+            <div className="space-y-4">
+              {[
+                "already have results",
+                "already know what to do",
+                "are no longer building capacity"
+              ].map((item, i) => (
+                <div key={i} className="flex gap-4 items-start">
+                  <span className="text-secondary/40 font-sans text-sm flex-shrink-0 mt-1">·</span>
+                  <p className="text-base font-light text-foreground leading-relaxed">{item}</p>
+                </div>
+              ))}
+              <p className="text-base font-light text-foreground leading-loose pt-3">...but are still operating below it.</p>
+            </div>
+          </div>
+
+          {/* Inside this */}
+          <div className="px-10 py-12 border-b border-border bg-card">
+            <p className="text-xs uppercase tracking-[0.2em] text-secondary/50 mb-8 font-sans">Inside this, you'll see</p>
             <div className="space-y-6">
               {[
                 "where you are still operating below your actual level",
-                "what is keeping your execution inconsistent at higher levels",
-                "how to shift into a standard that holds more visibility, responsibility, and income"
+                "what disrupts your execution at higher levels",
+                "how to hold a standard that supports more visibility, responsibility, and income"
               ].map((line, i) => (
                 <div key={i} className="flex gap-5 items-start">
                   <span className="text-secondary/40 font-sans text-sm mt-0.5 flex-shrink-0">·</span>
@@ -247,69 +249,54 @@ export default function Results({ answers, onRetake }: ResultsProps) {
             </div>
           </div>
 
-          {/* Modules */}
-          <div className="px-10 py-12 border-b border-border bg-card">
-            <div className="flex items-baseline justify-between mb-10 flex-wrap gap-2">
-              <p className="text-xs uppercase tracking-[0.2em] text-secondary/50 font-sans">The modules</p>
-              <p className="text-xs text-secondary/35 font-sans">4 modules · approx. 30 min each</p>
-            </div>
-            <div>
-              {modules.map((mod, i) => (
-                <div key={i} className="border-b border-border/60 py-8 last:border-0 last:pb-0 grid grid-cols-[2.5rem_1fr] gap-4 items-start">
-                  <span className="font-serif text-base text-secondary/25 mt-0.5">0{i + 1}</span>
-                  <div>
-                    <p className="text-sm font-semibold text-secondary mb-2 tracking-wide">{mod.name}</p>
-                    <p className="text-sm font-light text-foreground leading-relaxed">{mod.desc}</p>
-                  </div>
-                </div>
-              ))}
+          {/* Section 5 — Proof */}
+          <div className="px-10 py-12 border-b border-border">
+            <div className="space-y-5 max-w-xl font-light text-base text-foreground leading-loose">
+              <p>This work is not new.</p>
+              <p>What's different is how directly it's applied.</p>
+              <div className="pt-6 space-y-3">
+                <p className="text-xs uppercase tracking-[0.2em] text-secondary/40 font-sans">At higher levels, this shift happens quietly</p>
+                <p>Execution becomes consistent.</p>
+                <p>Decisions stop looping.</p>
+                <p>Standards stop dropping under pressure.</p>
+              </div>
             </div>
           </div>
 
-          {/* Pre-CTA + Price + Button — centered */}
+          {/* Section 6 — CTA */}
           <div className="px-10 py-20 bg-background text-center">
-            {/* Pre-CTA */}
-            <div className="max-w-md mx-auto space-y-5 mb-14">
-              <p className="text-base font-light text-foreground leading-loose">
-                Right now, you're not lacking strategy.
-              </p>
-              <p className="text-base font-light text-foreground leading-loose">
-                You're repeating a lower operating level with better awareness.
-              </p>
-              <p className="text-base font-light text-foreground leading-loose">
-                You can stay here, refining and adjusting...
-              </p>
-              <p className="text-base font-light text-foreground leading-loose">
-                or you can shift the level you operate from.
-              </p>
+            {/* Price */}
+            <div className="flex items-baseline justify-center gap-5 mb-12">
+              <p className="text-7xl font-serif text-secondary">$44</p>
+              <span className="text-lg font-light text-foreground/30 line-through font-sans">$97</span>
             </div>
 
-            {/* Price */}
+            {/* Pre-CTA copy */}
+            <div className="max-w-sm mx-auto space-y-3 mb-12 font-light text-base text-foreground leading-loose">
+              <p>You can keep refining how you approach it,</p>
+              <p>or shift the level you operate from.</p>
+            </div>
+
+            {/* Product name */}
             <div className="mb-10">
-              <p className="text-7xl font-serif text-secondary mb-2">$44</p>
-              <p className="text-sm font-light text-foreground/50 font-sans">Low-entry access to recalibration</p>
+              <p className="text-xl font-serif text-secondary mb-1">The Path to Power</p>
+              <p className="text-sm font-light text-foreground/45 italic font-sans">A self-paced online course.</p>
             </div>
 
             {/* Button */}
-            <div className="flex flex-col items-center gap-5">
-              <motion.a
-                href="https://shewhoscales.com/the-path-to-power-course"
-                target="_blank"
-                rel="noopener noreferrer"
-                style={{ backgroundColor: '#931414', color: '#fff' }}
-                className="inline-block rounded-none px-14 py-7 text-xs uppercase tracking-[0.25em] font-medium text-center font-sans whitespace-nowrap"
-                animate={{ scale: [1, 1.02, 1] }}
-                transition={{ repeat: Infinity, duration: 2.5, ease: "easeInOut" }}
-                whileHover={{ scale: 1.03 }}
-                data-testid="link-access-live-audit"
-              >
-                Step into your next operating level
-              </motion.a>
-              <div className="text-xs text-foreground/35 font-sans leading-relaxed space-y-1">
-                <p>You don't need more information.</p>
-                <p>You need a different standard.</p>
-              </div>
-            </div>
+            <motion.a
+              href="https://shewhoscales.com/the-path-to-power-course"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ backgroundColor: '#931414', color: '#fff' }}
+              className="inline-block rounded-none px-14 py-7 text-xs uppercase tracking-[0.25em] font-medium text-center font-sans whitespace-nowrap"
+              animate={{ scale: [1, 1.02, 1] }}
+              transition={{ repeat: Infinity, duration: 2.5, ease: "easeInOut" }}
+              whileHover={{ scale: 1.03 }}
+              data-testid="link-access-live-audit"
+            >
+              Step into your next operating level
+            </motion.a>
           </div>
         </motion.div>
 
