@@ -1,0 +1,136 @@
+Update the RESULTS PAGE only.
+
+Do not modify anything above line 143.
+
+Do NOT rewrite the full page.
+
+Only modify the EXISTING OFFER CONTAINER and its internal sections.
+
+---
+
+GOAL:
+
+1. Move the "Path to Power" header INTO the offer container
+2. Style it as a red header block
+3. Fix background hierarchy (white vs gray)
+4. Ensure modules section is present
+
+---
+
+STEP 1 — INSERT HEADER INSIDE OFFER CONTAINER
+
+Locate the offer container that starts with:
+
+"This is where you recalibrate the level you operate from."
+
+At the VERY TOP of this SAME container, insert:
+
+The Path to Power is how you stop repeating it.
+A self-paced online course that recalibrates how you operate.
+
+---
+
+STEP 2 — STYLE HEADER (INSIDE CONTAINER)
+
+This must NOT be a separate section.
+
+Apply:
+
+* Background: deep red (#7a0c10)
+* Text color: white
+* Padding: 48–60px
+* Center align
+* Full width of container
+* Add spacing below (40px)
+
+TEXT STYLING:
+
+Line 1:
+
+* 28–34px
+* Bold or semi-bold
+
+Line 2:
+
+* Italic
+* 16–18px
+* Margin-top: 10–14px
+
+---
+
+STEP 3 — BACKGROUND HIERARCHY FIX
+
+Within the SAME offer container:
+
+SET WHITE BACKGROUND (#FFFFFF) FOR:
+
+1. "This is for women who" section
+2. "The Modules" section
+3. CTA / Pricing section (price + button)
+
+---
+
+KEEP EXISTING GRAY BACKGROUND FOR:
+
+* "This is where you recalibrate the level you operate from"
+* "Inside this, you'll see"
+
+---
+
+STEP 4 — SPACING FOR WHITE SECTIONS
+
+For each white section:
+
+* Padding: 24–32px
+* Spacing above & below: 40–60px
+* Optional: very subtle top border (no heavy dividers)
+
+---
+
+STEP 5 — MODULES SECTION (REQUIRED)
+
+Ensure this section EXISTS below the offer content.
+
+If missing, re-add:
+
+01 Aligned & Paid
+Recalibrating how you make money so it reflects your actual standard
+
+02 The Audacity Code
+The decision-making standard required to stop underplaying your capacity
+
+03 Unapologetic & Seen
+Removing hesitation around being fully expressed at your level
+
+04 The Path to Power
+Expanding your ability to hold visibility, responsibility, and income
+
+---
+
+MODULE DESIGN:
+
+* Vertical stack
+* Spacing between items: 16–24px
+* Subtle divider lines
+* Titles slightly bold
+* No gray text
+
+---
+
+FINAL CHECK:
+
+* Header is INSIDE offer container (not separate)
+* Red header block displays correctly
+* White sections:
+
+  * "This is for women who"
+  * Modules
+  * CTA
+* Gray sections:
+
+  * "This is where you recalibrate..."
+  * "Inside this, you'll see"
+* Modules visible
+* Nothing above line 143 changed
+
+Execute exactly.

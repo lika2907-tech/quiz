@@ -191,33 +191,26 @@ export default function Results({ answers, onRetake }: ResultsProps) {
         </div>
       </section>
 
-      {/* ─── DECISION BLOCK ─── */}
-      <section className="mt-24 mb-16" style={{ backgroundColor: '#7a0c10' }}>
-        <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.7 }}
-          className="px-6 py-16 text-center"
-        >
-          <h2 className="text-2xl md:text-[2rem] font-serif font-semibold text-white leading-snug">
-            The Path to Power is how you stop repeating it.
-          </h2>
-          <p className="text-base md:text-lg italic text-white/80 font-light mt-4">
-            A self-paced online course that recalibrates how you operate.
-          </p>
-        </motion.div>
-      </section>
-
       {/* ─── OFFER ─── */}
-      <section className="pb-20 px-6 max-w-3xl mx-auto">
+      <section className="mt-20 pb-20 px-6 max-w-3xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.85 }}
           className="border border-border"
         >
-          {/* Section 4 — Positioning */}
-          <div className="px-10 py-12 border-b border-border bg-background">
+          {/* Red header — inside container */}
+          <div className="px-12 py-16 text-center" style={{ backgroundColor: '#7a0c10' }}>
+            <h2 className="text-2xl md:text-[2rem] font-serif font-semibold text-white leading-snug">
+              The Path to Power is how you stop repeating it.
+            </h2>
+            <p className="text-base md:text-lg italic text-white/80 font-light mt-4">
+              A self-paced online course that recalibrates how you operate.
+            </p>
+          </div>
+
+          {/* Positioning — gray */}
+          <div className="px-10 py-12 border-b border-border bg-card">
             <div className="space-y-4 max-w-xl font-light text-base text-foreground leading-loose">
               <p>This is where you recalibrate the level you operate from.</p>
               <p>Not what you know.</p>
@@ -226,8 +219,8 @@ export default function Results({ answers, onRetake }: ResultsProps) {
             </div>
           </div>
 
-          {/* For women who */}
-          <div className="px-10 py-12 border-b border-border">
+          {/* For women who — white */}
+          <div className="px-10 py-12 border-b border-border" style={{ backgroundColor: '#ffffff' }}>
             <p className="text-xs uppercase tracking-[0.2em] text-secondary/50 mb-8 font-sans">This is for women who</p>
             <div className="space-y-4">
               {[
@@ -244,7 +237,7 @@ export default function Results({ answers, onRetake }: ResultsProps) {
             </div>
           </div>
 
-          {/* Inside this */}
+          {/* Inside this — gray */}
           <div className="px-10 py-12 border-b border-border bg-card">
             <p className="text-xs uppercase tracking-[0.2em] text-secondary/50 mb-8 font-sans">Inside this, you'll see</p>
             <div className="space-y-6">
@@ -261,12 +254,12 @@ export default function Results({ answers, onRetake }: ResultsProps) {
             </div>
           </div>
 
-          {/* Modules */}
-          <div className="px-10 py-12 border-b border-border bg-background">
+          {/* Modules — white */}
+          <div className="px-10 py-12 border-b border-border" style={{ backgroundColor: '#ffffff' }}>
             <p className="text-xs uppercase tracking-[0.2em] text-secondary/50 mb-10 font-sans">The modules</p>
             <div>
               {modules.map((mod, i) => (
-                <div key={i} className="border-b border-border/60 py-6 last:border-0 last:pb-0 grid grid-cols-[2.5rem_1fr] gap-4 items-start">
+                <div key={i} className="border-b border-border/50 py-6 last:border-0 last:pb-0 grid grid-cols-[2.5rem_1fr] gap-4 items-start">
                   <span className="font-serif text-base text-secondary/25 mt-0.5">0{i + 1}</span>
                   <div>
                     <p className="text-sm font-semibold text-secondary mb-2 tracking-wide">{mod.name}</p>
@@ -277,8 +270,8 @@ export default function Results({ answers, onRetake }: ResultsProps) {
             </div>
           </div>
 
-          {/* Section 5 — Proof */}
-          <div className="px-10 py-12 border-b border-border">
+          {/* Proof */}
+          <div className="px-10 py-12 border-b border-border bg-card">
             <div className="space-y-5 max-w-xl font-light text-base text-foreground leading-loose">
               <p>This work is not new.</p>
               <p>What's different is how directly it's applied.</p>
@@ -291,27 +284,23 @@ export default function Results({ answers, onRetake }: ResultsProps) {
             </div>
           </div>
 
-          {/* Section 6 — CTA */}
-          <div className="px-10 py-20 bg-background text-center">
-            {/* Price */}
+          {/* CTA — white */}
+          <div className="px-10 py-20 text-center" style={{ backgroundColor: '#ffffff' }}>
             <div className="flex items-baseline justify-center gap-5 mb-12">
               <p className="text-7xl font-serif text-secondary">$44</p>
               <span className="text-lg font-light text-foreground/30 line-through font-sans">$97</span>
             </div>
 
-            {/* Pre-CTA copy */}
             <div className="max-w-sm mx-auto space-y-3 mb-12 font-light text-base text-foreground leading-loose">
               <p>You can keep refining how you approach it,</p>
               <p>or shift the level you operate from.</p>
             </div>
 
-            {/* Product name */}
             <div className="mb-10">
               <p className="text-xl font-serif text-secondary mb-1">The Path to Power</p>
               <p className="text-sm font-light text-foreground/45 italic font-sans">A self-paced online course.</p>
             </div>
 
-            {/* Button */}
             <motion.a
               href="https://shewhoscales.com/the-path-to-power-course"
               target="_blank"
