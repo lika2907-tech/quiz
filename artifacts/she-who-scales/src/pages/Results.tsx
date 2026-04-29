@@ -140,89 +140,91 @@ export default function Results({ answers, onRetake }: ResultsProps) {
         </motion.div>
       </section>
 
-      {/* Bridge — contained realization moment */}
-      <section className="pt-20 pb-10 px-6 bg-background">
-        <div className="max-w-2xl mx-auto">
+      {/* Bridge — airy, no card */}
+      <section className="pt-24 pb-20 px-6 bg-background">
+        <div className="max-w-xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5 }}
-            className="bg-white border border-border shadow-sm rounded-sm px-8 py-10 md:px-12 md:py-12 space-y-10"
           >
 
             {/* Block 1 */}
-            <div className="space-y-5">
-              <h2 className="text-2xl md:text-3xl font-serif text-secondary leading-snug">
-                Most diagnostics end here.{' '}
-                <span className="italic text-secondary/60">The pattern doesn't.</span>
+            <div className="space-y-6 mb-16">
+              <h2 className="text-3xl md:text-4xl font-serif text-secondary leading-snug">
+                Most diagnostics end here.
+                <br />
+                <span className="italic text-secondary/55">The pattern doesn't.</span>
               </h2>
-              <p className="text-base font-light text-foreground/65 leading-relaxed">
-                You're not early.
-              </p>
-              <p className="text-base font-light text-foreground/70 leading-relaxed">
-                You're under-operating relative to what you can already see.
-              </p>
-              <p className="text-base font-light text-foreground/65 leading-relaxed">
-                And once you see it, it's difficult to ignore where you're still holding back.
-              </p>
-              <p className="text-base font-light text-foreground/70 leading-relaxed">
-                You can see it now.
-              </p>
-              <p className="text-base font-light text-foreground/75 leading-relaxed">
-                Which means you can see{' '}
-                <span className="font-medium text-foreground">where you've been stopping.</span>
-              </p>
-              <p className="text-base font-light text-foreground/60 leading-relaxed">
-                Not because you don't know what to do.
-              </p>
-              <p className="text-base font-light text-foreground/60 leading-relaxed">
-                But because the level required to execute it consistently is not yet your default.
-              </p>
-              <div className="pt-2 space-y-1 pl-1">
+              <div className="space-y-5 pt-2">
+                <p className="text-base font-light text-foreground/65 leading-loose">
+                  You're not early.
+                </p>
+                <p className="text-base font-light text-foreground/70 leading-loose">
+                  You're under-operating relative to what you can already see.
+                </p>
+                <p className="text-base font-light text-foreground/65 leading-loose">
+                  And once you see it, it's difficult to ignore where you're still holding back.
+                </p>
+                <p className="text-base font-light text-foreground/70 leading-loose">
+                  You can see it now.
+                </p>
+                <p className="text-base font-light text-foreground/75 leading-loose">
+                  Which means you can see{' '}
+                  <span className="font-medium text-foreground">where you've been stopping.</span>
+                </p>
+                <p className="text-base font-light text-foreground/60 leading-loose">
+                  Not because you don't know what to do.
+                </p>
+                <p className="text-base font-light text-foreground/60 leading-loose">
+                  But because the level required to execute it consistently is not yet your default.
+                </p>
+              </div>
+              <div className="pt-4 space-y-2">
                 <p className="text-base font-light text-foreground/50">This is where most people stay.</p>
-                <p className="text-base font-light text-foreground/45 pl-5">Aware.</p>
-                <p className="text-base font-light text-foreground/45 pl-5">Clear.</p>
-                <p className="text-base font-light text-foreground/45 pl-5">
-                  <span className="font-medium text-foreground/75">Still operating inside the same ceiling.</span>
+                <p className="text-base font-light text-foreground/40 pl-6">Aware.</p>
+                <p className="text-base font-light text-foreground/40 pl-6">Clear.</p>
+                <p className="text-base font-light text-foreground/40 pl-6">
+                  <span className="font-medium text-foreground/70">Still operating inside the same ceiling.</span>
                 </p>
               </div>
             </div>
 
             {/* Block 2 */}
-            <div className="space-y-4 pt-2">
-              <p className="text-base font-light leading-relaxed">
+            <div className="space-y-5 mb-16">
+              <p className="text-base font-light leading-loose">
                 <span className="font-medium text-foreground">This is not a strategy problem.</span>
               </p>
-              <p className="text-base font-light text-foreground/70 leading-relaxed">
+              <p className="text-base font-light text-foreground/70 leading-loose">
                 You already know what to do.
               </p>
-              <p className="text-base font-light text-foreground/70 leading-relaxed">
+              <p className="text-base font-light text-foreground/70 leading-loose">
                 The gap is the level you are able to hold when it matters.
               </p>
               <div className="space-y-2 pt-2 pl-1">
-                <p className="text-base font-light text-foreground/60">You see the move.</p>
-                <p className="text-base font-light text-foreground/60">You plan the move.</p>
-                <p className="text-base font-light text-foreground/65 leading-relaxed">
+                <p className="text-base font-light text-foreground/55 leading-loose">You see the move.</p>
+                <p className="text-base font-light text-foreground/55 leading-loose">You plan the move.</p>
+                <p className="text-base font-light text-foreground/60 leading-loose">
                   Then at execution, something softens, delays, or recalibrates you back down.
                 </p>
               </div>
-              <p className="text-base font-light text-foreground/50 pt-1">Not consciously.</p>
+              <p className="text-base font-light text-foreground/45 pt-2">Not consciously.</p>
               <p className="text-base font-medium text-foreground/80">Systemically.</p>
             </div>
 
             {/* Block 3 — Shift */}
-            <div className="space-y-4 pt-2">
+            <div className="space-y-5">
               <p className="text-xs uppercase tracking-[0.2em] text-secondary/40 font-sans">What changes when this is recalibrated</p>
-              <p className="text-base font-light leading-relaxed">
+              <p className="text-base font-light leading-loose">
                 <span className="font-medium text-foreground">Execution becomes consistent.</span>
               </p>
-              <p className="text-base font-light text-foreground/70 leading-relaxed">
+              <p className="text-base font-light text-foreground/70 leading-loose">
                 Decisions become faster and cleaner.
               </p>
-              <p className="text-base font-light text-foreground/65 leading-relaxed">
+              <p className="text-base font-light text-foreground/65 leading-loose">
                 You stop adjusting yourself to match your current level, and start operating from the level you actually want to hold.
               </p>
-              <p className="text-base font-light text-foreground/75 leading-relaxed pt-2">
+              <p className="text-base font-light text-foreground/75 leading-loose pt-2">
                 This is where you stop repeating the same level, just with better awareness.
               </p>
             </div>
@@ -232,14 +234,14 @@ export default function Results({ answers, onRetake }: ResultsProps) {
       </section>
 
       {/* Offer Block */}
-      <section className="py-12 px-6 max-w-3xl mx-auto">
+      <section className="pb-16 px-6 max-w-3xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 6 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.9 }}
-          className="mb-8 max-w-2xl"
+          className="mb-10 max-w-xl"
         >
-          <p className="text-sm font-light text-foreground/55 leading-relaxed">
+          <p className="text-sm font-light text-foreground/50 leading-relaxed">
             This pattern shows up most often at the level where strategy is no longer the constraint, but results have not caught up to capacity.
           </p>
         </motion.div>
@@ -250,44 +252,44 @@ export default function Results({ answers, onRetake }: ResultsProps) {
           className="border border-border"
         >
           {/* Header */}
-          <div className="bg-secondary px-8 py-12 text-white">
-            <p className="text-xs uppercase tracking-[0.25em] text-white/40 mb-6 font-sans">She Who Scales™ · Self-Paced Course</p>
-            <h2 className="text-4xl md:text-5xl font-serif text-white mb-4 leading-tight">The Path to Power</h2>
-            <p className="text-base text-white/60 font-light leading-relaxed max-w-lg">
+          <div className="bg-secondary px-10 py-16 text-white">
+            <p className="text-xs uppercase tracking-[0.25em] text-white/35 mb-8 font-sans">She Who Scales™ · Self-Paced Course</p>
+            <h2 className="text-4xl md:text-5xl font-serif text-white mb-5 leading-tight">The Path to Power</h2>
+            <p className="text-base text-white/55 font-light leading-relaxed max-w-lg">
               A self-paced recalibration course for women operating below their actual capacity.
             </p>
           </div>
 
           {/* Positioning */}
-          <div className="px-8 py-10 border-b border-border bg-background">
-            <div className="space-y-4 max-w-xl">
-              <p className="text-base font-light text-foreground/80 leading-relaxed">
+          <div className="px-10 py-12 border-b border-border bg-background">
+            <div className="space-y-6 max-w-xl">
+              <p className="text-base font-light text-foreground/80 leading-loose">
                 This is where you recalibrate the level you operate from.
               </p>
-              <div className="space-y-2 pl-1">
-                <p className="text-base font-light text-foreground/60 leading-relaxed">Not what you know.</p>
-                <p className="text-base font-light text-foreground/60 leading-relaxed">Not what you plan.</p>
+              <div className="space-y-3 pl-1">
+                <p className="text-base font-light text-foreground/55 leading-loose">Not what you know.</p>
+                <p className="text-base font-light text-foreground/55 leading-loose">Not what you plan.</p>
               </div>
-              <p className="text-base font-light text-foreground/80 leading-relaxed">
+              <p className="text-base font-light text-foreground/80 leading-loose">
                 The standard you hold when it's time to execute.
               </p>
-              <p className="text-base font-light text-foreground/60 leading-relaxed pt-2">
+              <p className="text-base font-light text-foreground/55 leading-loose">
                 This is for women who are no longer building capacity, but are still operating below it.
               </p>
             </div>
           </div>
 
           {/* Outcomes */}
-          <div className="px-8 py-10 border-b border-border">
-            <p className="text-xs uppercase tracking-[0.2em] text-secondary/50 mb-7 font-sans">Inside this, you will see clearly</p>
-            <div className="space-y-4">
+          <div className="px-10 py-12 border-b border-border">
+            <p className="text-xs uppercase tracking-[0.2em] text-secondary/50 mb-8 font-sans">Inside this, you will see clearly</p>
+            <div className="space-y-6">
               {[
                 "where you are still operating below your actual level",
                 "what is keeping your execution inconsistent at higher levels",
                 "how to shift into a standard that holds more visibility, responsibility, and income"
               ].map((line, i) => (
-                <div key={i} className="flex gap-4 items-start">
-                  <span className="text-secondary/25 font-sans text-xs mt-2 flex-shrink-0">·</span>
+                <div key={i} className="flex gap-5 items-start">
+                  <span className="text-secondary/30 font-sans text-sm mt-0.5 flex-shrink-0">·</span>
                   <p className="text-base font-light text-foreground/80 leading-relaxed">{line}</p>
                 </div>
               ))}
@@ -295,18 +297,18 @@ export default function Results({ answers, onRetake }: ResultsProps) {
           </div>
 
           {/* Modules */}
-          <div className="px-8 py-10 border-b border-border bg-card">
-            <div className="flex items-baseline justify-between mb-8 flex-wrap gap-2">
+          <div className="px-10 py-12 border-b border-border bg-card">
+            <div className="flex items-baseline justify-between mb-10 flex-wrap gap-2">
               <p className="text-xs uppercase tracking-[0.2em] text-secondary/50 font-sans">The modules</p>
               <p className="text-xs text-secondary/35 font-sans">4 modules · approx. 30 min each</p>
             </div>
             <div>
               {modules.map((mod, i) => (
-                <div key={i} className="border-b border-border py-6 last:border-0 grid grid-cols-[2rem_1fr] gap-4 items-start">
-                  <span className="font-serif text-base text-secondary/25 mt-0.5">0{i + 1}</span>
+                <div key={i} className="border-b border-border/60 py-8 last:border-0 last:pb-0 grid grid-cols-[2.5rem_1fr] gap-4 items-start">
+                  <span className="font-serif text-base text-secondary/20 mt-0.5">0{i + 1}</span>
                   <div>
-                    <p className="text-sm font-medium text-secondary mb-1.5 tracking-wide">{mod.name}</p>
-                    <p className="text-sm font-light text-foreground/60 leading-relaxed">{mod.desc}</p>
+                    <p className="text-sm font-semibold text-secondary mb-2 tracking-wide">{mod.name}</p>
+                    <p className="text-sm font-light text-foreground/55 leading-relaxed">{mod.desc}</p>
                   </div>
                 </div>
               ))}
@@ -314,58 +316,58 @@ export default function Results({ answers, onRetake }: ResultsProps) {
           </div>
 
           {/* What's included — de-emphasised */}
-          <div className="px-8 py-6 border-b border-border">
-            <p className="text-xs uppercase tracking-[0.2em] text-secondary/30 mb-4 font-sans">Included</p>
+          <div className="px-10 py-6 border-b border-border">
+            <p className="text-xs uppercase tracking-[0.2em] text-secondary/25 mb-4 font-sans">Included</p>
             <div className="flex flex-wrap gap-x-8 gap-y-2">
               {included.map((item, i) => (
-                <p key={i} className="text-xs font-light text-foreground/45 leading-relaxed">{item}</p>
+                <p key={i} className="text-xs font-light text-foreground/40 leading-relaxed">{item}</p>
               ))}
             </div>
           </div>
 
           {/* Pre-CTA */}
-          <div className="px-8 pt-10 pb-0 border-b border-border">
-            <div className="max-w-lg space-y-4 pb-10">
-              <p className="text-base font-light text-foreground/75 leading-relaxed">
+          <div className="px-10 py-14 border-b border-border">
+            <div className="max-w-lg space-y-6">
+              <p className="text-base font-light text-foreground/75 leading-loose">
                 Right now, you're not lacking strategy.
               </p>
-              <p className="text-base font-light text-foreground/75 leading-relaxed">
+              <p className="text-base font-light text-foreground/75 leading-loose">
                 You're repeating a lower operating level with better awareness.
               </p>
-              <div className="space-y-1 pt-1">
-                <p className="text-base font-light text-foreground/55 leading-relaxed">
+              <div className="space-y-2 pt-1">
+                <p className="text-base font-light text-foreground/50 leading-loose">
                   You can stay here,
                 </p>
-                <p className="text-base font-light text-foreground/55 leading-relaxed pl-4">
+                <p className="text-base font-light text-foreground/50 leading-loose pl-5">
                   refining, adjusting, trying to execute cleaner,
                 </p>
               </div>
-              <p className="text-base font-light text-foreground/80 leading-relaxed">
+              <p className="text-base font-light text-foreground/80 leading-loose">
                 or you can shift the level you operate from.
               </p>
             </div>
           </div>
 
           {/* Price + CTA */}
-          <div className="px-8 py-12 bg-background">
-            <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-8">
+          <div className="px-10 py-16 bg-background">
+            <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-10">
               <div>
-                <p className="text-xs uppercase tracking-[0.2em] text-secondary/40 mb-2 font-sans">Investment</p>
-                <p className="text-5xl font-serif text-secondary mb-1">$44</p>
-                <p className="text-sm font-light text-foreground/45 leading-relaxed">A low-entry access point into high-level recalibration.</p>
+                <p className="text-xs uppercase tracking-[0.2em] text-secondary/40 mb-3 font-sans">Investment</p>
+                <p className="text-6xl font-serif text-secondary mb-2">$44</p>
+                <p className="text-sm font-light text-foreground/40 leading-relaxed">A low-entry access point into high-level recalibration.</p>
               </div>
-              <div className="flex flex-col items-start md:items-end gap-3">
+              <div className="flex flex-col items-stretch md:items-end gap-4">
                 <a
                   href="https://shewhoscales.com/the-path-to-power-course"
                   target="_blank"
                   rel="noopener noreferrer"
                   style={{ backgroundColor: '#931414', color: '#fff' }}
-                  className="inline-block w-full md:w-auto rounded-none px-10 py-5 text-xs uppercase tracking-[0.25em] font-medium text-center hover:opacity-90 transition-opacity duration-300 font-sans whitespace-nowrap"
+                  className="inline-block w-full md:w-auto rounded-none px-12 py-6 text-xs uppercase tracking-[0.25em] font-medium text-center hover:opacity-90 transition-opacity duration-300 font-sans whitespace-nowrap"
                   data-testid="link-access-live-audit"
                 >
                   Step into your next operating level
                 </a>
-                <div className="text-xs text-foreground/30 font-sans leading-relaxed text-left md:text-right">
+                <div className="text-xs text-foreground/30 font-sans leading-relaxed text-left md:text-right space-y-0.5">
                   <p>You don't need more information.</p>
                   <p>You need a different standard.</p>
                 </div>

@@ -1,0 +1,170 @@
+You are redesigning ONLY the OFFER SECTION on the Results Page.
+
+CRITICAL RULES:
+
+* Do NOT modify anything above the bridge section
+* Do NOT touch results logic
+* Do NOT change copy unless explicitly stated
+* Focus ONLY on layout, spacing, and visual hierarchy
+
+---
+
+OBJECTIVE:
+
+Improve the visual structure so the page feels:
+
+* premium
+* clean
+* easy to scan
+* clearly guiding toward the CTA
+
+---
+
+SECTION 1 — BRIDGE (SIMPLIFY)
+
+Current issue: the bridge looks like a heavy card.
+
+Fix:
+
+* REMOVE heavy card styling
+* Do NOT use a full box with thick borders
+* Use a lighter container OR no container at all
+
+Instead:
+
+* Increase spacing above and below the bridge
+* Slightly reduce text width (narrow column)
+* Keep it minimal and airy
+
+Typography:
+
+* First line slightly larger:
+  “Most diagnostics end here. The pattern doesn’t.”
+* Break lines cleanly (no dense blocks)
+
+Goal:
+This should feel like a pause, not a block.
+
+---
+
+SECTION 2 — OFFER HEADER (MAKE IT STRONGER)
+
+“The Path to Power” section should stand out clearly.
+
+Fix:
+
+* Keep red background block
+* Increase padding (more breathing room)
+* Ensure text is clearly centered or cleanly aligned
+* Add more spacing above this section
+
+Goal:
+This should feel like a clear new phase, not continuation noise.
+
+---
+
+SECTION 3 — POSITIONING + OUTCOME (ADD HIERARCHY)
+
+Current issue: everything feels same weight.
+
+Fix:
+
+* Add more spacing between paragraphs
+* Separate positioning from outcomes clearly
+* Make outcome bullets slightly more prominent
+
+Do NOT:
+
+* increase font size dramatically
+* add clutter
+
+Goal:
+Make it easy to scan in 3–5 seconds.
+
+---
+
+SECTION 4 — MODULES (CLEAN UP)
+
+Current issue: feels like a dense block.
+
+Fix:
+
+* Increase spacing between modules
+* Add subtle divider lines (very light)
+* Keep each module clearly separated
+
+Optional:
+
+* Slightly bold module titles
+* Keep descriptions lighter
+
+Goal:
+Readable, not crowded.
+
+---
+
+SECTION 5 — CTA AREA (MOST IMPORTANT)
+
+Current issue: CTA feels flat and buried.
+
+Fix:
+
+* Add significant spacing above CTA section
+* Separate pricing + CTA visually from rest
+
+Layout:
+
+LEFT:
+$44
+small supporting line
+
+RIGHT:
+CTA button
+
+OR stack cleanly on mobile
+
+---
+
+CTA BUTTON:
+
+* Increase size slightly
+* Add more padding
+* Ensure strong contrast
+* Center it or align clearly
+
+---
+
+PRE-CTA TEXT:
+
+Give it space.
+
+Do NOT compress it tightly above the button.
+
+Let it breathe.
+
+---
+
+FINAL SPACING RULES:
+
+* Increase vertical spacing across all sections
+* Reduce visual clutter
+* Avoid stacking too many elements tightly
+* Every section should feel intentional
+
+---
+
+MOBILE:
+
+* Ensure no text feels cramped
+* Keep line breaks clean
+* Maintain spacing between sections
+
+---
+
+FINAL CHECK:
+
+* Page should feel calm, premium, and structured
+* Each section should be clearly distinct
+* CTA should feel like a decision moment
+
+Execute in one pass.
