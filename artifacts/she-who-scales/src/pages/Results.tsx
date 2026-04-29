@@ -187,13 +187,25 @@ export default function Results({ answers, onRetake }: ResultsProps) {
               <p>It's something you recalibrate.</p>
             </div>
 
-            {/* Section 3 */}
-            <div className="space-y-2 pt-4">
-              <p><span className="font-semibold">The Path to Power is how you stop repeating it.</span></p>
-              <p className="italic">A self-paced online course that recalibrates how you operate.</p>
-            </div>
           </motion.div>
         </div>
+      </section>
+
+      {/* ─── DECISION BLOCK ─── */}
+      <section className="mt-24 mb-16" style={{ backgroundColor: '#7a0c10' }}>
+        <motion.div
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.7 }}
+          className="px-6 py-16 text-center"
+        >
+          <h2 className="text-2xl md:text-[2rem] font-serif font-semibold text-white leading-snug">
+            The Path to Power is how you stop repeating it.
+          </h2>
+          <p className="text-base md:text-lg italic text-white/80 font-light mt-4">
+            A self-paced online course that recalibrates how you operate.
+          </p>
+        </motion.div>
       </section>
 
       {/* ─── OFFER ─── */}
@@ -244,6 +256,22 @@ export default function Results({ answers, onRetake }: ResultsProps) {
                 <div key={i} className="flex gap-5 items-start">
                   <span className="text-secondary/40 font-sans text-sm mt-0.5 flex-shrink-0">·</span>
                   <p className="text-base font-light text-foreground leading-relaxed">{line}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Modules */}
+          <div className="px-10 py-12 border-b border-border bg-background">
+            <p className="text-xs uppercase tracking-[0.2em] text-secondary/50 mb-10 font-sans">The modules</p>
+            <div>
+              {modules.map((mod, i) => (
+                <div key={i} className="border-b border-border/60 py-6 last:border-0 last:pb-0 grid grid-cols-[2.5rem_1fr] gap-4 items-start">
+                  <span className="font-serif text-base text-secondary/25 mt-0.5">0{i + 1}</span>
+                  <div>
+                    <p className="text-sm font-semibold text-secondary mb-2 tracking-wide">{mod.name}</p>
+                    <p className="text-sm font-light text-foreground leading-relaxed">{mod.desc}</p>
+                  </div>
                 </div>
               ))}
             </div>
