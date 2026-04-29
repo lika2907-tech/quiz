@@ -55,12 +55,12 @@ const modules = [
     desc: "The decision-making standard required to stop underplaying your capacity."
   },
   {
-    name: "The Path to Power",
-    desc: "Expanding your ability to hold visibility, responsibility, and income."
-  },
-  {
     name: "Unapologetic & Seen",
     desc: "Removing hesitation around being fully expressed at your level."
+  },
+  {
+    name: "The Path to Power",
+    desc: "Expanding your ability to hold visibility, responsibility, and income."
   }
 ];
 
@@ -258,33 +258,36 @@ export default function Results({ answers, onRetake }: ResultsProps) {
             </p>
           </div>
 
-          {/* What this is */}
+          {/* Positioning */}
           <div className="px-8 py-10 border-b border-border bg-background">
             <div className="space-y-4 max-w-xl">
               <p className="text-base font-light text-foreground/80 leading-relaxed">
-                This is a structured recalibration of the internal standard required to hold higher levels of income, visibility, and leadership.
+                This is where you recalibrate the level you operate from.
               </p>
-              <p className="text-base font-light text-foreground/75 leading-relaxed">
-                It is designed for immediate integration.
+              <div className="space-y-2 pl-1">
+                <p className="text-base font-light text-foreground/60 leading-relaxed">Not what you know.</p>
+                <p className="text-base font-light text-foreground/60 leading-relaxed">Not what you plan.</p>
+              </div>
+              <p className="text-base font-light text-foreground/80 leading-relaxed">
+                The standard you hold when it's time to execute.
               </p>
-              <p className="text-sm text-secondary font-medium uppercase tracking-wider pt-3">This is not beginner content.</p>
-              <p className="text-base font-light text-foreground/60 leading-relaxed">
-                This is for women who already have results but are not fully operating at their next level.
+              <p className="text-base font-light text-foreground/60 leading-relaxed pt-2">
+                This is for women who are no longer building capacity, but are still operating below it.
               </p>
             </div>
           </div>
 
           {/* Outcomes */}
           <div className="px-8 py-10 border-b border-border">
-            <p className="text-xs uppercase tracking-[0.2em] text-secondary/50 mb-7 font-sans">What you will leave with</p>
-            <div className="space-y-5">
+            <p className="text-xs uppercase tracking-[0.2em] text-secondary/50 mb-7 font-sans">Inside this, you will see clearly</p>
+            <div className="space-y-4">
               {[
-                "You understand exactly what is limiting your current level.",
-                "You identify the gap between your current identity and the level you are attempting to operate at.",
-                "You begin operating from a higher internal standard that supports more income, visibility, and responsibility."
+                "where you are still operating below your actual level",
+                "what is keeping your execution inconsistent at higher levels",
+                "how to shift into a standard that holds more visibility, responsibility, and income"
               ].map((line, i) => (
-                <div key={i} className="flex gap-5 items-start">
-                  <span className="font-serif text-base text-secondary/25 flex-shrink-0 mt-0.5 w-5">0{i + 1}</span>
+                <div key={i} className="flex gap-4 items-start">
+                  <span className="text-secondary/25 font-sans text-xs mt-2 flex-shrink-0">·</span>
                   <p className="text-base font-light text-foreground/80 leading-relaxed">{line}</p>
                 </div>
               ))}
@@ -310,28 +313,35 @@ export default function Results({ answers, onRetake }: ResultsProps) {
             </div>
           </div>
 
-          {/* What's included */}
-          <div className="px-8 py-8 border-b border-border">
-            <p className="text-xs uppercase tracking-[0.2em] text-secondary/50 mb-5 font-sans">What's included</p>
-            <div className="grid sm:grid-cols-2 gap-y-3 gap-x-8">
+          {/* What's included — de-emphasised */}
+          <div className="px-8 py-6 border-b border-border">
+            <p className="text-xs uppercase tracking-[0.2em] text-secondary/30 mb-4 font-sans">Included</p>
+            <div className="flex flex-wrap gap-x-8 gap-y-2">
               {included.map((item, i) => (
-                <div key={i} className="flex gap-3 items-start">
-                  <span className="text-secondary/25 font-sans text-xs mt-2 flex-shrink-0">·</span>
-                  <p className="text-sm font-light text-foreground/70 leading-relaxed">{item}</p>
-                </div>
+                <p key={i} className="text-xs font-light text-foreground/45 leading-relaxed">{item}</p>
               ))}
             </div>
           </div>
 
-          {/* Pre-CTA filter */}
+          {/* Pre-CTA */}
           <div className="px-8 pt-10 pb-0 border-b border-border">
-            <div className="max-w-lg space-y-5 pb-10">
-              <p className="text-base font-light text-foreground/50 leading-relaxed">
-                If you're still looking for more strategy, this will feel unnecessary.
+            <div className="max-w-lg space-y-4 pb-10">
+              <p className="text-base font-light text-foreground/75 leading-relaxed">
+                Right now, you're not lacking strategy.
               </p>
+              <p className="text-base font-light text-foreground/75 leading-relaxed">
+                You're repeating a lower operating level with better awareness.
+              </p>
+              <div className="space-y-1 pt-1">
+                <p className="text-base font-light text-foreground/55 leading-relaxed">
+                  You can stay here,
+                </p>
+                <p className="text-base font-light text-foreground/55 leading-relaxed pl-4">
+                  refining, adjusting, trying to execute cleaner,
+                </p>
+              </div>
               <p className="text-base font-light text-foreground/80 leading-relaxed">
-                If you can see the gap, and you're done operating below it,{' '}
-                <span className="font-medium text-foreground">this is your next move.</span>
+                or you can shift the level you operate from.
               </p>
             </div>
           </div>
@@ -353,11 +363,12 @@ export default function Results({ answers, onRetake }: ResultsProps) {
                   className="inline-block w-full md:w-auto rounded-none px-10 py-5 text-xs uppercase tracking-[0.25em] font-medium text-center hover:opacity-90 transition-opacity duration-300 font-sans whitespace-nowrap"
                   data-testid="link-access-live-audit"
                 >
-                  Enter The Path to Power
+                  Step into your next operating level
                 </a>
-                <p className="text-xs text-foreground/30 font-sans tracking-wider">
-                  Immediate access. Self-paced. No buildup. You start where you are.
-                </p>
+                <div className="text-xs text-foreground/30 font-sans leading-relaxed text-left md:text-right">
+                  <p>You don't need more information.</p>
+                  <p>You need a different standard.</p>
+                </div>
               </div>
             </div>
           </div>

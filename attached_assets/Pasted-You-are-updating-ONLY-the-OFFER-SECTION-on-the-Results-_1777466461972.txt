@@ -1,0 +1,125 @@
+You are updating ONLY the OFFER SECTION on the Results Page.
+
+CRITICAL RULES:
+
+* Do NOT modify results logic or anything above this section
+* Do NOT restructure the full page
+* You MAY update copy and refine layout inside the offer section
+* Preserve tone (elevated, precise, authoritative, slightly confronting)
+
+---
+
+FIX 1 — MODULE ORDER (CRITICAL)
+
+Ensure module numbering is:
+
+01 → Aligned & Paid
+02 → The Audacity Code
+03 → Unapologetic & Seen
+04 → The Path to Power
+
+Correct any mismatch.
+
+---
+
+FIX 2 — REMOVE GENERIC / FEATURE-BASED LANGUAGE
+
+Avoid generic course language such as:
+
+* “This is a course designed to…”
+* Over-explaining what is included
+
+Instead:
+
+* Focus on how the user operates differently after this
+* Anchor in identity, decision-making, and execution level
+
+---
+
+UPDATE POSITIONING COPY:
+
+Replace the current descriptive paragraph with:
+
+This is where you recalibrate the level you operate from.
+
+Not what you know.
+Not what you plan.
+
+The standard you hold when it’s time to execute.
+
+This is for women who are no longer building capacity,
+but are still operating below it.
+
+---
+
+FIX 3 — STRENGTHEN OUTCOME (LESS GENERIC)
+
+Replace the “you will” section with:
+
+Inside this, you will see clearly:
+
+* where you are still operating below your actual level
+* what is keeping your execution inconsistent at higher levels
+* how to shift into a standard that holds more visibility, responsibility, and income
+
+Keep it concise. No filler language.
+
+---
+
+FIX 4 — ADD DESIRE + CONSEQUENCE BEFORE CTA
+
+Replace pre-CTA text with:
+
+Right now, you’re not lacking strategy.
+
+You’re repeating a lower operating level with better awareness.
+
+You can stay here,
+refining, adjusting, trying to execute cleaner,
+
+or you can shift the level you operate from.
+
+---
+
+FIX 5 — CTA UPGRADE (HIGH PRIORITY)
+
+Replace CTA button text with ONE of:
+
+Option 1 (recommended):
+Step into your next operating level
+
+Option 2:
+Stop operating below your level
+
+---
+
+ADD MICROTEXT UNDER CTA:
+
+You don’t need more information.
+You need a different standard.
+
+---
+
+FIX 6 — FEATURE DE-EMPHASIS
+
+Keep:
+
+* modules
+* workbook
+* PDFs
+
+But:
+
+* reduce visual emphasis
+* ensure they are secondary to transformation and outcome
+
+---
+
+FINAL CHECK:
+
+* Module order is correct (Path to Power is part 4)
+* Tone is precise and non-generic
+* Messaging is centered on identity and execution level
+* CTA feels like a decision point, not a suggestion
+
+Execute in one pass.
