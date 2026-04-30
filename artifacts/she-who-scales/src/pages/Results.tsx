@@ -307,7 +307,7 @@ export default function Results({ answers, onRetake }: ResultsProps) {
 
               </div>
               <div className="space-y-3">
-                <p>If you recalibrate the level you operate from, everything changes.</p>
+                <p>If you recalibrate, execution stabilizes.</p>
                 <p>Execution stabilizes.</p>
                 <p>Decisions become clean.</p>
                 <p className="font-bold text-[#931513]">You stop negotiating with levels you have already outgrown.</p>
