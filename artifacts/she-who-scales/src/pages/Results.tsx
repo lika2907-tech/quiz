@@ -304,7 +304,7 @@ export default function Results({ answers, onRetake }: ResultsProps) {
                 <p>If you continue operating from your current standard, nothing changes.</p>
                 <p>You will see the move.</p>
                 <p>You will plan the move.</p>
-                <p>You will hesitate when it matters.</p>
+
               </div>
               <div className="space-y-3">
                 <p>If you recalibrate the level you operate from, everything changes.</p>
