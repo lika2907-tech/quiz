@@ -110,7 +110,6 @@ export default function Results({ answers, onRetake }: ResultsProps) {
           </p>
         </div>
       </section>
-
       {/* Diagnostic Body */}
       <section className="py-16 px-6 max-w-3xl mx-auto space-y-14">
         <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }}>
@@ -139,7 +138,6 @@ export default function Results({ answers, onRetake }: ResultsProps) {
           <p className="text-xl font-serif italic text-secondary leading-relaxed">{content.microShift}</p>
         </motion.div>
       </section>
-
       {/* ─── BRIDGE ─── */}
       <section className="pt-28 pb-20 px-6 bg-background">
         <div className="max-w-lg mx-auto">
@@ -190,7 +188,6 @@ export default function Results({ answers, onRetake }: ResultsProps) {
           </motion.div>
         </div>
       </section>
-
       {/* ─── OFFER ─── */}
       <section className="mt-20 pb-20 px-6 max-w-3xl mx-auto">
         <motion.div
@@ -313,7 +310,7 @@ export default function Results({ answers, onRetake }: ResultsProps) {
                 <p>If you recalibrate the level you operate from, everything changes.</p>
                 <p>Execution stabilizes.</p>
                 <p>Decisions become clean.</p>
-                <p>You stop negotiating with levels you have already outgrown.</p>
+                <p className="font-bold">You stop negotiating with levels you have already outgrown.</p>
               </div>
             </div>
 
