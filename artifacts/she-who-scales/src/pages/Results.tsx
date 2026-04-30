@@ -319,7 +319,7 @@ export default function Results({ answers, onRetake }: ResultsProps) {
             {/* Product + button — centered */}
             <div className="text-center">
               <div className="mb-10">
-                <p className="text-xl font-serif text-secondary mb-1">The Path to Power</p>
+                <p className="font-serif text-secondary mb-1 text-[30px]">The Path to Power</p>
                 <p className="text-sm font-light text-foreground/45 italic font-sans">A self-paced recalibration masterclass.</p>
               </div>
               <motion.a
