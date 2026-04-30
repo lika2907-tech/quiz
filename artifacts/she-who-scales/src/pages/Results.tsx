@@ -288,7 +288,10 @@ export default function Results({ answers, onRetake }: ResultsProps) {
             <div className="max-w-md mx-auto space-y-5 mb-14 font-light text-base text-foreground leading-loose">
               <p>This is not a course.</p>
               <p className="font-bold text-[#931513]">This is a recalibration masterclass.</p>
-              <p>The work inside this is the same shift that typically happens inside higher-level advisory environments.</p>
+              <p>The work inside this is the same shift that typically happens inside higher-level advisory environments.
+
+              This work sits at a $357 level.
+</p>
 
             </div>
 
