@@ -205,7 +205,7 @@ export default function Results({ answers, onRetake }: ResultsProps) {
               The Path to Power is how you stop repeating it.
             </h2>
             <p className="text-base md:text-lg italic text-white/80 font-light mt-4">
-              A self-paced online course that recalibrates how you operate.
+              A self-paced recalibration masterclass that recalibrates how you operate.
             </p>
           </div>
 
@@ -285,35 +285,57 @@ export default function Results({ answers, onRetake }: ResultsProps) {
           </div>
 
           {/* CTA — white */}
-          <div className="px-10 py-20 text-center" style={{ backgroundColor: '#ffffff' }}>
-            <div className="flex items-baseline justify-center gap-5 mb-12">
+          <div className="px-10 py-20" style={{ backgroundColor: '#ffffff' }}>
+            {/* Reframe */}
+            <div className="max-w-md mx-auto space-y-5 mb-14 font-light text-base text-foreground leading-loose">
+              <p>This is not a course.</p>
+              <p>This is a recalibration masterclass.</p>
+              <p>The work inside this is the same shift that typically happens inside higher-level advisory environments.</p>
+              <p className="font-medium">This is typically positioned at $357.</p>
+            </div>
+
+            {/* Price */}
+            <div className="flex items-baseline justify-center gap-5 mb-14">
               <p className="text-7xl font-serif text-secondary">$44</p>
-              <span className="text-lg font-light text-foreground/30 line-through font-sans">$97</span>
+              <span className="text-xl font-light text-foreground/30 line-through font-sans">$357</span>
             </div>
 
-            <div className="max-w-sm mx-auto space-y-3 mb-12 font-light text-base text-foreground leading-loose">
-              <p>You can keep refining how you approach it,</p>
-              <p>or shift the level you operate from.</p>
+            {/* Two paths */}
+            <div className="max-w-md mx-auto mb-14 space-y-8 font-light text-base text-foreground leading-loose">
+              <div className="space-y-3">
+                <p>If you continue operating from your current standard, nothing changes.</p>
+                <p>You will see the move.</p>
+                <p>You will plan the move.</p>
+                <p>You will hesitate when it matters.</p>
+              </div>
+              <div className="space-y-3">
+                <p>If you recalibrate the level you operate from, everything changes.</p>
+                <p>Execution stabilizes.</p>
+                <p>Decisions become clean.</p>
+                <p>You stop negotiating with levels you have already outgrown.</p>
+              </div>
             </div>
 
-            <div className="mb-10">
-              <p className="text-xl font-serif text-secondary mb-1">The Path to Power</p>
-              <p className="text-sm font-light text-foreground/45 italic font-sans">A self-paced online course.</p>
+            {/* Product + button — centered */}
+            <div className="text-center">
+              <div className="mb-10">
+                <p className="text-xl font-serif text-secondary mb-1">The Path to Power</p>
+                <p className="text-sm font-light text-foreground/45 italic font-sans">A self-paced recalibration masterclass.</p>
+              </div>
+              <motion.a
+                href="https://shewhoscales.com/the-path-to-power-course"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ backgroundColor: '#931414', color: '#fff' }}
+                className="inline-block rounded-none px-14 py-7 text-xs uppercase tracking-[0.25em] font-medium text-center font-sans whitespace-nowrap"
+                animate={{ scale: [1, 1.02, 1] }}
+                transition={{ repeat: Infinity, duration: 2.5, ease: "easeInOut" }}
+                whileHover={{ scale: 1.03 }}
+                data-testid="link-access-live-audit"
+              >
+                Step into your next operating level
+              </motion.a>
             </div>
-
-            <motion.a
-              href="https://shewhoscales.com/the-path-to-power-course"
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{ backgroundColor: '#931414', color: '#fff' }}
-              className="inline-block rounded-none px-14 py-7 text-xs uppercase tracking-[0.25em] font-medium text-center font-sans whitespace-nowrap"
-              animate={{ scale: [1, 1.02, 1] }}
-              transition={{ repeat: Infinity, duration: 2.5, ease: "easeInOut" }}
-              whileHover={{ scale: 1.03 }}
-              data-testid="link-access-live-audit"
-            >
-              Step into your next operating level
-            </motion.a>
           </div>
         </motion.div>
 

@@ -1,0 +1,117 @@
+You are updating TWO SEPARATE PAGES.
+
+Only implement the specific feedback below.
+Do NOT add new sections.
+Do NOT redesign anything.
+Do NOT modify anything outside what is explicitly stated.
+
+---
+
+PAGE 1 = FIRST PAGE
+PAGE 2 = RESULTS PAGE
+
+---
+
+==============================
+PART 1 — FIRST PAGE
+===================
+
+Locate the section containing:
+
+“INNER SYSTEM”
+“OUTER SYSTEM”
+
+Keep layout, spacing, and structure EXACTLY the same.
+Only replace the text.
+
+---
+
+REPLACE WITH:
+
+INNER SYSTEM
+
+Decision-making standard, self-concept at higher levels, capacity to hold visibility, responsibility, and pressure without pulling back.
+
+How you execute when the move is clear.
+
+---
+
+OUTER SYSTEM
+
+Offers, positioning, pricing, and how your value is communicated.
+
+The structure your business is built on and the level it is designed to support.
+
+---
+
+DO NOT change anything else on this page.
+
+---
+
+==============================
+PART 2 — RESULTS PAGE
+=====================
+
+Only modify content BELOW line 143.
+
+---
+
+GLOBAL CHANGE (RESULTS PAGE ONLY):
+
+Remove or replace ANY mention of:
+
+“course”
+“online course”
+
+Replace with:
+
+“recalibration masterclass”
+
+---
+
+Locate the PRICING SECTION (where $44 appears).
+
+Replace ONLY this section.
+
+---
+
+REPLACE WITH:
+
+This is not a course.
+
+This is a recalibration masterclass.
+
+The work inside this is the same shift that typically happens inside higher-level advisory environments.
+
+This is typically positioned at $357.
+
+---
+
+$44
+$357 (crossed out, smaller)
+
+---
+
+If you continue operating from your current standard, nothing changes.
+
+You will see the move.
+You will plan the move.
+You will hesitate when it matters.
+
+If you recalibrate the level you operate from, everything changes.
+
+Execution stabilizes.
+Decisions become clean.
+You stop negotiating with levels you have already outgrown.
+
+---
+
+FINAL CHECK:
+
+* Page 1: only Inner/Outer text updated
+* Results page: only pricing section updated
+* All mentions of “course” removed or replaced
+* No layout changes
+* No additional edits
+
+Execute exactly.

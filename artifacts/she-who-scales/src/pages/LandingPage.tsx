@@ -140,11 +140,13 @@ export default function LandingPage({ onStart }: LandingPageProps) {
             <div className="space-y-5 text-base font-light text-foreground/70 leading-relaxed">
               <p>
                 <strong className="text-secondary font-medium text-sm uppercase tracking-wider">Inner System</strong><br />
-                Identity, nervous system capacity, subconscious patterning, self-concept, authority embodiment. The infrastructure that leads.
+                Decision-making standard, self-concept at higher levels, capacity to hold visibility, responsibility, and pressure without pulling back.<br /><br />
+                How you execute when the move is clear.
               </p>
               <p>
                 <strong className="text-secondary font-medium text-sm uppercase tracking-wider">Outer System</strong><br />
-                Positioning, message architecture, offer structure, visibility systems, monetization pathways. The infrastructure that holds.
+                Offers, positioning, pricing, and how your value is communicated.<br /><br />
+                The structure your business is built on and the level it is designed to support.
               </p>
               <p className="text-secondary/80 font-medium mt-6 text-base md:text-lg">
                 When these two systems are operating at different levels, one expanded and one not, scale generates friction instead of momentum.
