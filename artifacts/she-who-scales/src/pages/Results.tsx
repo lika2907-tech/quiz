@@ -289,7 +289,7 @@ export default function Results({ answers, onRetake }: ResultsProps) {
               <p>This is not a course.</p>
               <p>This is a recalibration masterclass.</p>
               <p>The work inside this is the same shift that typically happens inside higher-level advisory environments.</p>
-              <p className="font-medium">This is typically positioned at $357.</p>
+
             </div>
 
             {/* Price */}
