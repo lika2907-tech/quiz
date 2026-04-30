@@ -310,7 +310,7 @@ export default function Results({ answers, onRetake }: ResultsProps) {
                 <p>If you recalibrate the level you operate from, everything changes.</p>
                 <p>Execution stabilizes.</p>
                 <p>Decisions become clean.</p>
-                <p className="font-bold">You stop negotiating with levels you have already outgrown.</p>
+                <p className="font-bold text-[#931513]">You stop negotiating with levels you have already outgrown.</p>
               </div>
             </div>
 
