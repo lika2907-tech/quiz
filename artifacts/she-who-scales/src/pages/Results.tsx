@@ -302,7 +302,7 @@ export default function Results({ answers, onRetake }: ResultsProps) {
             <div className="max-w-md mx-auto mb-14 space-y-8 font-light text-base text-foreground leading-loose">
               <div className="space-y-3">
                 <p>If you continue operating from your current standard, nothing changes.</p>
-                <p>You will see the move.</p>
+
                 <p>You will plan the move.</p>
 
               </div>
