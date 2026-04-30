@@ -202,7 +202,8 @@ export default function Results({ answers, onRetake }: ResultsProps) {
           {/* Red header — inside container */}
           <div className="px-12 py-16 text-center" style={{ backgroundColor: '#7a0c10' }}>
             <h2 className="text-2xl md:text-[2rem] font-serif font-semibold text-white leading-snug">
-              The Path to Power is how you stop repeating it.
+              The Path to Power<br />
+              <span className="font-light italic">is how you <span className="font-semibold not-italic uppercase tracking-wider">stop</span> repeating it.</span>
             </h2>
             <p className="text-base md:text-lg italic text-white/80 font-light mt-4">
               A self-paced recalibration masterclass that recalibrates how you operate.
