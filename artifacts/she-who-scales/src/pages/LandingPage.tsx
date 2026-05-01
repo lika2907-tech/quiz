@@ -167,7 +167,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
       <section className="py-28 px-6">
         <div className="max-w-4xl mx-auto flex flex-col-reverse md:flex-row gap-16 items-center">
           <div className="flex-1">
-            <p className="text-xs uppercase tracking-[0.25em] text-secondary/40 mb-8 font-sans">If you're feeling this, don't ignore it</p>
+            <p className="text-xs uppercase tracking-[0.25em] mb-8 font-sans text-[#550b14b0]">If you're feeling this, don't ignore it</p>
             <h2 className="text-3xl md:text-4xl mb-6">This is not coaching. Not strategy. Not mindset work. This is a diagnostic.</h2>
             <p className="text-base font-light leading-relaxed mb-6 text-[#111111]">
               Built from patterns across women running multi-figure businesses who hit invisible ceilings in their growth. It doesn't give you more information. It shows you what's actually happening underneath what you already know.
