@@ -96,7 +96,6 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           </motion.div>
         </div>
       </section>
-
       {/* For women + callouts + misread */}
       <section className="py-24 bg-card px-6 border-t border-border">
         <div className="max-w-2xl mx-auto text-center">
@@ -121,7 +120,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           </ul>
 
           <div className="space-y-2 mb-12">
-            <p className="font-serif italic text-base text-[#550b14]">And the most frustrating part?</p>
+            <p className="font-serif italic text-[#550b14] text-[18px]">And the most frustrating part?</p>
             <p className="text-base font-light text-foreground/80 leading-relaxed">You know what to do.</p>
             <p className="text-base font-light text-foreground/80 leading-relaxed">But you're not moving the way you used to.</p>
           </div>
@@ -135,7 +134,6 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           </div>
         </div>
       </section>
-
       {/* Diagnostic reveals */}
       <section className="py-24 bg-secondary text-white px-6">
         <div className="max-w-2xl mx-auto">
@@ -156,7 +154,6 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           </div>
         </div>
       </section>
-
       {/* Why This Matters + Plateau + Real Problem */}
       <section className="py-28 px-6 border-b border-border">
         <div className="max-w-2xl mx-auto text-center">
@@ -181,7 +178,6 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           </div>
         </div>
       </section>
-
       {/* The Real Problem */}
       <section className="py-24 px-6 text-center bg-secondary text-white">
         <div className="max-w-2xl mx-auto">
@@ -192,7 +188,6 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           </div>
         </div>
       </section>
-
       {/* Two Systems */}
       <section className="py-28 px-6">
         <div className="max-w-4xl mx-auto flex flex-col md:flex-row gap-16 items-center">
@@ -223,7 +218,6 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           </div>
         </div>
       </section>
-
       {/* Diagnostic Authority */}
       <section className="py-28 px-6 bg-card border-t border-border">
         <div className="max-w-4xl mx-auto flex flex-col-reverse md:flex-row gap-16 items-center">
@@ -255,7 +249,6 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           </div>
         </div>
       </section>
-
       {/* Final CTA */}
       <section className="py-24 px-6 text-center border-t border-border">
         <div className="max-w-xl mx-auto">
