@@ -100,20 +100,19 @@ export default function LandingPage({ onStart }: LandingPageProps) {
       <section className="py-24 bg-card px-6 border-t border-border">
         <div className="max-w-2xl mx-auto">
 
-          {/* Editorial opening */}
-          <p className="font-serif italic text-xl md:text-2xl text-secondary leading-relaxed text-center mb-3">
+          {/* Kicker + heading */}
+          <p className="text-xs uppercase tracking-[0.25em] font-sans text-secondary/40 text-center mb-5">Who It's For</p>
+          <h2 className="text-2xl md:text-3xl font-serif text-secondary text-center mb-10 leading-snug">
             This is for women who are already making money, already visible, already in motion…
-          </p>
-          <p className="text-base font-light text-foreground/60 text-center mb-10">
+          </h2>
+
+          {/* Leading statement */}
+          <p className="font-serif italic text-lg text-foreground/70 text-center mb-10 leading-relaxed">
             …but something has started to plateau.
           </p>
 
-          {/* Thin ornament rule */}
-          <div className="flex items-center gap-4 mb-10">
-            <div className="flex-1 h-px bg-border" />
-            <span className="text-xs uppercase tracking-[0.25em] font-sans text-secondary/30">Things still work. But not like they used to.</span>
-            <div className="flex-1 h-px bg-border" />
-          </div>
+          {/* Thin rule */}
+          <div className="w-12 h-px bg-border mx-auto mb-10" />
 
           {/* Bullet list */}
           <ul className="space-y-5 mb-12 max-w-xl mx-auto">
@@ -126,10 +125,10 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           </ul>
 
           {/* Pull-quote closing */}
-          <div className="text-center border-t border-border pt-10">
-            <p className="font-serif italic text-lg text-[#550b14] mb-4">And the most frustrating part?</p>
-            <p className="text-base font-light text-foreground/80 leading-relaxed">You know what to do.</p>
-            <p className="text-base font-light text-foreground/80 leading-relaxed">But you're not moving the way you used to.</p>
+          <div className="text-center border-t border-border pt-10 space-y-1">
+            <p className="font-serif italic text-lg text-secondary/80 leading-relaxed">And the most frustrating part?</p>
+            <p className="text-base font-light text-foreground/80">You know what to do.</p>
+            <p className="text-base font-light text-foreground/60">But you're not moving the way you used to.</p>
           </div>
 
         </div>
