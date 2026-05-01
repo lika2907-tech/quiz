@@ -167,14 +167,19 @@ export default function LandingPage({ onStart }: LandingPageProps) {
       </section>
       {/* Why This Matters + Plateau + Real Problem */}
       <section className="py-28 px-6 border-b border-border">
-        <div className="max-w-2xl mx-auto text-center">
-          <h2 className="text-2xl md:text-3xl font-serif text-secondary mb-6">Why This Matters</h2>
-          <div className="space-y-2 mb-10 text-base font-light text-foreground/70 leading-relaxed">
-            <p>Because plateau doesn't look like failure.</p>
-            <p>It looks like:</p>
-          </div>
+        <div className="max-w-2xl mx-auto">
 
-          <ul className="space-y-5 mb-10 max-w-lg mx-auto">
+          {/* Kicker + heading */}
+          <p className="text-xs uppercase tracking-[0.25em] font-sans text-secondary/40 text-center mb-5">Recognition</p>
+          <h2 className="text-2xl md:text-3xl font-serif text-secondary text-center mb-10">Why This Matters</h2>
+
+          {/* Leading statement */}
+          <p className="font-serif italic text-lg text-foreground/70 text-center mb-10 leading-relaxed">
+            Because plateau doesn't look like failure. It looks like:
+          </p>
+
+          {/* List */}
+          <ul className="space-y-5 mb-12 max-w-lg mx-auto">
             {plateauSigns.map((sign, i) => (
               <li key={i} className="flex gap-4 items-start">
                 <span className="flex-shrink-0 w-1.5 h-1.5 mt-2 rounded-none" style={{ backgroundColor: '#931414', display: 'inline-block' }} />
@@ -183,10 +188,12 @@ export default function LandingPage({ onStart }: LandingPageProps) {
             ))}
           </ul>
 
-          <div className="space-y-2 text-base font-light text-foreground/70 leading-relaxed">
-            <p>And if you don't catch it early, it compounds.</p>
-            <p>Every cycle reinforces the same ceiling.</p>
+          {/* Closing pull-quote */}
+          <div className="border-t border-border pt-10 text-center space-y-1">
+            <p className="font-serif italic text-lg text-secondary/80 leading-relaxed">And if you don't catch it early, it compounds.</p>
+            <p className="text-base font-light text-foreground/60">Every cycle reinforces the same ceiling.</p>
           </div>
+
         </div>
       </section>
       {/* The Real Problem */}
