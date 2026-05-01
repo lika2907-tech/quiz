@@ -67,7 +67,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
             initial={{ y: 16, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ delay: 0.4, duration: 0.8 }}
-            className="text-base md:text-lg text-foreground/60 max-w-xl mx-auto mb-12 font-light leading-relaxed"
+            className="text-base md:text-lg max-w-xl mx-auto mb-12 font-light leading-relaxed text-[#111111d6]"
           >
             You're making money. You're visible. You know what to do. But something in your business is no longer built for the level you're trying to reach.
           </motion.p>
