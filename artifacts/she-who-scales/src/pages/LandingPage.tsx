@@ -11,20 +11,18 @@ interface LandingPageProps {
 }
 
 const callouts = [
-  "Your clients are arriving, but not the ones you are actually building toward.",
-  "You relaunched something that worked before. It barely moved this time.",
-  "Visibility is up. The quality of what is coming in has quietly dropped.",
-  "You know exactly what to do. Something runs underneath that knowledge and stops the move.",
-  "The version of you that built this has already left. The structure has not caught up.",
-  "Growth is happening, but it costs more than it should. Every time."
+  "Launches that once converted now feel unpredictable",
+  "The clients coming in aren't fully aligned anymore",
+  "You're doing more, but it's not translating the same way",
+  "Growth is happening, but it feels unstable, inconsistent, or forced"
 ];
 
 const reveals = [
-  "Which system, inner or outer, is generating the primary constraint",
-  "The specific pattern that is creating the scaling break at your current threshold",
-  "What is outdated in your architecture and is actively producing drag",
-  "The exact misalignment between who you are now and how your business is structured",
-  "What to rebuild, what to remove, and what to amplify to move to the next level"
+  "Which system is actually limiting your growth right now (inner capacity vs external structure)",
+  "The exact pattern keeping you in plateau (not generic, specific to how you operate)",
+  "What in your business is outdated and slowing your scale",
+  "Where your current identity and your business model are out of sync",
+  "What needs to shift to unlock your next level of growth"
 ];
 
 export default function LandingPage({ onStart }: LandingPageProps) {
@@ -63,7 +61,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
             transition={{ delay: 0.2, duration: 0.9 }}
             className="text-5xl md:text-7xl lg:text-8xl font-serif text-secondary mb-8 leading-[1.05]"
           >
-            You haven't outgrown your ambition.<br />You've outgrown your architecture.
+            What Got You Here Is Now Slowing You Down
           </motion.h1>
           <motion.p
             initial={{ y: 16, opacity: 0 }}
@@ -71,7 +69,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
             transition={{ delay: 0.4, duration: 0.8 }}
             className="text-base md:text-lg text-foreground/60 max-w-xl mx-auto mb-12 font-light leading-relaxed"
           >
-            When the inner system and outer system fall out of alignment, scale breaks regardless of how good the strategy is.
+            You're making money. You're visible. You know what to do. But something in your business is no longer built for the level you're trying to reach.
           </motion.p>
           <motion.div
             initial={{ y: 16, opacity: 0 }}
@@ -105,7 +103,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
       {/* Callouts */}
       <section className="py-24 bg-card px-6 border-t border-border">
         <div className="max-w-2xl mx-auto">
-          <p className="text-xs uppercase tracking-[0.25em] text-secondary/40 mb-12 font-sans text-center">If any of this is present</p>
+          <p className="text-xs uppercase tracking-[0.25em] text-secondary/40 mb-12 font-sans text-center">This is for women who are already making money, already visible, already in motion</p>
           <ul className="space-y-7">
             {callouts.map((bullet, i) => (
               <li key={i} className="flex gap-5 items-start">
@@ -114,16 +112,14 @@ export default function LandingPage({ onStart }: LandingPageProps) {
               </li>
             ))}
           </ul>
-          {/* CHANGE 2 — urgency line after final symptom */}
           <p className="text-sm font-serif italic text-secondary/60 mt-12 text-center leading-relaxed">
-            This is not a strategy problem. It is a systems problem and it is diagnosable.
+            And the most frustrating part?
           </p>
           <p className="text-sm font-serif italic text-secondary/60 mt-4 text-center leading-relaxed">
-            This is why your growth is not holding.
+            You know what to do. But you're not moving the way you used to.
           </p>
-          {/* CHANGE 3 — authority signal */}
           <p className="text-xs uppercase tracking-[0.2em] text-secondary/35 mt-8 text-center font-sans">
-            Used across businesses that are already scaling.
+            Nothing is wrong enough to force change. But everything is slightly off.
           </p>
         </div>
       </section>
@@ -135,21 +131,21 @@ export default function LandingPage({ onStart }: LandingPageProps) {
             <img src={photo2} alt="Systems architecture" className="w-full h-auto shadow-xl" />
           </div>
           <div className="flex-1">
-            <p className="text-xs uppercase tracking-[0.25em] text-secondary/40 mb-8 font-sans">The core diagnosis</p>
-            <h2 className="text-3xl md:text-4xl mb-8">Scale breaks when the inner system and outer system are misaligned.</h2>
+            <p className="text-xs uppercase tracking-[0.25em] text-secondary/40 mb-8 font-sans">The Two Systems Behind Every Scale Plateau</p>
+            <h2 className="text-3xl md:text-4xl mb-8">You haven't outgrown your ambition. You've outgrown your architecture.</h2>
             <div className="space-y-5 text-base font-light text-foreground/70 leading-relaxed">
               <p>
                 <strong className="text-secondary font-medium text-sm uppercase tracking-wider">Inner System</strong><br />
-                Decision-making standard, self-concept at higher levels, capacity to hold visibility, responsibility, and pressure without pulling back.<br /><br />
-                How you execute when the move is clear.
+                How you make decisions at higher levels. Your capacity to hold visibility, responsibility, pressure without pulling back.<br /><br />
+                Not what you know. How you actually move when it's time to execute.
               </p>
               <p>
                 <strong className="text-secondary font-medium text-sm uppercase tracking-wider">Outer System</strong><br />
-                Offers, positioning, pricing, and how your value is communicated.<br /><br />
-                The structure your business is built on and the level it is designed to support.
+                Your offers, positioning, pricing, and how your value is communicated.<br /><br />
+                The structure your business is built on, and what it's actually designed to support.
               </p>
               <p className="text-secondary/80 font-medium mt-6 text-base md:text-lg">
-                When these two systems are operating at different levels, one expanded and one not, scale generates friction instead of momentum.
+                When one expands and the other doesn't, growth stops feeling like momentum. And starts feeling like friction.
               </p>
             </div>
           </div>
@@ -159,7 +155,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
       {/* What the diagnostic reveals */}
       <section className="py-24 bg-secondary text-white px-6">
         <div className="max-w-2xl mx-auto">
-          <p className="text-xs uppercase tracking-[0.25em] text-white/40 mb-10 font-sans text-center">The diagnostic identifies</p>
+          <p className="text-xs uppercase tracking-[0.25em] text-white/40 mb-10 font-sans text-center">This Diagnostic Shows You Exactly Where That's Happening</p>
           <div className="space-y-0">
             {reveals.map((item, i) => (
               <div key={i} className="border-b border-white/10 py-7 flex gap-8 items-start last:border-0">
@@ -175,13 +171,13 @@ export default function LandingPage({ onStart }: LandingPageProps) {
       <section className="py-28 px-6">
         <div className="max-w-4xl mx-auto flex flex-col-reverse md:flex-row gap-16 items-center">
           <div className="flex-1">
-            <p className="text-xs uppercase tracking-[0.25em] text-secondary/40 mb-8 font-sans">The Architect of Power</p>
-            <h2 className="text-3xl md:text-4xl mb-6">Built from years of mapping what others treat as separate.</h2>
+            <p className="text-xs uppercase tracking-[0.25em] text-secondary/40 mb-8 font-sans">If you're feeling this, don't ignore it</p>
+            <h2 className="text-3xl md:text-4xl mb-6">This is not coaching. Not strategy. Not mindset work. This is a diagnostic.</h2>
             <p className="text-base font-light text-foreground/70 leading-relaxed mb-6">
-              She Who Scales was built on a single premise: that the inner system and outer system must be designed together. Not sequenced. Not treated as separate disciplines. Designed as one integrated architecture.
+              Built from patterns across women running multi-figure businesses who hit invisible ceilings in their growth. It doesn't give you more information. It shows you what's actually happening underneath what you already know.
             </p>
             <p className="text-base font-serif italic text-secondary leading-relaxed">
-              Not coaching. Not strategy. Not mindset work.<br />Architecture.
+              Because this stage is subtle. Nothing is wrong enough to force change.<br />But everything is slightly off.
             </p>
           </div>
           <div className="flex-1 w-full md:w-auto">
@@ -193,10 +189,10 @@ export default function LandingPage({ onStart }: LandingPageProps) {
       {/* Final CTA */}
       <section className="py-24 bg-card px-6 text-center border-t border-border">
         <div className="max-w-xl mx-auto">
-          <p className="text-xs uppercase tracking-[0.25em] text-secondary/40 mb-8 font-sans">The cost of leaving it undiagnosed</p>
-          <h2 className="text-3xl md:text-4xl mb-6">Every cycle that repeats without a system read compounds the gap.</h2>
+          <p className="text-xs uppercase tracking-[0.25em] text-secondary/40 mb-8 font-sans">In under 3 minutes</p>
+          <h2 className="text-3xl md:text-4xl mb-6">Take the Diagnostic</h2>
           <p className="text-base font-light text-foreground/60 leading-relaxed mb-12">
-            The diagnostic takes six questions. What it reveals changes the architecture of everything that comes after.
+            Takes 3 minutes. You'll see exactly what's capping your growth right now and what needs to shift next.
           </p>
           <button
             onClick={onStart}
@@ -204,7 +200,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
             className="rounded-none px-12 py-4 text-xs uppercase tracking-[0.25em] font-medium w-full sm:w-auto hover:opacity-90 transition-opacity duration-300 font-sans"
             data-testid="button-take-diagnostic-footer"
           >
-            Begin the Diagnostic
+            Find your scaling bottleneck now
           </button>
         </div>
       </section>
