@@ -101,19 +101,19 @@ export default function LandingPage({ onStart }: LandingPageProps) {
       <section className="py-24 bg-card px-6 border-t border-border">
         <div className="max-w-2xl mx-auto text-center">
           <div className="space-y-2 mb-10">
-            <p className="text-base md:text-lg font-light text-foreground/80 leading-relaxed">
+            <p className="text-base font-light text-foreground/80 leading-relaxed">
               This is for women who are already making money, already visible, already in motion…
             </p>
-            <p className="text-base md:text-lg font-light text-foreground/80 leading-relaxed">
+            <p className="text-base font-light text-foreground/80 leading-relaxed">
               …but something has started to plateau.
             </p>
-            <p className="text-base md:text-lg font-light text-foreground/70 leading-relaxed">Things still work.</p>
-            <p className="text-base md:text-lg font-light text-foreground/70 leading-relaxed">But not like they used to.</p>
+            <p className="text-base font-light text-foreground/70 leading-relaxed">Things still work.</p>
+            <p className="text-base font-light text-foreground/70 leading-relaxed">But not like they used to.</p>
           </div>
 
           <ul className="space-y-4 mb-12 text-left max-w-lg mx-auto">
             {callouts.map((bullet, i) => (
-              <li key={i} className="flex gap-3 items-start text-base md:text-lg font-light text-foreground/80 leading-relaxed">
+              <li key={i} className="flex gap-3 items-start text-base font-light text-foreground/80 leading-relaxed">
                 <span className="flex-shrink-0 mt-1">●</span>
                 <span>{bullet}</span>
               </li>
@@ -121,13 +121,13 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           </ul>
 
           <div className="space-y-2 mb-12">
-            <p className="font-serif italic text-[18px] text-[#550b14]">And the most frustrating part?</p>
+            <p className="font-serif italic text-base text-[#550b14]">And the most frustrating part?</p>
             <p className="text-base font-light text-foreground/80 leading-relaxed">You know what to do.</p>
             <p className="text-base font-light text-foreground/80 leading-relaxed">But you're not moving the way you used to.</p>
           </div>
 
           <div className="border-t border-border pt-12 space-y-3 text-base font-light text-foreground/70 leading-relaxed">
-            <p className="text-base md:text-lg font-light text-foreground/80">This is where most people misread the problem.</p>
+            <p className="text-base font-light text-foreground/80">This is where most people misread the problem.</p>
             <p>They assume it's strategy.</p>
             <p>It's not.</p>
             <p className="mt-4">At this level, scale breaks when your internal capacity and your business structure are no longer operating at the same level.</p>
@@ -148,7 +148,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
               <div key={i} className="border-b border-white/10 py-7 flex gap-8 items-start last:border-0">
                 <span className="font-serif text-2xl text-white/20 flex-shrink-0 w-8">0{i + 1}</span>
                 <div>
-                  <p className="text-base md:text-lg font-light text-white/80 leading-relaxed">{item.main}</p>
+                  <p className="text-base font-light text-white/80 leading-relaxed">{item.main}</p>
                   {item.sub && <p className="text-sm font-light text-white/50 mt-1">{item.sub}</p>}
                 </div>
               </div>
@@ -168,7 +168,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
 
           <ul className="space-y-4 mb-10 text-left max-w-lg mx-auto">
             {plateauSigns.map((sign, i) => (
-              <li key={i} className="flex gap-3 items-start text-base md:text-lg font-light text-foreground/80 leading-relaxed">
+              <li key={i} className="flex gap-3 items-start text-base font-light text-foreground/80 leading-relaxed">
                 <span className="flex-shrink-0 mt-1">●</span>
                 <span>{sign}</span>
               </li>
