@@ -112,8 +112,8 @@ export default function LandingPage({ onStart }: LandingPageProps) {
 
           <ul className="space-y-4 mb-12 text-left max-w-lg mx-auto">
             {callouts.map((bullet, i) => (
-              <li key={i} className="flex gap-3 items-start text-base font-light text-foreground/80 leading-relaxed">
-                <span className="flex-shrink-0 mt-1">●</span>
+              <li key={i} className="flex gap-4 items-start text-base font-light text-foreground/80 leading-relaxed">
+                <span className="flex-shrink-0 font-sans font-medium mt-0.5 tracking-tighter" style={{ color: '#931414' }}>—</span>
                 <span>{bullet}</span>
               </li>
             ))}
@@ -169,8 +169,8 @@ export default function LandingPage({ onStart }: LandingPageProps) {
 
           <ul className="space-y-4 mb-10 text-left max-w-lg mx-auto">
             {plateauSigns.map((sign, i) => (
-              <li key={i} className="flex gap-3 items-start text-base font-light text-foreground/80 leading-relaxed">
-                <span className="flex-shrink-0 mt-1">●</span>
+              <li key={i} className="flex gap-4 items-start text-base font-light text-foreground/80 leading-relaxed">
+                <span className="flex-shrink-0 font-sans font-medium mt-0.5 tracking-tighter" style={{ color: '#931414' }}>—</span>
                 <span>{sign}</span>
               </li>
             ))}
