@@ -115,11 +115,11 @@ export default function LandingPage({ onStart }: LandingPageProps) {
             <div className="flex-1 h-px bg-border" />
           </div>
 
-          {/* Bullet list — stacked with left accent border */}
-          <ul className="space-y-0 mb-12 max-w-xl mx-auto">
+          {/* Bullet list */}
+          <ul className="space-y-5 mb-12 max-w-xl mx-auto">
             {callouts.map((bullet, i) => (
-              <li key={i} className="flex gap-5 items-start py-4 border-b border-border/60 last:border-0">
-                <span className="flex-shrink-0 font-sans font-semibold mt-0.5" style={{ color: '#931414' }}>—</span>
+              <li key={i} className="flex gap-4 items-start">
+                <span className="flex-shrink-0 w-1.5 h-1.5 mt-2 rounded-none" style={{ backgroundColor: '#931414', display: 'inline-block' }} />
                 <span className="text-base font-light text-foreground/80 leading-relaxed">{bullet}</span>
               </li>
             ))}
@@ -174,11 +174,11 @@ export default function LandingPage({ onStart }: LandingPageProps) {
             <p>It looks like:</p>
           </div>
 
-          <ul className="space-y-4 mb-10 text-left max-w-lg mx-auto">
+          <ul className="space-y-5 mb-10 max-w-lg mx-auto">
             {plateauSigns.map((sign, i) => (
-              <li key={i} className="flex gap-4 items-start text-base font-light text-foreground/80 leading-relaxed">
-                <span className="flex-shrink-0 font-sans font-medium mt-0.5 tracking-tighter" style={{ color: '#931414' }}>—</span>
-                <span>{sign}</span>
+              <li key={i} className="flex gap-4 items-start">
+                <span className="flex-shrink-0 w-1.5 h-1.5 mt-2 rounded-none" style={{ backgroundColor: '#931414', display: 'inline-block' }} />
+                <span className="text-base font-light text-foreground/80 leading-relaxed">{sign}</span>
               </li>
             ))}
           </ul>
