@@ -115,12 +115,9 @@ export default function LandingPage({ onStart }: LandingPageProps) {
             Things still work. But not like they used to.
           </p>
 
-          <ul className="space-y-7 mb-14">
+          <ul className="space-y-7 mb-14 text-center">
             {callouts.map((bullet, i) => (
-              <li key={i} className="flex gap-5 items-start">
-                <span className="text-secondary/25 font-sans text-xs mt-2 flex-shrink-0">·</span>
-                <span className="text-base md:text-lg font-light text-foreground/80 leading-relaxed">{bullet}</span>
-              </li>
+              <li key={i} className="text-base md:text-lg font-light text-foreground/80 leading-relaxed">{bullet}</li>
             ))}
           </ul>
 
@@ -131,7 +128,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
             You know what to do. But you're not moving the way you used to.
           </p>
 
-          <div className="border-t border-border pt-14 space-y-5 text-base font-light text-foreground/70 leading-relaxed">
+          <div className="border-t border-border pt-14 space-y-5 text-base font-light text-foreground/70 leading-relaxed text-center">
             <p className="text-base md:text-lg font-light text-foreground/80">This is where most people misread the problem.</p>
             <p>They assume it's strategy. It's not.</p>
             <p>At this level, scale breaks when your internal capacity and your business structure are no longer operating at the same level.</p>
@@ -146,11 +143,10 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           <p className="text-xs uppercase tracking-[0.25em] text-white/40 mb-4 font-sans text-center">
             This Diagnostic Shows You Exactly Where That's Happening
           </p>
-          <p className="text-base font-light text-white/60 text-center mb-10">In under 3 minutes, you'll see:</p>
           <div className="space-y-0">
             {reveals.map((item, i) => (
-              <div key={i} className="border-b border-white/10 py-7 flex gap-8 items-start last:border-0">
-                <span className="font-serif text-2xl text-white/20 flex-shrink-0 w-8">0{i + 1}</span>
+              <div key={i} className="border-b border-white/10 py-7 text-center last:border-0">
+                <span className="font-serif text-2xl text-white/20 block mb-2">0{i + 1}</span>
                 <span className="text-base md:text-lg font-light text-white/80 leading-relaxed">{item}</span>
               </div>
             ))}
@@ -167,12 +163,9 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           <p className="text-base md:text-lg font-light text-foreground/70 leading-relaxed text-center mb-10">
             It looks like:
           </p>
-          <ul className="space-y-7 mb-14">
+          <ul className="space-y-7 mb-14 text-center">
             {plateauSigns.map((sign, i) => (
-              <li key={i} className="flex gap-5 items-start">
-                <span className="text-secondary/25 font-sans text-xs mt-2 flex-shrink-0">·</span>
-                <span className="text-base md:text-lg font-light text-foreground/80 leading-relaxed">{sign}</span>
-              </li>
+              <li key={i} className="text-base md:text-lg font-light text-foreground/80 leading-relaxed">{sign}</li>
             ))}
           </ul>
           <p className="text-base font-light text-foreground/60 leading-relaxed text-center mb-2">
@@ -197,7 +190,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           <div className="flex-1 w-full md:w-auto">
             <img src={photo2} alt="Systems architecture" className="w-full h-auto shadow-xl" />
           </div>
-          <div className="flex-1">
+          <div className="flex-1 text-center">
             <p className="text-xs uppercase tracking-[0.25em] mb-8 font-sans text-[#550b14b0]">The Two Systems Behind Every Scale Plateau</p>
             <div className="space-y-6 text-base font-light text-foreground/70 leading-relaxed">
               <div>
@@ -221,7 +214,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
       {/* Diagnostic Authority */}
       <section className="py-28 px-6 bg-card border-t border-border">
         <div className="max-w-4xl mx-auto flex flex-col-reverse md:flex-row gap-16 items-center">
-          <div className="flex-1">
+          <div className="flex-1 text-center">
             <p className="text-xs uppercase tracking-[0.25em] mb-8 font-sans text-[#550b14b0]">If you're feeling this, don't ignore it</p>
             <div className="space-y-5 text-base font-light text-foreground/70 leading-relaxed">
               <p className="text-base md:text-lg font-light text-foreground/80">This is not coaching. Not strategy. Not mindset work.</p>
@@ -245,7 +238,6 @@ export default function LandingPage({ onStart }: LandingPageProps) {
       {/* Final CTA */}
       <section className="py-24 px-6 text-center border-t border-border">
         <div className="max-w-xl mx-auto">
-          <p className="text-xs uppercase tracking-[0.25em] text-secondary/40 mb-8 font-sans">In under 3 minutes</p>
           <h2 className="text-3xl md:text-4xl mb-6">Take the Diagnostic</h2>
           <p className="text-base font-light text-foreground/60 leading-relaxed mb-2">
             Takes 3 minutes.
