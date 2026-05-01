@@ -261,7 +261,6 @@ export default function LandingPage({ onStart }: LandingPageProps) {
             <p>Takes 3 minutes.</p>
             <p>You'll see exactly what's capping your growth right now, and what needs to shift next.</p>
           </div>
-          <p className="text-base font-light text-foreground/50 mb-10">👉 Find your scaling bottleneck now</p>
           <button
             onClick={onStart}
             style={{ backgroundColor: '#931414', color: '#fff' }}
