@@ -1,0 +1,141 @@
+CRITICAL RULES:
+
+Use the copy EXACTLY as written
+Do NOT rewrite, optimize, or rephrase anything
+Do NOT change punctuation, symbols, or spacing
+Do NOT remove or add line breaks
+
+STRUCTURE RULES (VERY IMPORTANT):
+
+If content is a list, it MUST be displayed as a list (bullets or numbered)
+Do NOT convert lists into paragraphs
+Do NOT flatten sections into one block
+Preserve visual hierarchy:
+Headline stays separate
+Paragraphs stay separate
+Lists stay lists
+Maintain spacing between sections for readability
+
+DO NOT MODIFY:
+
+quiz logic
+scripts
+webhook
+results page
+button functionality
+styling system
+
+YOU MAY:
+
+remove all existing text content
+rebuild content sections using existing layout
+use proper HTML structure (p, ul, li, etc.)
+
+COPY (USE EXACTLY AS WRITTEN):
+
+What Got You Here Is Now Slowing You Down
+You’re making money. You’re visible. You know what to do.
+But something in your business is no longer built for the level you’re trying to reach.
+
+This is for women who are already making money, already visible, already in motion…
+…but something has started to plateau.
+Things still work.
+But not like they used to.
+
+● Launches that once converted now feel unpredictable
+● The clients coming in aren’t fully aligned anymore
+● You’re doing more, but it’s not translating the same way
+● Growth is happening… but it feels unstable, inconsistent, or forced
+
+And the most frustrating part?
+You know what to do.
+But you’re not moving the way you used to.
+
+This is where most people misread the problem.
+They assume it’s strategy.
+It’s not.
+
+At this level, scale breaks when your internal capacity and your business structure are no longer operating at the same level.
+What got you here is now creating friction.
+
+This Diagnostic Shows You Exactly Where That’s Happening
+
+In under 3 minutes, you’ll see:
+
+01 — Which system is actually limiting your growth right now
+(inner capacity vs external structure)
+
+02 — The exact pattern keeping you in plateau
+(not generic, specific to how you operate)
+
+03 — What in your business is outdated and slowing your scale
+
+04 — Where your current identity and your business model are out of sync
+
+05 — What needs to shift to unlock your next level of growth
+
+Why This Matters
+Because plateau doesn’t look like failure.
+It looks like:
+
+● Staying at the same level longer than you should
+● Working harder for results that used to feel easier
+● Quietly lowering your standards just to keep momentum
+
+And if you don’t catch it early, it compounds.
+Every cycle reinforces the same ceiling.
+
+The Real Problem
+You haven’t outgrown your ambition.
+You’ve outgrown your architecture.
+
+The Two Systems Behind Every Scale Plateau
+
+Inner System
+How you make decisions at higher levels.
+Your capacity to hold visibility, responsibility, pressure… without pulling back.
+Not what you know.
+How you actually move when it’s time to execute.
+
+Outer System
+Your offers, positioning, pricing, and how your value is communicated.
+The structure your business is built on, and what it’s actually designed to support.
+
+When one expands and the other doesn’t…
+Growth stops feeling like momentum.
+And starts feeling like friction.
+
+This Is Not Coaching. Not Strategy. Not Mindset Work.
+This is a diagnostic.
+Built from patterns across women running multi-figure businesses who hit invisible ceilings in their growth.
+
+It doesn’t give you more information.
+It shows you what’s actually happening underneath what you already know.
+
+If You’re Feeling This, Don’t Ignore It
+Because this stage is subtle.
+Nothing is “wrong” enough to force change.
+But everything is slightly off.
+And that’s exactly how women stay stuck at the same level for years.
+
+Take the Diagnostic
+Takes 3 minutes.
+You’ll see exactly what’s capping your growth right now, and what needs to shift next.
+
+👉 Find your scaling bottleneck now
+
+CTA BUTTON:
+
+Ensure button text is:
+
+Find your scaling bottleneck now
+
+FINAL CHECK:
+
+Copy matches exactly
+Bullet points are rendered as lists
+Numbered items remain structured
+No missing sections
+No rewritten text
+Layout still works
+Quiz functionality untouched
