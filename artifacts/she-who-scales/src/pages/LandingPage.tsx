@@ -99,7 +99,6 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           </motion.div>
         </div>
       </section>
-
       {/* Callouts */}
       <section className="py-24 bg-card px-6 border-t border-border">
         <div className="max-w-2xl mx-auto">
@@ -123,7 +122,6 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           </p>
         </div>
       </section>
-
       {/* Reframe */}
       <section className="py-28 px-6">
         <div className="max-w-4xl mx-auto flex flex-col md:flex-row gap-16 items-center">
@@ -151,7 +149,6 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           </div>
         </div>
       </section>
-
       {/* What the diagnostic reveals */}
       <section className="py-24 bg-secondary text-white px-6">
         <div className="max-w-2xl mx-auto">
@@ -166,7 +163,6 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           </div>
         </div>
       </section>
-
       {/* Authority */}
       <section className="py-28 px-6">
         <div className="max-w-4xl mx-auto flex flex-col-reverse md:flex-row gap-16 items-center">
@@ -176,7 +172,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
             <p className="text-base font-light text-foreground/70 leading-relaxed mb-6">
               Built from patterns across women running multi-figure businesses who hit invisible ceilings in their growth. It doesn't give you more information. It shows you what's actually happening underneath what you already know.
             </p>
-            <p className="text-base font-serif italic text-secondary leading-relaxed">
+            <p className="font-serif italic text-secondary text-[18px]">
               Because this stage is subtle. Nothing is wrong enough to force change.<br />But everything is slightly off.
             </p>
           </div>
@@ -185,7 +181,6 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           </div>
         </div>
       </section>
-
       {/* Final CTA */}
       <section className="py-24 bg-card px-6 text-center border-t border-border">
         <div className="max-w-xl mx-auto">
