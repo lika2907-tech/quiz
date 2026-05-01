@@ -98,29 +98,36 @@ export default function LandingPage({ onStart }: LandingPageProps) {
       </section>
       {/* For women + callouts + misread */}
       <section className="py-24 bg-card px-6 border-t border-border">
-        <div className="max-w-2xl mx-auto text-center">
-          <div className="space-y-2 mb-10">
-            <p className="text-base font-light text-foreground/80 leading-relaxed">
-              This is for women who are already making money, already visible, already in motion…
-            </p>
-            <p className="text-base font-light text-foreground/80 leading-relaxed">
-              …but something has started to plateau.
-            </p>
-            <p className="text-base font-light text-foreground/70 leading-relaxed">Things still work.</p>
-            <p className="text-base font-light text-foreground/70 leading-relaxed">But not like they used to.</p>
+        <div className="max-w-2xl mx-auto">
+
+          {/* Editorial opening */}
+          <p className="font-serif italic text-xl md:text-2xl text-secondary leading-relaxed text-center mb-3">
+            This is for women who are already making money, already visible, already in motion…
+          </p>
+          <p className="text-base font-light text-foreground/60 text-center mb-10">
+            …but something has started to plateau.
+          </p>
+
+          {/* Thin ornament rule */}
+          <div className="flex items-center gap-4 mb-10">
+            <div className="flex-1 h-px bg-border" />
+            <span className="text-xs uppercase tracking-[0.25em] font-sans text-secondary/30">Things still work. But not like they used to.</span>
+            <div className="flex-1 h-px bg-border" />
           </div>
 
-          <ul className="space-y-4 mb-12 text-left max-w-lg mx-auto">
+          {/* Bullet list — stacked with left accent border */}
+          <ul className="space-y-0 mb-12 max-w-xl mx-auto">
             {callouts.map((bullet, i) => (
-              <li key={i} className="flex gap-4 items-start text-base font-light text-foreground/80 leading-relaxed">
-                <span className="flex-shrink-0 font-sans font-medium mt-0.5 tracking-tighter" style={{ color: '#931414' }}>—</span>
-                <span>{bullet}</span>
+              <li key={i} className="flex gap-5 items-start py-4 border-b border-border/60 last:border-0">
+                <span className="flex-shrink-0 font-sans font-semibold mt-0.5" style={{ color: '#931414' }}>—</span>
+                <span className="text-base font-light text-foreground/80 leading-relaxed">{bullet}</span>
               </li>
             ))}
           </ul>
 
-          <div className="space-y-2 mb-12">
-            <p className="font-serif italic text-[#550b14] text-[18px]">And the most frustrating part?</p>
+          {/* Pull-quote closing */}
+          <div className="text-center border-t border-border pt-10">
+            <p className="font-serif italic text-lg text-[#550b14] mb-4">And the most frustrating part?</p>
             <p className="text-base font-light text-foreground/80 leading-relaxed">You know what to do.</p>
             <p className="text-base font-light text-foreground/80 leading-relaxed">But you're not moving the way you used to.</p>
           </div>
