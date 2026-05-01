@@ -175,17 +175,20 @@ export default function LandingPage({ onStart }: LandingPageProps) {
             ))}
           </ul>
 
-          <div className="space-y-2 mb-16 text-base font-light text-foreground/70 leading-relaxed">
+          <div className="space-y-2 text-base font-light text-foreground/70 leading-relaxed">
             <p>And if you don't catch it early, it compounds.</p>
             <p>Every cycle reinforces the same ceiling.</p>
           </div>
+        </div>
+      </section>
 
-          <div className="border-t border-border pt-14">
-            <p className="text-xs uppercase tracking-[0.25em] text-secondary/40 mb-6 font-sans">The Real Problem</p>
-            <div className="space-y-1 text-2xl md:text-3xl font-serif text-secondary leading-snug">
-              <p>You haven't outgrown your ambition.</p>
-              <p>You've outgrown your architecture.</p>
-            </div>
+      {/* The Real Problem */}
+      <section className="py-24 px-6 text-center bg-secondary text-white">
+        <div className="max-w-2xl mx-auto">
+          <p className="text-xs uppercase tracking-[0.25em] text-white/40 mb-8 font-sans">The Real Problem</p>
+          <div className="space-y-2 text-2xl md:text-3xl font-serif text-white leading-snug">
+            <p>You haven't outgrown your ambition.</p>
+            <p>You've outgrown your architecture.</p>
           </div>
         </div>
       </section>
