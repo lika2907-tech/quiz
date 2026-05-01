@@ -17,6 +17,12 @@ const callouts = [
   "Growth is happening, but it feels unstable, inconsistent, or forced"
 ];
 
+const plateauSigns = [
+  "Staying at the same level longer than you should",
+  "Working harder for results that used to feel easier",
+  "Quietly lowering your standards just to keep momentum"
+];
+
 const reveals = [
   "Which system is actually limiting your growth right now (inner capacity vs external structure)",
   "The exact pattern keeping you in plateau (not generic, specific to how you operate)",
@@ -40,7 +46,6 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           <img src={logoPath} alt="She Who Scales" className="h-12 w-auto object-contain" />
         </div>
 
-        {/* Background photos */}
         <div className="absolute inset-0 pointer-events-none z-0">
           <img src={photo1} className="absolute left-0 bottom-0 w-[28%] h-full object-cover object-top opacity-25 mix-blend-multiply" alt="" />
           <img src={photo3} className="absolute right-0 bottom-0 w-[28%] h-full object-cover object-top opacity-25 mix-blend-multiply" alt="" />
@@ -76,7 +81,6 @@ export default function LandingPage({ onStart }: LandingPageProps) {
             animate={{ y: 0, opacity: 1 }}
             transition={{ delay: 0.6, duration: 0.8 }}
           >
-            {/* CHANGE 1 — clarity line above button */}
             <p className="text-sm font-light text-foreground/60 mb-5 leading-relaxed">
               This shows where your business is actually breaking.
             </p>
@@ -88,22 +92,30 @@ export default function LandingPage({ onStart }: LandingPageProps) {
             >
               Begin the Diagnostic
             </button>
-            {/* CHANGE 4 — trust line */}
             <p className="text-xs text-foreground/35 mt-4 uppercase tracking-[0.2em] font-sans">
               6 questions. Clear answer.
             </p>
-            {/* CHANGE 5 — depth signal */}
             <p className="text-sm font-light text-foreground/40 mt-3 leading-relaxed">
               Most people do not see this clearly until it is shown.
             </p>
           </motion.div>
         </div>
       </section>
-      {/* Callouts */}
+
+      {/* Callouts + Misread Bridge */}
       <section className="py-24 bg-card px-6 border-t border-border">
         <div className="max-w-2xl mx-auto">
-          <p className="text-xs uppercase tracking-[0.25em] mb-12 font-sans text-center text-[#550b14b0]">This is for women who are already making money, already visible, already in motion</p>
-          <ul className="space-y-7">
+          <p className="text-xs uppercase tracking-[0.25em] mb-10 font-sans text-center text-[#550b14b0]">
+            This is for women who are already making money, already visible, already in motion
+          </p>
+          <p className="text-base md:text-lg font-light text-foreground/80 leading-relaxed text-center mb-2">
+            …but something has started to plateau.
+          </p>
+          <p className="text-base md:text-lg font-light text-foreground/60 leading-relaxed text-center mb-12">
+            Things still work. But not like they used to.
+          </p>
+
+          <ul className="space-y-7 mb-14">
             {callouts.map((bullet, i) => (
               <li key={i} className="flex gap-5 items-start">
                 <span className="text-secondary/25 font-sans text-xs mt-2 flex-shrink-0">·</span>
@@ -111,48 +123,30 @@ export default function LandingPage({ onStart }: LandingPageProps) {
               </li>
             ))}
           </ul>
-          <p className="font-serif italic mt-12 text-center text-[18px] text-[#550b14]">
+
+          <p className="font-serif italic mt-2 text-center text-[18px] text-[#550b14]">
             And the most frustrating part?
           </p>
-          <p className="font-serif italic mt-4 text-center text-[18px] text-[#550b14]">
+          <p className="font-serif italic mt-4 text-center text-[18px] text-[#550b14] mb-16">
             You know what to do. But you're not moving the way you used to.
           </p>
-          <p className="text-xs uppercase tracking-[0.2em] mt-8 text-center font-sans text-[#550b14b0]">
-            Nothing is wrong enough to force change. But everything is slightly off.
-          </p>
-        </div>
-      </section>
-      {/* Reframe */}
-      <section className="py-28 px-6">
-        <div className="max-w-4xl mx-auto flex flex-col md:flex-row gap-16 items-center">
-          <div className="flex-1 w-full md:w-auto">
-            <img src={photo2} alt="Systems architecture" className="w-full h-auto shadow-xl" />
-          </div>
-          <div className="flex-1">
-            <p className="text-xs uppercase tracking-[0.25em] mb-8 font-sans text-[#550b14b0]">The Two Systems Behind Every Scale Plateau</p>
-            <h2 className="text-3xl md:text-4xl mb-8">You haven't outgrown your ambition. You've outgrown your architecture.</h2>
-            <div className="space-y-5 text-base font-light text-foreground/70 leading-relaxed">
-              <p>
-                <strong className="text-secondary font-medium text-sm uppercase tracking-wider">Inner System</strong><br />
-                How you make decisions at higher levels. Your capacity to hold visibility, responsibility, pressure without pulling back.<br /><br />
-                Not what you know. How you actually move when it's time to execute.
-              </p>
-              <p>
-                <strong className="text-secondary font-medium text-sm uppercase tracking-wider">Outer System</strong><br />
-                Your offers, positioning, pricing, and how your value is communicated.<br /><br />
-                The structure your business is built on, and what it's actually designed to support.
-              </p>
-              <p className="text-secondary/80 font-medium mt-6 text-base md:text-lg">
-                When one expands and the other doesn't, growth stops feeling like momentum. And starts feeling like friction.
-              </p>
-            </div>
+
+          <div className="border-t border-border pt-14 space-y-5 text-base font-light text-foreground/70 leading-relaxed">
+            <p className="text-base md:text-lg font-light text-foreground/80">This is where most people misread the problem.</p>
+            <p>They assume it's strategy. It's not.</p>
+            <p>At this level, scale breaks when your internal capacity and your business structure are no longer operating at the same level.</p>
+            <p className="font-medium text-secondary/80">What got you here is now creating friction.</p>
           </div>
         </div>
       </section>
+
       {/* What the diagnostic reveals */}
       <section className="py-24 bg-secondary text-white px-6">
         <div className="max-w-2xl mx-auto">
-          <p className="text-xs uppercase tracking-[0.25em] text-white/40 mb-10 font-sans text-center">This Diagnostic Shows You Exactly Where That's Happening</p>
+          <p className="text-xs uppercase tracking-[0.25em] text-white/40 mb-4 font-sans text-center">
+            This Diagnostic Shows You Exactly Where That's Happening
+          </p>
+          <p className="text-base font-light text-white/60 text-center mb-10">In under 3 minutes, you'll see:</p>
           <div className="space-y-0">
             {reveals.map((item, i) => (
               <div key={i} className="border-b border-white/10 py-7 flex gap-8 items-start last:border-0">
@@ -163,31 +157,101 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           </div>
         </div>
       </section>
-      {/* Authority */}
+
+      {/* Plateau + Real Problem */}
+      <section className="py-28 px-6 border-b border-border">
+        <div className="max-w-2xl mx-auto">
+          <p className="text-xs uppercase tracking-[0.25em] text-secondary/40 mb-10 font-sans text-center">
+            Because plateau doesn't look like failure
+          </p>
+          <p className="text-base md:text-lg font-light text-foreground/70 leading-relaxed text-center mb-10">
+            It looks like:
+          </p>
+          <ul className="space-y-7 mb-14">
+            {plateauSigns.map((sign, i) => (
+              <li key={i} className="flex gap-5 items-start">
+                <span className="text-secondary/25 font-sans text-xs mt-2 flex-shrink-0">·</span>
+                <span className="text-base md:text-lg font-light text-foreground/80 leading-relaxed">{sign}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="text-base font-light text-foreground/60 leading-relaxed text-center mb-2">
+            And if you don't catch it early, it compounds.
+          </p>
+          <p className="text-base font-light text-foreground/60 leading-relaxed text-center mb-16">
+            Every cycle reinforces the same ceiling.
+          </p>
+
+          <div className="border-t border-border pt-14 text-center">
+            <p className="text-xs uppercase tracking-[0.25em] text-secondary/40 mb-6 font-sans">The Real Problem</p>
+            <p className="text-2xl md:text-3xl font-serif text-secondary leading-snug">
+              You haven't outgrown your ambition.<br />You've outgrown your architecture.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Two Systems */}
       <section className="py-28 px-6">
+        <div className="max-w-4xl mx-auto flex flex-col md:flex-row gap-16 items-center">
+          <div className="flex-1 w-full md:w-auto">
+            <img src={photo2} alt="Systems architecture" className="w-full h-auto shadow-xl" />
+          </div>
+          <div className="flex-1">
+            <p className="text-xs uppercase tracking-[0.25em] mb-8 font-sans text-[#550b14b0]">The Two Systems Behind Every Scale Plateau</p>
+            <div className="space-y-6 text-base font-light text-foreground/70 leading-relaxed">
+              <div>
+                <strong className="text-secondary font-medium text-sm uppercase tracking-wider block mb-2">Inner System</strong>
+                <p>How you make decisions at higher levels. Your capacity to hold visibility, responsibility, pressure without pulling back.</p>
+                <p className="mt-2">Not what you know. How you actually move when it's time to execute.</p>
+              </div>
+              <div>
+                <strong className="text-secondary font-medium text-sm uppercase tracking-wider block mb-2">Outer System</strong>
+                <p>Your offers, positioning, pricing, and how your value is communicated.</p>
+                <p className="mt-2">The structure your business is built on, and what it's actually designed to support.</p>
+              </div>
+              <p className="text-secondary/80 font-medium text-base md:text-lg pt-2">
+                When one expands and the other doesn't, growth stops feeling like momentum. And starts feeling like friction.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Diagnostic Authority */}
+      <section className="py-28 px-6 bg-card border-t border-border">
         <div className="max-w-4xl mx-auto flex flex-col-reverse md:flex-row gap-16 items-center">
           <div className="flex-1">
             <p className="text-xs uppercase tracking-[0.25em] mb-8 font-sans text-[#550b14b0]">If you're feeling this, don't ignore it</p>
-            <h2 className="text-3xl md:text-4xl mb-6">This is not coaching. Not strategy. Not mindset work. This is a diagnostic.</h2>
-            <p className="text-base font-light leading-relaxed mb-6 text-[#111111]">
-              Built from patterns across women running multi-figure businesses who hit invisible ceilings in their growth. It doesn't give you more information. It shows you what's actually happening underneath what you already know.
-            </p>
-            <p className="font-serif italic text-secondary text-[18px]">
-              Because this stage is subtle. Nothing is wrong enough to force change.<br />But everything is slightly off.
-            </p>
+            <div className="space-y-5 text-base font-light text-foreground/70 leading-relaxed">
+              <p className="text-base md:text-lg font-light text-foreground/80">This is not coaching. Not strategy. Not mindset work.</p>
+              <p className="font-medium text-secondary/90">This is a diagnostic.</p>
+              <p>Built from patterns across women running multi-figure businesses who hit invisible ceilings in their growth.</p>
+              <p>It doesn't give you more information.</p>
+              <p>It shows you what's actually happening underneath what you already know.</p>
+              <div className="pt-4 border-t border-border space-y-3">
+                <p>Because this stage is subtle.</p>
+                <p>Nothing is "wrong" enough to force change. But everything is slightly off.</p>
+                <p className="font-medium text-secondary/80">And that's exactly how women stay stuck at the same level for years.</p>
+              </div>
+            </div>
           </div>
           <div className="flex-1 w-full md:w-auto">
             <img src={photo4} alt="Authority" className="w-full h-auto shadow-xl" />
           </div>
         </div>
       </section>
+
       {/* Final CTA */}
-      <section className="py-24 bg-card px-6 text-center border-t border-border">
+      <section className="py-24 px-6 text-center border-t border-border">
         <div className="max-w-xl mx-auto">
           <p className="text-xs uppercase tracking-[0.25em] text-secondary/40 mb-8 font-sans">In under 3 minutes</p>
           <h2 className="text-3xl md:text-4xl mb-6">Take the Diagnostic</h2>
+          <p className="text-base font-light text-foreground/60 leading-relaxed mb-2">
+            Takes 3 minutes.
+          </p>
           <p className="text-base font-light text-foreground/60 leading-relaxed mb-12">
-            Takes 3 minutes. You'll see exactly what's capping your growth right now and what needs to shift next.
+            You'll see exactly what's capping your growth right now and what needs to shift next.
           </p>
           <button
             onClick={onStart}
