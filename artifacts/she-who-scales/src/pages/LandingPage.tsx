@@ -125,7 +125,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           <div className="text-center border-t border-border pt-10 space-y-1">
             <p className="font-serif italic text-lg text-secondary/80 leading-relaxed">And the most frustrating part?</p>
             <p className="text-base font-light text-foreground/80">You know what to do.</p>
-            <p className="text-base font-light text-foreground/60">But you're not moving the way you used to.</p>
+            <p className="text-base font-light text-[#111111]">But you're not moving the way you used to.</p>
           </div>
 
         </div>
