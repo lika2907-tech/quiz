@@ -169,7 +169,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           <h2 className="text-2xl md:text-3xl font-serif text-secondary text-center mb-10">Why This Matters</h2>
 
           {/* Leading statement */}
-          <p className="font-serif italic text-lg text-foreground/70 text-center mb-10 leading-relaxed">
+          <p className="font-serif italic text-lg text-center mb-10 leading-relaxed text-[#111111]">
             Because plateau doesn't look like failure. It looks like:
           </p>
 
