@@ -129,7 +129,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
             <img src={photo2} alt="Systems architecture" className="w-full h-auto shadow-xl" />
           </div>
           <div className="flex-1">
-            <p className="text-xs uppercase tracking-[0.25em] text-secondary/40 mb-8 font-sans">The Two Systems Behind Every Scale Plateau</p>
+            <p className="text-xs uppercase tracking-[0.25em] mb-8 font-sans text-[#550b14b0]">The Two Systems Behind Every Scale Plateau</p>
             <h2 className="text-3xl md:text-4xl mb-8">You haven't outgrown your ambition. You've outgrown your architecture.</h2>
             <div className="space-y-5 text-base font-light text-foreground/70 leading-relaxed">
               <p>
