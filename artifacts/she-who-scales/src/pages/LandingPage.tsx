@@ -222,7 +222,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
               <p>Built from patterns across women running multi-figure businesses who hit invisible ceilings in their growth.</p>
               <p>It doesn't give you more information.</p>
               <p>It shows you what's actually happening underneath what you already know.</p>
-              <div className="pt-4 space-y-3">
+              <div className="space-y-3">
                 <p>Because this stage is subtle.</p>
                 <p>Nothing is "wrong" enough to force change. But everything is slightly off.</p>
                 <p className="font-medium text-secondary/80">And that's exactly how women stay stuck at the same level for years.</p>
