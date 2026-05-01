@@ -107,12 +107,9 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           </h2>
 
           {/* Leading statement */}
-          <p className="font-serif italic text-lg text-foreground/70 text-center mb-10 leading-relaxed">
+          <p className="font-serif italic text-lg text-foreground/70 text-center mb-12 leading-relaxed">
             …but something has started to plateau.
           </p>
-
-          {/* Thin rule */}
-          <div className="w-12 h-px bg-border mx-auto mb-10" />
 
           {/* Bullet list */}
           <ul className="space-y-5 mb-12 max-w-xl mx-auto">
