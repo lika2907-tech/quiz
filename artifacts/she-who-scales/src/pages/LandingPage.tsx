@@ -125,13 +125,17 @@ export default function LandingPage({ onStart }: LandingPageProps) {
             <p className="text-base font-light text-foreground/80 leading-relaxed">But you're not moving the way you used to.</p>
           </div>
 
-          <div className="border-t border-border pt-12 space-y-3 text-base font-light text-foreground/70 leading-relaxed">
-            <p className="text-base font-light text-foreground/80">This is where most people misread the problem.</p>
-            <p>They assume it's strategy.</p>
-            <p>It's not.</p>
-            <p className="mt-4">At this level, scale breaks when your internal capacity and your business structure are no longer operating at the same level.</p>
-            <p className="font-medium text-secondary/80">What got you here is now creating friction.</p>
-          </div>
+        </div>
+      </section>
+
+      {/* Misread section */}
+      <section className="py-24 px-6 border-t border-border text-center">
+        <div className="max-w-2xl mx-auto space-y-4 text-base font-light text-foreground/70 leading-relaxed">
+          <p className="text-base font-light text-foreground/80">This is where most people misread the problem.</p>
+          <p>They assume it's strategy.</p>
+          <p>It's not.</p>
+          <p className="mt-2">At this level, scale breaks when your internal capacity and your business structure are no longer operating at the same level.</p>
+          <p className="font-medium text-secondary/80">What got you here is now creating friction.</p>
         </div>
       </section>
       {/* Diagnostic reveals */}
