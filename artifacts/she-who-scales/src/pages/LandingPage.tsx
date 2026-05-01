@@ -51,7 +51,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
             initial={{ opacity: 0, y: 8 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1, duration: 0.6 }}
-            className="text-xs uppercase tracking-[0.25em] text-secondary/50 mb-8 font-sans"
+            className="text-xs uppercase tracking-[0.25em] mb-8 font-sans text-[#550b14b0]"
           >
             Inner + Outer Systems for Scale
           </motion.p>
