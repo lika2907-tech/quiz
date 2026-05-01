@@ -41,10 +41,31 @@ export default function EmailGate({ onComplete, answers }: EmailGateProps) {
       setError("Please enter a valid email address.");
       return;
     }
+    const result = getResultLabel(answers);
+    const cleanResult = result.replace("™", "").replace(/^The /, "").trim();
+
+    let formattedResult = "";
+    switch (cleanResult) {
+      case "Identity Threshold":
+        formattedResult = "quiz-result-identity-threshold";
+        break;
+      case "Pattern Override":
+        formattedResult = "quiz-result-pattern-override";
+        break;
+      case "Capacity Ceiling":
+        formattedResult = "quiz-result-capacity-ceiling";
+        break;
+      case "Signal Gap":
+        formattedResult = "quiz-result-signal-gap";
+        break;
+      default:
+        formattedResult = "quiz-result-unknown";
+    }
+
     fetch("https://services.leadconnectorhq.com/hooks/bNGSxI4UgIDk6IsrDUQR/webhook-trigger/e714bcb0-c1d6-4218-8f4e-55b4745d0b44", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ name: firstName, email, result: getResultLabel(answers) })
+      body: JSON.stringify({ name: firstName, email, result: formattedResult })
     }).catch(() => {});
     onComplete({ firstName, email });
   };

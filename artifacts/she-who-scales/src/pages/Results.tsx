@@ -323,7 +323,7 @@ export default function Results({ answers, onRetake }: ResultsProps) {
                 <p className="text-sm font-light text-foreground/45 italic font-sans">A self-paced recalibration masterclass.</p>
               </div>
               <motion.a
-                href="https://shewhoscales.com/the-path-to-power-course"
+                href="https://shewhoscales.com/the-path-to-power"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{ backgroundColor: '#931414', color: '#fff' }}
