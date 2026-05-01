@@ -102,7 +102,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
       {/* Callouts */}
       <section className="py-24 bg-card px-6 border-t border-border">
         <div className="max-w-2xl mx-auto">
-          <p className="text-xs uppercase tracking-[0.25em] text-secondary/40 mb-12 font-sans text-center">This is for women who are already making money, already visible, already in motion</p>
+          <p className="text-xs uppercase tracking-[0.25em] mb-12 font-sans text-center text-[#550b14b0]">This is for women who are already making money, already visible, already in motion</p>
           <ul className="space-y-7">
             {callouts.map((bullet, i) => (
               <li key={i} className="flex gap-5 items-start">
