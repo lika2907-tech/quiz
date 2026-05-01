@@ -169,7 +169,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           <div className="flex-1">
             <p className="text-xs uppercase tracking-[0.25em] text-secondary/40 mb-8 font-sans">If you're feeling this, don't ignore it</p>
             <h2 className="text-3xl md:text-4xl mb-6">This is not coaching. Not strategy. Not mindset work. This is a diagnostic.</h2>
-            <p className="text-base font-light text-foreground/70 leading-relaxed mb-6">
+            <p className="text-base font-light leading-relaxed mb-6 text-[#111111]">
               Built from patterns across women running multi-figure businesses who hit invisible ceilings in their growth. It doesn't give you more information. It shows you what's actually happening underneath what you already know.
             </p>
             <p className="font-serif italic text-secondary text-[18px]">
