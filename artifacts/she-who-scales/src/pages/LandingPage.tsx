@@ -116,7 +116,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
             {callouts.map((bullet, i) => (
               <li key={i} className="flex gap-4 items-start">
                 <span className="flex-shrink-0 w-1.5 h-1.5 mt-2 rounded-none" style={{ backgroundColor: '#931414', display: 'inline-block' }} />
-                <span className="text-base font-light text-foreground/80 leading-relaxed">{bullet}</span>
+                <span className="text-base font-light text-[#111111] leading-relaxed">{bullet}</span>
               </li>
             ))}
           </ul>
@@ -124,7 +124,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           {/* Pull-quote closing */}
           <div className="text-center border-t border-border pt-10 space-y-1">
             <p className="font-serif italic text-lg text-secondary/80 leading-relaxed">And the most frustrating part?</p>
-            <p className="text-base font-light text-foreground/80">You know what to do.</p>
+            <p className="text-base font-light text-[#111111]">You know what to do.</p>
             <p className="text-base font-light text-[#111111]">But you're not moving the way you used to.</p>
           </div>
 
@@ -132,8 +132,8 @@ export default function LandingPage({ onStart }: LandingPageProps) {
       </section>
       {/* Misread section */}
       <section className="py-24 px-6 border-t border-border text-center">
-        <div className="max-w-2xl mx-auto space-y-4 text-base font-light text-foreground/70 leading-relaxed">
-          <p className="text-base font-light text-foreground/80">This is where most people misread the problem.</p>
+        <div className="max-w-2xl mx-auto space-y-4 text-base font-light text-[#111111] leading-relaxed">
+          <p className="text-base font-light text-[#111111]">This is where most people misread the problem.</p>
           <p>They assume it's strategy.</p>
           <p>It's not.</p>
           <p className="mt-2">At this level, scale breaks when your internal capacity and your business structure are no longer operating at the same level.</p>
@@ -178,7 +178,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
             {plateauSigns.map((sign, i) => (
               <li key={i} className="flex gap-4 items-start">
                 <span className="flex-shrink-0 w-1.5 h-1.5 mt-2 rounded-none" style={{ backgroundColor: '#931414', display: 'inline-block' }} />
-                <span className="text-base font-light text-foreground/80 leading-relaxed">{sign}</span>
+                <span className="text-base font-light text-[#111111] leading-relaxed">{sign}</span>
               </li>
             ))}
           </ul>
@@ -186,7 +186,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           {/* Closing pull-quote */}
           <div className="border-t border-border pt-10 text-center space-y-1">
             <p className="font-serif italic text-lg text-secondary/80 leading-relaxed">And if you don't catch it early, it compounds.</p>
-            <p className="text-base font-light text-foreground/60">Every cycle reinforces the same ceiling.</p>
+            <p className="text-base font-light text-[#111111]">Every cycle reinforces the same ceiling.</p>
           </div>
 
         </div>
@@ -209,7 +209,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           </div>
           <div className="flex-1">
             <p className="text-xs uppercase tracking-[0.25em] mb-8 font-sans text-[#550b14b0]">The Two Systems Behind Every Scale Plateau</p>
-            <div className="space-y-6 text-base font-light text-foreground/70 leading-relaxed">
+            <div className="space-y-6 text-base font-light text-[#111111] leading-relaxed">
               <div>
                 <strong className="text-secondary font-medium text-sm uppercase tracking-wider block mb-2">Inner System</strong>
                 <p>How you make decisions at higher levels.</p>
@@ -238,7 +238,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
             <h2 className="text-xl md:text-2xl font-serif text-secondary mb-6 leading-snug">
               This Is Not Coaching. Not Strategy. Not Mindset Work.
             </h2>
-            <div className="space-y-3 text-base font-light text-foreground/70 leading-relaxed">
+            <div className="space-y-3 text-base font-light text-[#111111] leading-relaxed">
               <p className="font-medium text-secondary/90">This is a diagnostic.</p>
               <p>Built from patterns across women running multi-figure businesses who hit invisible ceilings in their growth.</p>
               <p>It doesn't give you more information.</p>
@@ -249,7 +249,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
               <h2 className="text-xl md:text-2xl font-serif text-secondary mb-4 leading-snug">
                 If You're Feeling This, Don't Ignore It
               </h2>
-              <div className="space-y-3 text-base font-light text-foreground/70 leading-relaxed">
+              <div className="space-y-3 text-base font-light text-[#111111] leading-relaxed">
                 <p>Because this stage is subtle.</p>
                 <p>Nothing is "wrong" enough to force change.</p>
                 <p>But everything is slightly off.</p>
@@ -266,7 +266,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
       <section className="py-24 px-6 text-center border-t border-border">
         <div className="max-w-xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-serif text-secondary mb-6">Take the Diagnostic</h2>
-          <div className="space-y-2 mb-8 text-base font-light text-foreground/60 leading-relaxed">
+          <div className="space-y-2 mb-8 text-base font-light text-[#111111] leading-relaxed">
             <p>Takes 3 minutes.</p>
             <p>You'll see exactly what's capping your growth right now, and what needs to shift next.</p>
           </div>
