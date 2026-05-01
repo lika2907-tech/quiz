@@ -114,7 +114,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           <p className="font-serif italic mt-12 text-center text-[18px] text-[#550b14]">
             And the most frustrating part?
           </p>
-          <p className="text-sm font-serif italic text-secondary/60 mt-4 text-center leading-relaxed">
+          <p className="font-serif italic mt-4 text-center text-[18px] text-[#550b14]">
             You know what to do. But you're not moving the way you used to.
           </p>
           <p className="text-xs uppercase tracking-[0.2em] text-secondary/35 mt-8 text-center font-sans">
