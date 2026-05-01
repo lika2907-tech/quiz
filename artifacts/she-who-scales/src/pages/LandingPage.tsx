@@ -107,7 +107,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
           </h2>
 
           {/* Leading statement */}
-          <p className="font-serif italic text-lg text-foreground/70 text-center mb-12 leading-relaxed">
+          <p className="font-serif italic text-lg text-center mb-12 leading-relaxed text-[#111111]">
             …but something has started to plateau.
           </p>
 
@@ -130,7 +130,6 @@ export default function LandingPage({ onStart }: LandingPageProps) {
 
         </div>
       </section>
-
       {/* Misread section */}
       <section className="py-24 px-6 border-t border-border text-center">
         <div className="max-w-2xl mx-auto space-y-4 text-base font-light text-foreground/70 leading-relaxed">
