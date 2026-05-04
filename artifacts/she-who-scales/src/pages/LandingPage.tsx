@@ -91,7 +91,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
               Begin the Diagnostic
             </button>
             <p className="text-xs text-foreground/35 mt-4 uppercase tracking-[0.2em] font-sans">
-              6 questions. Clear answer.
+              Free. 6 questions. Clear answer.
             </p>
           </motion.div>
         </div>
@@ -267,7 +267,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
         <div className="max-w-xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-serif text-secondary mb-6">Take the Diagnostic</h2>
           <div className="space-y-2 mb-8 text-base font-light text-[#111111] leading-relaxed">
-            <p>Takes 3 minutes.</p>
+            <p>Free. Takes 3 minutes.</p>
             <p>You'll see exactly what's capping your growth right now, and what needs to shift next.</p>
           </div>
           <button
