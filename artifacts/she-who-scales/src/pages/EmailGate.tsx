@@ -85,12 +85,12 @@ export default function EmailGate({ onComplete, answers }: EmailGateProps) {
           transition={{ delay: 0.15 }}
           className="text-center mb-14"
         >
-          <p className="text-xs uppercase tracking-[0.25em] text-secondary/40 mb-6 font-sans">Diagnostic Complete</p>
+          <p className="text-xs uppercase tracking-[0.25em] text-secondary/40 mb-6 font-sans">Your diagnostic is ready</p>
           <h1 className="text-4xl md:text-5xl font-serif text-secondary mb-6 leading-tight">
-            Your system has been read.
+            See exactly where your operating pattern is costing you most.
           </h1>
-          <p className="text-base font-light text-foreground/60 leading-relaxed max-w-md mx-auto">
-            The results identify the specific inner and outer system misalignment generating your current scaling constraint. With precision, not approximation.
+          <p className="text-base font-light text-[#111111] leading-relaxed max-w-md mx-auto">
+            The quiz has identified your pattern. What follows is the specific read on where it lives in your business and what it is actually generating. This is not a general result. It is precise.
           </p>
         </motion.div>
 
@@ -100,15 +100,16 @@ export default function EmailGate({ onComplete, answers }: EmailGateProps) {
           transition={{ delay: 0.3 }}
           className="border border-border bg-background p-8 md:p-10"
         >
-          <div className="space-y-4 mb-10">
+          <div className="space-y-4 mb-10 bg-card border border-border p-6">
             {[
-              "The exact system layer, inner or outer, where the constraint lives",
-              "The named pattern operating underneath what you have been calling a strategy problem",
-              "A clear read on what is generating the gap between your capacity and your current results"
+              "The exact layer, inner or outer, where your constraint is operating",
+              "The named pattern underneath what you have been calling a strategy problem",
+              "Where the gap between your capacity and your current results is being generated",
+              "The correction, and the next step if you are ready to make it permanent"
             ].map((line, i) => (
               <div key={i} className="flex gap-4 items-start">
-                <span className="text-secondary/25 font-sans text-xs mt-2 flex-shrink-0">·</span>
-                <span className="text-sm font-light text-foreground/70 leading-relaxed">{line}</span>
+                <span className="font-sans font-medium flex-shrink-0 mt-0.5 text-sm" style={{ color: '#931414' }}>—</span>
+                <span className="text-sm font-light text-[#111111] leading-relaxed">{line}</span>
               </div>
             ))}
           </div>
@@ -120,7 +121,7 @@ export default function EmailGate({ onComplete, answers }: EmailGateProps) {
               </div>
             )}
             <div className="space-y-2">
-              <label htmlFor="firstName" className="text-xs font-sans font-medium text-secondary/50 uppercase tracking-[0.2em]">First Name</label>
+              <label htmlFor="firstName" className="text-xs font-sans font-medium text-secondary/50 uppercase tracking-[0.2em]">First name</label>
               <Input
                 id="firstName"
                 type="text"
@@ -151,7 +152,7 @@ export default function EmailGate({ onComplete, answers }: EmailGateProps) {
               >
                 Reveal My Diagnostic
               </button>
-              <p className="text-center text-xs text-foreground/30 mt-4 uppercase tracking-[0.2em] font-sans">
+              <p className="text-center text-xs text-foreground/30 mt-4 font-sans">
                 Private results · No marketing noise
               </p>
             </div>

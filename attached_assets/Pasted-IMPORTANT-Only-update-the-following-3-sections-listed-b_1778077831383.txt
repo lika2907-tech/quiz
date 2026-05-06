@@ -1,0 +1,204 @@
+IMPORTANT:
+Only update the following 3 sections listed below. Do NOT modify any other sections, components, layouts, styling systems, copy, animations, responsiveness, spacing, functionality, integrations, quiz logic, opt-in functionality, or checkout functionality outside of these exact areas.
+
+Do not change the existing section order.
+
+TARGET SECTIONS ONLY:
+
+#1 OPT-IN FORM
+Appears at the end of the quiz, before the result is revealed.
+
+#2 MODULE DESCRIPTIONS
+Appears on the result page, after the diagnostic is delivered.
+
+#3 PRICING BLOCK
+Appears on the result page, directly below the module list.
+
+All other sections of the website/funnel must remain untouched.
+
+The funnel should continue reading like one seamless conversation from quiz → diagnostic → offer.
+
+==================================================
+SECTION #1 — OPT-IN FORM
+LOCATION:
+Appears at the end of the quiz, before the result is revealed.
+==============================================================
+
+Replace the existing section copy with the following:
+
+EYEBROW TEXT:
+Your diagnostic is ready
+
+HEADLINE:
+See exactly where your operating pattern is costing you most.
+
+SUBCOPY:
+The quiz has identified your pattern. What follows is the specific read on where it lives in your business and what it is actually generating. This is not a general result. It is precise.
+
+REVEAL LIST (inside a shaded box above the form fields):
+— The exact layer, inner or outer, where your constraint is operating
+— The named pattern underneath what you have been calling a strategy problem
+— Where the gap between your capacity and your current results is being generated
+— The correction, and the next step if you are ready to make it permanent
+
+FORM FIELD LABELS:
+First name
+Email
+
+CTA BUTTON:
+REVEAL MY DIAGNOSTIC
+
+TEXT BELOW BUTTON:
+Private results · No marketing noise
+
+IMPLEMENTATION NOTES:
+
+* This section must function as the opt-in gate before the result is revealed.
+* Do not mention “The Path to Power” by name in this section.
+* Keep only two form fields: first name and email.
+* CTA button background color: #931414
+* Fine print should be centered, taupe colored, and small.
+* Preserve the existing responsive layout and spacing.
+
+==================================================
+SECTION #2 — MODULE DESCRIPTIONS
+LOCATION:
+Appears on the result page, after the diagnostic is delivered.
+==============================================================
+
+Replace the existing module section with the following:
+
+SECTION LABEL:
+The modules
+
+BRIDGE COPY:
+Your diagnostic has named the pattern. The Path to Power is the correction. Four modules, each targeting a specific layer of the operating system that is keeping your results below your actual capacity. You move through them in sequence. Each one builds the next.
+
+MODULE 01:
+01
+
+Aligned and Paid
+
+Recalibrating how you sell so it reflects your actual standard, not the one you built the business from. You stop explaining the price before anyone questions it.
+
+What changes: you name the number once and let it land. The over-explaining stops.
+
+MODULE 02:
+02
+
+The Audacity Code
+
+The decision-making standard required to stop underplaying your capacity in your content, your conversations, and your positioning.
+
+What changes: the conviction you hold in private starts coming through in public at the same level.
+
+MODULE 03:
+03
+
+Unapologetic and Seen
+
+Removing the hesitation around being fully expressed at your level. Not through motivation. Through a structural correction in how you are currently operating.
+
+What changes: full visibility stops feeling like a risk and becomes the standard you operate from.
+
+MODULE 04:
+04
+
+The Path to Power
+
+Building the capacity to hold what the first three modules unlock. Visibility, leadership, and income at a new level require a different internal architecture to sustain them.
+
+What changes: the ceiling does not come back. This module makes the shift permanent.
+
+IMPLEMENTATION NOTES:
+
+* Module list appears on the result page directly below the diagnostic copy.
+* Keep the module order exactly as listed above:
+  01 Aligned and Paid
+  02 The Audacity Code
+  03 Unapologetic and Seen
+  04 The Path to Power
+* Module number styling: taupe
+* Module title styling: Playfair Display in burgundy
+* Body copy styling: Montserrat
+* “What changes” line styling: brown italic
+* Each module card should include:
+
+  * thin taupe top border
+  * left crimson border
+* Preserve existing responsive behavior and spacing structure.
+
+==================================================
+SECTION #3 — PRICING BLOCK
+LOCATION:
+Appears on the result page, directly below the module list.
+===========================================================
+
+Replace the existing pricing section with the following:
+
+OPENING COPY:
+This is not a course.
+This is a recalibration masterclass.
+
+Your diagnostic just named the pattern. The Path to Power corrects it. The work inside is the same shift that typically happens inside higher-level advisory environments. This is that work, made accessible at a fraction of that investment.
+
+PRICE DISPLAY:
+$44 $435
+
+CONSEQUENCE BLOCK (with left crimson border):
+If you continue operating from your current standard, the pattern your diagnostic just named keeps running. You will see the move. You will hesitate when it matters.
+
+If you correct it, execution stabilizes. Decisions become clean. You stop negotiating with levels you have already outgrown.
+
+VALUE TABLE:
+
+What is inside | Value
+
+Four masterclass modules, each approximately 30 minutes | $388
+
+Workbooks and reflection PDFs for every module | $47
+
+The mechanism to interrupt and permanently shift the operating pattern your diagnostic revealed | Included
+
+Instant access on purchase. Move through at your own pace | Included
+
+Total value | $435
+
+Your investment today | $44
+
+CTA BUTTON:
+ENTER THE PATH TO POWER | $44
+
+DISCLAIMER BELOW CTA:
+All purchases are final. For women ready to take full responsibility for how they show up.
+
+SHE WHO SCALES BRIDGE COPY (below CTA, no button):
+The women who move through The Path to Power and want to do this work at its deepest level continue into She Who Scales Mastermind. When you are inside the modules, you will know if that is your next step. There is nothing to decide right now.
+
+IMPLEMENTATION NOTES:
+
+* Pricing block sits directly below the module list on the result page.
+* Price styling:
+
+  * $44 should be large Playfair Display in burgundy
+  * $435 should appear beside it in taupe with strikethrough styling
+* Value table styling:
+
+  * two-column layout
+  * burgundy header row
+  * thin taupe dividers
+  * off-white total row
+  * right-aligned value column
+* CTA button:
+
+  * full width
+  * crimson background
+* Consequence block should include a left crimson border.
+* She Who Scales bridge copy:
+
+  * centered
+  * brown italic
+  * no button
+
+FINAL INSTRUCTION:
+Do not modify any sections outside these three target sections. Do not rewrite or optimize unrelated copy. Do not redesign the funnel structure. Only implement the updates explicitly listed above while preserving all existing functionality and responsiveness.

@@ -47,28 +47,29 @@ const RESULT_CONTENT = {
 
 const modules = [
   {
-    name: "Aligned & Paid",
-    desc: "Recalibrating how you make money so it reflects your actual standard."
+    num: "01",
+    name: "Aligned and Paid",
+    desc: "Recalibrating how you sell so it reflects your actual standard, not the one you built the business from. You stop explaining the price before anyone questions it.",
+    change: "You name the number once and let it land. The over-explaining stops."
   },
   {
+    num: "02",
     name: "The Audacity Code",
-    desc: "The decision-making standard required to stop underplaying your capacity."
+    desc: "The decision-making standard required to stop underplaying your capacity in your content, your conversations, and your positioning.",
+    change: "The conviction you hold in private starts coming through in public at the same level."
   },
   {
-    name: "Unapologetic & Seen",
-    desc: "Removing hesitation around being fully expressed at your level."
+    num: "03",
+    name: "Unapologetic and Seen",
+    desc: "Removing the hesitation around being fully expressed at your level. Not through motivation. Through a structural correction in how you are currently operating.",
+    change: "Full visibility stops feeling like a risk and becomes the standard you operate from."
   },
   {
+    num: "04",
     name: "The Path to Power",
-    desc: "Expanding your ability to hold visibility, responsibility, and income."
+    desc: "Building the capacity to hold what the first three modules unlock. Visibility, leadership, and income at a new level require a different internal architecture to sustain them.",
+    change: "The ceiling does not come back. This module makes the shift permanent."
   }
-];
-
-const included = [
-  "4 video modules (approximately 30 minutes each)",
-  "Workbook for implementation",
-  "PDF materials",
-  "Additional resources"
 ];
 
 function calculateResult(answers: string[]): keyof typeof RESULT_CONTENT {
@@ -254,15 +255,21 @@ export default function Results({ answers, onRetake }: ResultsProps) {
 
           {/* Modules — white */}
           <div className="px-10 py-12 border-b border-border" style={{ backgroundColor: '#ffffff' }}>
-            <p className="text-xs uppercase tracking-[0.2em] text-secondary/50 mb-10 font-sans">The modules</p>
-            <div>
+            <p className="text-xs uppercase tracking-[0.2em] text-secondary/50 mb-4 font-sans">The modules</p>
+            <p className="text-sm font-light text-[#111111] leading-relaxed mb-10">
+              Your diagnostic has named the pattern. The Path to Power is the correction. Four modules, each targeting a specific layer of the operating system that is keeping your results below your actual capacity. You move through them in sequence. Each one builds the next.
+            </p>
+            <div className="space-y-0">
               {modules.map((mod, i) => (
-                <div key={i} className="border-b border-border/50 py-6 last:border-0 last:pb-0 grid grid-cols-[2.5rem_1fr] gap-4 items-start">
-                  <span className="font-serif text-base text-secondary/25 mt-0.5">0{i + 1}</span>
-                  <div>
-                    <p className="text-sm font-semibold text-secondary mb-2 tracking-wide">{mod.name}</p>
-                    <p className="text-sm font-light text-foreground leading-relaxed">{mod.desc}</p>
-                  </div>
+                <div
+                  key={i}
+                  className="border-t border-[#c4a882]/30 py-6 pl-5 last:border-b last:border-b-[#c4a882]/30"
+                  style={{ borderLeft: '2px solid #931414' }}
+                >
+                  <span className="text-xs font-sans text-[#c4a882] block mb-1">{mod.num}</span>
+                  <p className="font-serif text-secondary text-lg mb-2">{mod.name}</p>
+                  <p className="text-sm font-light text-[#111111] leading-relaxed mb-2">{mod.desc}</p>
+                  <p className="text-sm font-light italic text-[#7a5230] leading-relaxed">What changes: {mod.change}</p>
                 </div>
               ))}
             </div>
@@ -284,58 +291,77 @@ export default function Results({ answers, onRetake }: ResultsProps) {
 
           {/* CTA — white */}
           <div className="px-10 py-20" style={{ backgroundColor: '#ffffff' }}>
-            {/* Reframe */}
-            <div className="max-w-md mx-auto space-y-5 mb-14 font-light text-base text-foreground leading-loose">
+
+            {/* Opening copy */}
+            <div className="max-w-md mx-auto space-y-3 mb-12 font-light text-base text-[#111111] leading-loose">
               <p>This is not a course.</p>
               <p className="font-bold text-[#931513]">This is a recalibration masterclass.</p>
-              <p>The work inside this is the same shift that typically happens inside higher-level advisory environments. 
-              This work sits at a $357 level.</p>
-
+              <p>Your diagnostic just named the pattern. The Path to Power corrects it. The work inside is the same shift that typically happens inside higher-level advisory environments. This is that work, made accessible at a fraction of that investment.</p>
             </div>
 
             {/* Price */}
-            <div className="flex items-baseline justify-center gap-5 mb-14">
+            <div className="flex items-baseline justify-center gap-5 mb-12">
               <p className="text-7xl font-serif text-secondary">$44</p>
-              <span className="text-xl font-light text-foreground/30 line-through font-sans">$357</span>
+              <span className="text-xl font-light text-[#c4a882] line-through font-sans">$435</span>
             </div>
 
-            {/* Two paths */}
-            <div className="max-w-md mx-auto mb-14 space-y-8 font-light text-base text-foreground leading-loose">
-              <div className="space-y-3">
-                <p>If you continue operating from your current standard, nothing changes.</p>
+            {/* Consequence block */}
+            <div className="max-w-md mx-auto mb-12 pl-5 py-4 space-y-4 font-light text-base text-[#111111] leading-loose" style={{ borderLeft: '2px solid #931414' }}>
+              <p>If you continue operating from your current standard, the pattern your diagnostic just named keeps running. You will see the move. You will hesitate when it matters.</p>
+              <p>If you correct it, execution stabilizes. Decisions become clean. <span className="font-bold text-[#931513]">You stop negotiating with levels you have already outgrown.</span></p>
+            </div>
 
-                <p>You will see the move.
-                You will hesitate when it matters.</p>
-
+            {/* Value table */}
+            <div className="max-w-md mx-auto mb-12 border border-[#c4a882]/30">
+              <div className="grid grid-cols-[1fr_auto] px-5 py-3" style={{ backgroundColor: '#550b14' }}>
+                <span className="text-xs uppercase tracking-[0.2em] text-white font-sans">What is inside</span>
+                <span className="text-xs uppercase tracking-[0.2em] text-white font-sans">Value</span>
               </div>
-              <div className="space-y-3">
-                <p>If you recalibrate, execution stabilizes.</p>
-
-                <p>Decisions become clean.</p>
-                <p className="font-bold text-[#931513]">You stop negotiating with levels you have already outgrown.</p>
+              {[
+                { item: "Four masterclass modules, each approximately 30 minutes", value: "$388" },
+                { item: "Workbooks and reflection PDFs for every module", value: "$47" },
+                { item: "The mechanism to interrupt and permanently shift the operating pattern your diagnostic revealed", value: "Included" },
+                { item: "Instant access on purchase. Move through at your own pace", value: "Included" },
+              ].map((row, i) => (
+                <div key={i} className="grid grid-cols-[1fr_auto] px-5 py-4 border-t border-[#c4a882]/20">
+                  <span className="text-sm font-light text-[#111111] leading-relaxed pr-6">{row.item}</span>
+                  <span className="text-sm font-light text-[#c4a882] text-right whitespace-nowrap">{row.value}</span>
+                </div>
+              ))}
+              <div className="grid grid-cols-[1fr_auto] px-5 py-4 border-t border-[#c4a882]/30" style={{ backgroundColor: '#f5f0eb' }}>
+                <span className="text-sm font-medium text-secondary">Total value</span>
+                <span className="text-sm font-medium text-secondary text-right">$435</span>
+              </div>
+              <div className="grid grid-cols-[1fr_auto] px-5 py-4 border-t border-[#c4a882]/30" style={{ backgroundColor: '#f5f0eb' }}>
+                <span className="text-sm font-medium text-secondary">Your investment today</span>
+                <span className="text-sm font-medium text-[#931414] text-right">$44</span>
               </div>
             </div>
 
-            {/* Product + button — centered */}
-            <div className="text-center">
-              <div className="mb-10">
-                <p className="font-serif text-secondary mb-1 text-[30px]">The Path to Power</p>
-                <p className="text-sm font-light text-foreground/45 italic font-sans">A self-paced recalibration masterclass.</p>
-              </div>
+            {/* CTA button */}
+            <div className="text-center mb-6">
               <motion.a
                 href="https://systems.shewhoscales.com/payment-link/69f4d5d1b615f70a8a33b148"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{ backgroundColor: '#931414', color: '#fff' }}
-                className="inline-block rounded-none px-14 py-7 text-xs uppercase tracking-[0.25em] font-medium text-center font-sans whitespace-nowrap"
+                className="block w-full rounded-none px-8 py-5 text-xs uppercase tracking-[0.25em] font-medium text-center font-sans"
                 animate={{ scale: [1, 1.02, 1] }}
                 transition={{ repeat: Infinity, duration: 2.5, ease: "easeInOut" }}
                 whileHover={{ scale: 1.03 }}
                 data-testid="link-access-live-audit"
               >
-                Step into your next operating level
+                Enter the Path to Power · $44
               </motion.a>
+              <p className="text-xs text-[#c4a882] mt-4 font-light font-sans">
+                All purchases are final. For women ready to take full responsibility for how they show up.
+              </p>
             </div>
+
+            {/* She Who Scales bridge */}
+            <p className="text-sm font-light italic text-[#7a5230] leading-relaxed text-center max-w-md mx-auto mt-10">
+              The women who move through The Path to Power and want to do this work at its deepest level continue into She Who Scales Mastermind. When you are inside the modules, you will know if that is your next step. There is nothing to decide right now.
+            </p>
           </div>
         </motion.div>
 
